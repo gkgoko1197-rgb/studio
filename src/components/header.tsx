@@ -1,7 +1,7 @@
 
 "use client";
 
-import { Heart, User, ShoppingCart } from 'lucide-react';
+import { Heart, User } from 'lucide-react';
 import Link from 'next/link';
 
 const NavLink = ({ href, children }: { href: string; children: React.ReactNode }) => (
@@ -22,9 +22,6 @@ export function Header() {
                     </Link>
                     <Link href="/account" className="hover:opacity-75 transition-opacity" aria-label="User profile">
                         <User className="h-6 w-6" />
-                    </Link>
-                    <Link href="/cart" className="hover:opacity-75 transition-opacity" aria-label="Shopping cart">
-                        <ShoppingCart className="h-6 w-6" />
                     </Link>
                 </div>
             </div>
