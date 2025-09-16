@@ -60,13 +60,13 @@ export default function BrandsPage() {
           {brands.map((brand) => (
             <Link href={brand.url} key={brand.name} target="_blank" rel="noopener noreferrer" className="group">
               <div className="bg-card border border-border rounded-lg p-4 flex flex-col items-center justify-center aspect-square transition-all duration-300 ease-in-out group-hover:shadow-lg group-hover:-translate-y-1">
-                <div className="w-full h-24 relative mb-2">
+                <div className="w-full h-24 relative mb-2 flex items-center justify-center">
                   <Image
                     src={brand.logo}
                     alt={`${brand.name} logo`}
-                    fill
-                    sizes="(max-width: 768px) 50vw, (max-width: 1200px) 33vw, 20vw"
-                    className="object-contain"
+                    width={128}
+                    height={96}
+                    className="object-contain max-w-full max-h-full"
                     data-ai-hint={`${brand.name} logo`}
                   />
                 </div>
