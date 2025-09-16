@@ -152,79 +152,6 @@ export default function KicksInfoPage() {
         </div>
       </section>
 
-      <main className="flex-1 w-full px-4 py-8 mx-auto md:px-6 flex flex-col items-center justify-center">
-        <div className="w-full max-w-2xl">
-          <p className="text-center text-muted-foreground mb-8 text-lg">
-            Paste a shoe URL to extract details and get style recommendations.
-          </p>
-          <Card className="mb-8 shadow-md bg-card border-border">
-            <CardContent className="p-6">
-              <form action={formAction} className="flex flex-col sm:flex-row gap-4">
-                <Input
-                  type="url"
-                  name="url"
-                  placeholder="https://www.example.com/shoe-product-page"
-                  required
-                  className="flex-grow h-12 text-base bg-input border-border/50"
-                />
-                <SubmitButton />
-              </form>
-            </CardContent>
-          </Card>
-        </div>
-
-        {state.productDetails && (
-          <div className="w-full max-w-4xl grid gap-8 md:grid-cols-2 animate-in fade-in-50">
-            <Card className="shadow-lg bg-card border-border">
-              <CardHeader>
-                <CardTitle className="text-2xl font-bold font-headline">{state.productDetails.name}</CardTitle>
-                <CardDescription className="text-xl font-semibold text-primary">{state.productDetails.price}</CardDescription>
-              </CardHeader>
-              <CardContent>
-                <div className="relative w-full mb-6 overflow-hidden rounded-lg aspect-square">
-                  <Image
-                    src="https://picsum.photos/seed/shoe1/600/600"
-                    alt={state.productDetails.name || 'Product Image'}
-                    fill
-                    className="object-cover transition-transform duration-300 hover:scale-105"
-                    data-ai-hint="shoe sneaker"
-                  />
-                </div>
-                {state.productDetails.sizes && state.productDetails.sizes.length > 0 && (
-                  <div>
-                    <h3 className="mb-2 font-semibold">Available Sizes:</h3>
-                    <div className="flex flex-wrap gap-2">
-                      {state.productDetails.sizes.map((size) => (
-                        <Badge key={size} variant="secondary" className="text-sm">{size}</Badge>
-                      ))}
-                    </div>
-                  </div>
-                )}
-              </CardContent>
-            </Card>
-
-            {state.styleRecommendations && (
-              <Card className="shadow-lg bg-card border-border">
-                <CardHeader>
-                  <CardTitle className="flex items-center gap-2 font-headline">
-                    <Bot />
-                    Style Recommendations
-                  </CardTitle>
-                  <CardDescription>AI-powered suggestions based on this product.</CardDescription>
-                </CardHeader>
-                <CardContent>
-                  <div className="p-4 rounded-lg bg-secondary/50">
-                    <p className="text-secondary-foreground whitespace-pre-wrap">
-                      {state.styleRecommendations.recommendedStyles}
-                    </p>
-                  </div>
-                </CardContent>
-              </Card>
-            )}
-          </div>
-        )}
-      </main>
-
       <section className="py-12 bg-background">
         <h2 className="text-3xl font-bold text-center mb-8 tracking-widest">STORES</h2>
         <Carousel
@@ -307,5 +234,7 @@ export default function KicksInfoPage() {
     </div>
   );
 }
+
+    
 
     
