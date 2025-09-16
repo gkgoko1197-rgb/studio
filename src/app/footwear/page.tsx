@@ -185,7 +185,7 @@ const allProducts = [
     color: 'White with Multicolor overlays (Blue, Red, Yellow accents)',
     price: '8,499',
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1676662363769-bfc4ace8dfda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwdW1hJTIwcnN4fGVufDB8fHx8MTc1ODAyMTg0N3ww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1549298916-b41d501d3772?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzaG9lc3xlbnwwfHx8fDE3NTgwMjI0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'puma rsx',
     description: 'Chunky retro-inspired sneaker with bold design and extra comfort.'
   },
@@ -427,3 +427,4 @@ export default function FootwearPage() {
     
 
     
+
