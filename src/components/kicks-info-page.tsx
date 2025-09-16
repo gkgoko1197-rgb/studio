@@ -137,7 +137,7 @@ export default function KicksInfoPage() {
                <Image src="https://images.unsplash.com/photo-1595805737846-ab795bc2c782?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2hpdGUlMjBzbmVha2VyfGVufDB8fHx8MTc1ODAwMTA2Nnww&ixlib=rb-4.1.0&q=80&w=1080" alt="Nike Air Force 1 '07" width={600} height={400} className="object-contain max-h-full" data-ai-hint="white sneaker" />
             </div>
             <div className="relative col-span-1 row-span-1 flex flex-col items-center justify-center p-8 bg-white text-black text-center">
-              <h3 className="text-lg font-bold">adidas Originals Samba OG</h3>
+              <h3 className="text-lg font-bold">ADIDAS ORIGINALS SAMBA OG</h3>
               <p className="text-sm">Real ones know the Samba wave is never over.</p>
             </div>
             <div className="relative col-span-1 row-span-1 flex flex-col items-center justify-center p-8 bg-white text-black text-center">
