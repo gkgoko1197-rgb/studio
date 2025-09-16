@@ -9,7 +9,7 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 import { Badge } from '@/components/ui/badge';
 import Image from 'next/image';
 import { useToast } from '@/hooks/use-toast';
-import { Sparkles, Link as LinkIcon, Loader2, Bot } from 'lucide-react';
+import { Sparkles, Loader2, Bot, Search, Heart, User, ShoppingCart } from 'lucide-react';
 
 const initialState = {
   productDetails: null,
@@ -27,6 +27,12 @@ function SubmitButton() {
   );
 }
 
+const NavLink = ({ href, children, sale = false }: { href: string; children: React.ReactNode, sale?: boolean }) => (
+  <a href={href} className={`text-sm font-medium uppercase tracking-wider ${sale ? 'text-primary' : 'text-foreground'} hover:text-primary transition-colors`}>
+    {children}
+  </a>
+);
+
 export default function KicksInfoPage() {
   const [state, formAction] = useFormState(getProductInfo, initialState);
   const { toast } = useToast();
@@ -42,36 +48,53 @@ export default function KicksInfoPage() {
   }, [state, toast]);
 
   return (
-    <div className="flex flex-col min-h-screen bg-background">
-      <header className="p-4 border-b bg-card">
-        <h1 className="text-2xl font-bold text-center font-headline">Kicks Info</h1>
-        <p className="text-center text-muted-foreground">
-          Paste a shoe URL to extract details and get style recommendations.
-        </p>
+    <div className="flex flex-col min-h-screen bg-background text-foreground">
+      <header className="py-4 px-4 sm:px-6 lg:px-8 border-b border-border/50">
+        <div className="flex justify-between items-center mb-4">
+          <div className="flex-1"></div>
+          <h1 className="text-3xl font-bold text-center tracking-widest flex-1">SUPERKICKS</h1>
+          <div className="flex items-center justify-end gap-4 flex-1">
+            <Search className="h-6 w-6" />
+            <Heart className="h-6 w-6" />
+            <User className="h-6 w-6" />
+            <ShoppingCart className="h-6 w-6" />
+          </div>
+        </div>
+        <nav className="flex justify-center items-center gap-6">
+          <NavLink href="#">New Arrival</NavLink>
+          <NavLink href="#">Footwear</NavLink>
+          <NavLink href="#">Apparel</NavLink>
+          <NavLink href="#">Accessories</NavLink>
+          <NavLink href="#">Brands</NavLink>
+          <NavLink href="#">Blogs</NavLink>
+          <NavLink href="#" sale>Sale</NavLink>
+        </nav>
       </header>
 
-      <main className="flex-1 w-full max-w-4xl px-4 py-8 mx-auto md:px-6">
-        <Card className="mb-8 shadow-md">
-          <CardContent className="p-6">
-            <form action={formAction} className="flex flex-col sm:flex-row gap-4">
-              <div className="relative flex-grow">
-                <LinkIcon className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
+      <main className="flex-1 w-full px-4 py-8 mx-auto md:px-6 flex flex-col items-center justify-center">
+        <div className="w-full max-w-2xl">
+          <p className="text-center text-muted-foreground mb-8 text-lg">
+            Paste a shoe URL to extract details and get style recommendations.
+          </p>
+          <Card className="mb-8 shadow-md bg-card border-border">
+            <CardContent className="p-6">
+              <form action={formAction} className="flex flex-col sm:flex-row gap-4">
                 <Input
                   type="url"
                   name="url"
                   placeholder="https://www.example.com/shoe-product-page"
                   required
-                  className="pl-10 h-11 text-base"
+                  className="flex-grow h-12 text-base bg-input border-border/50"
                 />
-              </div>
-              <SubmitButton />
-            </form>
-          </CardContent>
-        </Card>
+                <SubmitButton />
+              </form>
+            </CardContent>
+          </Card>
+        </div>
 
         {state.productDetails && (
-          <div className="grid gap-8 md:grid-cols-2 animate-in fade-in-50">
-            <Card className="shadow-lg">
+          <div className="w-full max-w-4xl grid gap-8 md:grid-cols-2 animate-in fade-in-50">
+            <Card className="shadow-lg bg-card border-border">
               <CardHeader>
                 <CardTitle className="text-2xl font-bold font-headline">{state.productDetails.name}</CardTitle>
                 <CardDescription className="text-xl font-semibold text-primary">{state.productDetails.price}</CardDescription>
@@ -100,7 +123,7 @@ export default function KicksInfoPage() {
             </Card>
 
             {state.styleRecommendations && (
-              <Card className="shadow-lg">
+              <Card className="shadow-lg bg-card border-border">
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2 font-headline">
                     <Bot />
