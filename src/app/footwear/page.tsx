@@ -284,7 +284,7 @@ const allProducts = [
     color: 'Black with White sole',
     price: '68,999',
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1712564433817-e5ab289ea837?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcmFkYSUyMGhpZ2glMjB0b3B8ZW58MHx8fHwxNzU4MDIxODQ3fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1529810313688-44ea1c2d81d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNHx8c2hvZXN8ZW58MHx8fHwxNzU4MDIyNDM0fDA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'prada high top',
     description: 'High-top sneaker crafted in nylon with thick rubber sole for modern streetwear.'
   }
@@ -427,6 +427,7 @@ export default function FootwearPage() {
     
 
     
+
 
 
 
