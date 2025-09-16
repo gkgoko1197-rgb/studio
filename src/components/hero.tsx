@@ -24,7 +24,7 @@ import Link from "next/link";
 function SearchButton() {
     const { pending } = useFormStatus();
     return (
-        <Button type="submit" className="absolute right-3 top-1/2 -translate-y-1/2 h-full px-2 text-black z-10 hover:opacity-75 transition-opacity" aria-label="Search" disabled={pending}>
+        <Button type="submit" className="absolute right-0 top-1/2 -translate-y-1/2 h-full px-4 text-black z-10 hover:opacity-75 transition-opacity" aria-label="Search" disabled={pending}>
             <Search className="h-5 w-5" />
         </Button>
     );
@@ -95,7 +95,7 @@ export function Hero() {
                 name="query"
                 type="search"
                 placeholder="Search for kicks..."
-                className="w-full pr-10 h-12 text-lg bg-white text-black border-transparent"
+                className="w-full pr-12 h-12 text-lg bg-white text-black border-transparent"
                 />
             </form>
           <Button asChild className="bg-yellow-500 text-white hover:bg-yellow-600 text-base font-bold px-8 py-4">
