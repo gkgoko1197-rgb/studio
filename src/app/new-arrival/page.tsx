@@ -28,7 +28,7 @@ import { cn } from '@/lib/utils';
 
 
 const allProducts = [
-  {
+    {
     id: 'samba-og',
     brand: 'adidas Originals',
     name: 'SAMBA OG',
@@ -68,7 +68,7 @@ const allProducts = [
     imageUrl: 'https://images.unsplash.com/photo-1728637690618-6f3fc7d7d015?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmFza2V0YmFsbCUyMHNob2V8ZW58MHx8fHwxNzU4MDEzNTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'basketball shoe',
   },
-    {
+  {
     id: 'adidas-ultraboost-22',
     brand: 'Adidas',
     name: 'Adidas Ultraboost 22',
@@ -251,7 +251,7 @@ const allProducts = [
     color: 'White with Silver detailing',
     price: '55,999',
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1708073136249-2cdd02393a6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcmFkYSUyMGFtZXJpY2FzJTIwY3VwfGVufDB8fHx8MTc1ODAyMTg0N3ww&ixlib-rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1708073136249-2cdd02393a6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcmFkYSUyMGFtZXJpY2FzJTIwY3VwfGVufDB8fHx8MTc1ODAyMTg0N3ww&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'prada americas cup',
     description: 'Iconic luxury sneaker originally designed for sailing, now a streetwear classic.'
   },
@@ -273,7 +273,7 @@ const allProducts = [
     color: 'White with Red Prada logo stripe',
     price: '62,499',
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1517553671890-501b4f29ea61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwcmFkYSUyMGRvd250b3duJTIwc25lYWtlcnxlbnwwfHx8fDE3NTgwMjE4NDd8MA&ixlibrb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1517553671890-501b4f29ea61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwcmFkYSUyMGRvd250b3duJTIwc25lYWtlcnxlbnwwfHx8fDE3NTgwMjE4NDd8MA&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'prada downtown sneaker',
     description: 'Sleek low-top sneaker combining luxury and casual everyday style.'
   },
@@ -396,26 +396,26 @@ export default function NewArrivalPage() {
         <h1 className="text-3xl font-bold tracking-wider mb-8">NEW ARRIVALS</h1>
 
         <section className="mb-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-white text-black p-4 rounded-lg">
             <div className="flex justify-around">
               <div>
                 <h3 className="text-red-600 font-bold mb-2">VIEW ALL</h3>
                 <ul className="space-y-1">
-                  <li><Link href="#" className="hover:underline">MEN</Link></li>
-                  <li><Link href="#" className="hover:underline">WOMEN</Link></li>
+                  <li><Link href="#" className="hover:underline text-black">MEN</Link></li>
+                  <li><Link href="#" className="hover:underline text-black">WOMEN</Link></li>
                 </ul>
               </div>
               <div>
                 <h3 className="text-red-600 font-bold mb-2">VIEW ALL BRANDS</h3>
                 <ul className="space-y-1">
-                  <li><Link href="#" className="hover:underline">NIKE</Link></li>
-                  <li><Link href="#" className="hover:underline">ADIDAS ORIGINALS</Link></li>
-                  <li><Link href="#" className="hover:underline">JORDAN</Link></li>
-                  <li><Link href="#" className="hover:underline">NEW BALANCE</Link></li>
-                  <li><Link href="#" className="hover:underline">ASICS</Link></li>
-                  <li><Link href="#" className="hover:underline">PUMA</Link></li>
-                  <li><Link href="#" className="hover:underline">CONVERSE</Link></li>
-                  <li><Link href="#" className="hover:underline">REEBOK</Link></li>
+                  <li><Link href="#" className="hover:underline text-black">NIKE</Link></li>
+                  <li><Link href="#" className="hover:underline text-black">ADIDAS ORIGINALS</Link></li>
+                  <li><Link href="#" className="hover:underline text-black">JORDAN</Link></li>
+                  <li><Link href="#" className="hover:underline text-black">NEW BALANCE</Link></li>
+                  <li><Link href="#" className="hover:underline text-black">ASICS</Link></li>
+                  <li><Link href="#" className="hover:underline text-black">PUMA</Link></li>
+                  <li><Link href="#" className="hover:underline text-black">CONVERSE</Link></li>
+                  <li><Link href="#" className="hover:underline text-black">REEBOK</Link></li>
                 </ul>
               </div>
             </div>
@@ -473,6 +473,7 @@ export default function NewArrivalPage() {
     
 
     
+
 
 
 
