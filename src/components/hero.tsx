@@ -52,13 +52,13 @@ export function Hero() {
       <div className="absolute inset-0 flex items-center justify-center z-20">
         <div className="w-full max-w-md flex flex-col items-center gap-4 p-4">
           <div className="relative w-full">
-            <button className="absolute left-3 top-1/2 -translate-y-1/2 h-full px-2 text-black z-10" aria-label="Search">
+            <button className="absolute left-3 top-1/2 -translate-y-1/2 h-full px-2 text-black z-10 hover:opacity-75 transition-opacity" aria-label="Search">
               <Search className="h-5 w-5" />
             </button>
             <Input
               type="search"
               placeholder="Search for kicks..."
-              className="w-full pl-10 h-12 text-lg rounded-full bg-white text-black border-transparent"
+              className="w-full pl-10 h-12 text-lg bg-white text-black border-transparent"
             />
           </div>
           <Button className="bg-yellow-500 text-black hover:bg-yellow-600 rounded-full text-lg font-bold px-10 py-6">
