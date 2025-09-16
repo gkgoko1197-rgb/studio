@@ -36,6 +36,27 @@ export function Hero() {
   );
 
   const [state, formAction] = useFormState(searchProducts, { products: [], error: null });
+  const [favorites, setFavorites] = React.useState<any[]>([]);
+
+  React.useEffect(() => {
+    const storedFavorites = JSON.parse(localStorage.getItem('favorites') || '[]');
+    setFavorites(storedFavorites);
+  }, []);
+
+  const handleToggleFavorite = (product: any) => {
+    const isCurrentlyFavorite = favorites.some(fav => fav.id === product.id);
+    let updatedFavorites;
+
+    if (isCurrentlyFavorite) {
+      updatedFavorites = favorites.filter(fav => fav.id !== product.id);
+    } else {
+      updatedFavorites = [...favorites, product];
+    }
+    
+    setFavorites(updatedFavorites);
+    localStorage.setItem('favorites', JSON.stringify(updatedFavorites));
+    window.dispatchEvent(new Event('storage'));
+  };
 
   return (
     <>
@@ -92,8 +113,8 @@ export function Hero() {
                     <ProductCard
                     key={product.id}
                     product={product}
-                    isFavorite={false}
-                    onToggleFavorite={() => {}}
+                    isFavorite={favorites.some(fav => fav.id === product.id)}
+                    onToggleFavorite={handleToggleFavorite}
                     />
                 ))}
                 </div>
