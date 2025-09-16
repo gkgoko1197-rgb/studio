@@ -104,7 +104,7 @@ export default function KicksInfoPage() {
               <p className="text-sm">In a sea of basic AF1s, stand out a bit more.</p>
             </div>
             <div className="relative col-span-1 row-span-1 flex flex-col items-center justify-center p-8 bg-white text-black text-center">
-               <h3 className="text-lg font-bold">adidas Originals SUPERSTAR II</h3>
+               <h3 className="text-lg font-bold">ADIDAS ORIGINALS SUPERSTAR II</h3>
               <p className="text-sm">The Year of the Snake catches the eye every time.</p>
             </div>
              <div className="relative col-span-1 row-span-1 flex items-center justify-center p-4 bg-white">
