@@ -125,7 +125,7 @@ export default function KicksInfoPage() {
       <section className="py-12 px-4 md:px-6">
         <div className="grid md:grid-cols-2 gap-4 max-w-7xl mx-auto">
           <div className="relative min-h-[400px] md:min-h-0">
-            <Image src="https://picsum.photos/seed/timeless/800/800" alt="Timeless classic sneakers" fill className="object-cover" data-ai-hint="classic sneakers" />
+            <Image src="https://images.unsplash.com/photo-1533533639008-1cff74fc84e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjbGFzc2ljJTIwc25lYWtlcnN8ZW58MHx8fHwxNzU4MDE0OTUxfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Timeless classic sneakers" fill className="object-cover" data-ai-hint="classic sneakers" />
             <div className="absolute inset-0 bg-black/40 flex flex-col justify-center items-start p-12 text-white">
               <h2 className="text-5xl font-bold">TIMELESS CLASSICS</h2>
               <p className="text-lg mt-2">SNEAKERS THAT ARE NEVER OUT OF STYLE</p>
@@ -134,7 +134,7 @@ export default function KicksInfoPage() {
           </div>
           <div className="grid grid-cols-2 grid-rows-2 gap-4">
             <div className="relative col-span-1 row-span-1 flex items-center justify-center p-4 bg-white">
-               <Image src="https://picsum.photos/seed/airforce/600/400" alt="Nike Air Force 1 '07" width={600} height={400} className="object-contain max-h-full" data-ai-hint="white sneaker" />
+               <Image src="https://images.unsplash.com/photo-1595805737846-ab795bc2c782?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2hpdGUlMjBzbmVha2VyfGVufDB8fHx8MTc1ODAwMTA2Nnww&ixlib=rb-4.1.0&q=80&w=1080" alt="Nike Air Force 1 '07" width={600} height={400} className="object-contain max-h-full" data-ai-hint="white sneaker" />
             </div>
             <div className="relative col-span-1 row-span-1 flex flex-col items-center justify-center p-8 bg-white text-black text-center">
               <h3 className="text-lg font-bold">adidas Originals Samba OG</h3>
@@ -145,7 +145,7 @@ export default function KicksInfoPage() {
               <p className="text-sm">Every rotation needs one.</p>
             </div>
              <div className="relative col-span-1 row-span-1 flex items-center justify-center p-4 bg-white">
-              <Image src="https://picsum.photos/seed/samba/600/400" alt="adidas Originals SUPERSTAR II" width={600} height={400} className="object-contain max-h-full" data-ai-hint="classic adidas" />
+              <Image src="https://images.unsplash.com/photo-1695552837550-5751313ee8ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjbGFzc2ljJTIwYWRpZGFzfGVufDB8fHx8MTc1ODAxNDk1MXww&ixlib=rb-4.1.0&q=80&w=1080" alt="adidas Originals SUPERSTAR II" width={600} height={400} className="object-contain max-h-full" data-ai-hint="classic adidas" />
             </div>
           </div>
         </div>
