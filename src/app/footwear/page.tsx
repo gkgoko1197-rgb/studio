@@ -290,7 +290,7 @@ const allProducts = [
   }
 ];
 
-const brands = [...new Set(allProducts.map(p => p.brand.includes('adidas') ? 'Adidas' : p.brand))];
+const brands = [...new Set(allProducts.map(p => p.brand))];
 
 
 const FilterDropdown = ({ title, items, selected, onFilterChange }: { title: string; items: string[]; selected: Record<string, boolean>; onFilterChange: (item: string, checked: boolean) => void }) => {
@@ -374,8 +374,7 @@ export default function FootwearPage() {
   const filteredProducts = allProducts.filter(product => {
     const selected = Object.keys(selectedBrands).filter(b => selectedBrands[b]);
     if (selected.length === 0) return true;
-    const brand = product.brand.includes('adidas') ? 'Adidas' : product.brand;
-    return selected.includes(brand);
+    return selected.includes(product.brand);
   });
 
   return (
