@@ -9,8 +9,9 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 import { Badge } from '@/components/ui/badge';
 import Image from 'next/image';
 import { useToast } from '@/hooks/use-toast';
-import { Sparkles, Loader2, Bot, Search, Heart, User, ShoppingCart, ArrowRight } from 'lucide-react';
+import { Sparkles, Loader2, Bot, Search, Heart, User, ShoppingCart, ArrowRight, Instagram, Facebook } from 'lucide-react';
 import { Hero } from './hero';
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
 
 const initialState = {
   productDetails: null,
@@ -34,23 +35,23 @@ const NavLink = ({ href, children, sale = false }: { href: string; children: Rea
   </a>
 );
 
-const FeaturedShoe = ({ name, description, imageUrl, imageHint, className }: { name: string, description: string, imageUrl: string, imageHint: string, className?: string }) => (
-  <div className={`relative group ${className}`}>
-    <Image
-      src={imageUrl}
-      alt={description}
-      width={600}
-      height={400}
-      className="object-cover w-full h-full"
-      data-ai-hint={imageHint}
-    />
-    <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors" />
-    <div className="absolute bottom-4 left-4 text-white">
-      <h3 className="font-bold text-lg">{name}</h3>
-      <p className="text-sm max-w-xs">{description}</p>
-    </div>
-  </div>
-);
+const storeLocations = [
+  {
+    name: 'Hyderabad',
+    imageUrl: 'https://picsum.photos/seed/hyderabad/800/600',
+    imageHint: 'store interior',
+  },
+  {
+    name: 'Mumbai',
+    imageUrl: 'https://picsum.photos/seed/mumbai/800/600',
+    imageHint: 'modern store',
+  },
+  {
+    name: 'Bangalore',
+    imageUrl: 'https://picsum.photos/seed/bangalore/800/600',
+    imageHint: 'store graffiti',
+  },
+];
 
 
 export default function KicksInfoPage() {
@@ -104,7 +105,7 @@ export default function KicksInfoPage() {
               <p className="text-sm">In a sea of basic AF1s, stand out a bit more.</p>
             </div>
             <div className="relative col-span-1 row-span-1 flex flex-col items-center justify-center p-8 bg-white text-black text-center">
-               <h3 className="text-lg font-bold">ADIDAS ORIGINALS SUPERSTAR II</h3>
+               <h3 className="text-lg font-bold uppercase">ADIDAS ORIGINALS SUPERSTAR II</h3>
               <p className="text-sm">The Year of the Snake catches the eye every time.</p>
             </div>
              <div className="relative col-span-1 row-span-1 flex items-center justify-center p-4 bg-white">
@@ -137,7 +138,7 @@ export default function KicksInfoPage() {
                <Image src="https://images.unsplash.com/photo-1595805737846-ab795bc2c782?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2hpdGUlMjBzbmVha2VyfGVufDB8fHx8MTc1ODAwMTA2Nnww&ixlib=rb-4.1.0&q=80&w=1080" alt="Nike Air Force 1 '07" width={600} height={400} className="object-contain max-h-full" data-ai-hint="white sneaker" />
             </div>
             <div className="relative col-span-1 row-span-1 flex flex-col items-center justify-center p-8 bg-white text-black text-center">
-              <h3 className="text-lg font-bold">ADIDAS ORIGINALS SAMBA OG</h3>
+              <h3 className="text-lg font-bold uppercase">ADIDAS ORIGINALS SAMBA OG</h3>
               <p className="text-sm">Real ones know the Samba wave is never over.</p>
             </div>
             <div className="relative col-span-1 row-span-1 flex flex-col items-center justify-center p-8 bg-white text-black text-center">
@@ -224,9 +225,87 @@ export default function KicksInfoPage() {
         )}
       </main>
 
-      <footer className="p-4 text-center text-sm text-muted-foreground border-t bg-card">
-        <p>Powered by Generative AI. Built with Next.js and Firebase.</p>
+      <section className="py-12 bg-background">
+        <h2 className="text-3xl font-bold text-center mb-8 tracking-widest">STORES</h2>
+        <Carousel
+          opts={{
+            align: "center",
+            loop: true,
+          }}
+          className="w-full max-w-6xl mx-auto"
+        >
+          <CarouselContent>
+            {storeLocations.map((store, index) => (
+              <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+                <div className="p-1">
+                  <Card className="overflow-hidden border-0">
+                    <CardContent className="p-0 relative">
+                      <Image
+                        src={store.imageUrl}
+                        alt={`Superkicks store in ${store.name}`}
+                        width={800}
+                        height={600}
+                        className="object-cover w-full h-full"
+                        data-ai-hint={store.imageHint}
+                      />
+                       <div className="absolute inset-0 bg-black/40" />
+                       <div className="absolute inset-0 flex items-center justify-center">
+                          <h3 className="text-white text-2xl font-bold tracking-widest">{store.name}</h3>
+                       </div>
+                    </CardContent>
+                  </Card>
+                </div>
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+          <CarouselPrevious className="absolute left-[-50px] top-1/2 -translate-y-1/2 hidden sm:flex" />
+          <CarouselNext className="absolute right-[-50px] top-1/2 -translate-y-1/2 hidden sm:flex" />
+        </Carousel>
+      </section>
+
+      <footer className="bg-black text-white py-12 px-4 md:px-6">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div>
+            <h3 className="font-bold text-lg mb-4 tracking-wider">INFORMATION</h3>
+            <ul className="space-y-2 text-sm text-gray-400">
+              <li><a href="#" className="hover:text-white">ABOUT US</a></li>
+              <li><a href="#" className="hover:text-white">CONTACT US</a></li>
+              <li><a href="#" className="hover:text-white">RELEASES</a></li>
+              <li><a href="#" className="hover:text-white">STORE LOCATOR</a></li>
+              <li><a href="#" className="hover:text-white">BRANDS</a></li>
+              <li><a href="#" className="hover:text-white">BLOGS</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 className="font-bold text-lg mb-4 tracking-wider">IMPORTANT LINKS</h3>
+            <ul className="space-y-2 text-sm text-gray-400">
+              <li><a href="#" className="hover:text-white">HELP CENTER</a></li>
+              <li><a href="#" className="hover:text-white">FAQ</a></li>
+              <li><a href="#" className="hover:text-white">PRIVACY POLICY</a></li>
+              <li><a href="#" className="hover:text-white">COLLABORATE WITH US</a></li>
+              <li><a href="#" className="hover:text-white">RETURN & EXCHANGE</a></li>
+              <li><a href="#" className="hover:text-white">TERMS & CONDITIONS</a></li>
+              <li><a href="#" className="hover:text-white">ORDER & SHIPPING</a></li>
+              <li><a href="#" className="hover:text-white">GIFT CARD</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 className="font-bold text-lg mb-4 tracking-wider">NEWSLETTER</h3>
+            <p className="text-sm text-gray-400 mb-4">GET TO KNOW MORE ABOUT TRENDS & STYLE</p>
+            <form className="flex">
+              <Input type="email" placeholder="EMAIL" className="bg-white text-black rounded-none flex-grow" />
+              <Button type="submit" className="bg-red-600 text-white rounded-none px-6">SUBSCRIBE</Button>
+            </form>
+            <h3 className="font-bold text-lg mt-8 mb-4 tracking-wider">SOCIAL MEDIA</h3>
+            <div className="flex gap-4">
+              <a href="#" aria-label="Instagram"><Instagram className="h-6 w-6 text-gray-400 hover:text-white" /></a>
+              <a href="#" aria-label="Facebook"><Facebook className="h-6 w-6 text-gray-400 hover:text-white" /></a>
+            </div>
+          </div>
+        </div>
       </footer>
     </div>
   );
 }
+
+    
