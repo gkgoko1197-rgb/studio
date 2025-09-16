@@ -25,6 +25,9 @@ export function Hero() {
         className="w-full"
         onMouseEnter={plugin.current.stop}
         onMouseLeave={plugin.current.reset}
+        opts={{
+          loop: true,
+        }}
       >
         <CarouselContent>
           {PlaceHolderImages.map((placeholder) => (
