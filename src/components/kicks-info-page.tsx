@@ -97,7 +97,7 @@ export default function KicksInfoPage() {
         <div className="grid md:grid-cols-2 gap-4 max-w-7xl mx-auto">
           <div className="grid grid-cols-2 grid-rows-2 gap-4">
             <div className="relative col-span-1 row-span-1 flex items-center justify-center p-4 bg-white">
-               <Image src="https://picsum.photos/seed/shoe-red/600/400" alt="Red snake pattern shoe" width={600} height={400} className="object-contain max-h-full" data-ai-hint="red shoe" />
+               <Image src="https://images.unsplash.com/photo-1575537302964-96cd47c06b1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyZWQlMjBzaG9lfGVufDB8fHx8MTc1ODAxNDY4OHww&ixlib=rb-4.1.0&q=80&w=1080" alt="Red snake pattern shoe" width={600} height={400} className="object-contain max-h-full" data-ai-hint="red shoe" />
             </div>
             <div className="relative col-span-1 row-span-1 flex flex-col items-center justify-center p-8 bg-white text-black text-center">
               <h3 className="text-lg font-bold">NIKE AIR FORCE 1 LOW CANVAS</h3>
@@ -108,11 +108,11 @@ export default function KicksInfoPage() {
               <p className="text-sm">The Year of the Snake catches the eye every time.</p>
             </div>
              <div className="relative col-span-1 row-span-1 flex items-center justify-center p-4 bg-white">
-              <Image src="https://picsum.photos/seed/shoe-tan/600/400" alt="Tan suede shoe" width={600} height={400} className="object-contain max-h-full" data-ai-hint="tan shoe" />
+              <Image src="https://images.unsplash.com/photo-1726200335263-f2c5be07c3bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0YW4lMjBzaG9lfGVufDB8fHx8MTc1ODAxNDY4OHww&ixlib=rb-4.1.0&q=80&w=1080" alt="Tan suede shoe" width={600} height={400} className="object-contain max-h-full" data-ai-hint="tan shoe" />
             </div>
           </div>
           <div className="relative min-h-[400px] md:min-h-0">
-            <Image src="https://picsum.photos/seed/beyond-basics/600/800" alt="Model wearing standout shoes" fill className="object-cover" data-ai-hint="stylish shoes fashion" />
+            <Image src="https://images.unsplash.com/photo-1635104782894-09ddfc0360cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdHlsaXNoJTIwc2hvZXMlMjBmYXNoaW9ufGVufDB8fHx8MTc1ODAxNDY4OXww&ixlib=rb-4.1.0&q=80&w=1080" alt="Model wearing standout shoes" fill className="object-cover" data-ai-hint="stylish shoes fashion" />
             <div className="absolute inset-0 bg-black/30 flex flex-col justify-center items-start p-12 text-white">
               <h2 className="text-5xl font-bold">BEYOND BASICS</h2>
               <p className="text-lg mt-2">UNCOMMON MATERIALS AND STANDOUT TEXTURES</p>
