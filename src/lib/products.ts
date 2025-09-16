@@ -1,5 +1,21 @@
 
-export const allProducts = [
+
+export type Product = {
+  id: string;
+  brand: string;
+  name: string;
+  color: string;
+  price: number;
+  rating: number;
+  imageUrl: string;
+  imageHint: string;
+  description: string;
+  availableColors: string[];
+  availableSizes: string[];
+};
+
+
+export const allProducts: Product[] = [
   {
     id: 'samba-og',
     brand: 'adidas Originals',
@@ -85,7 +101,7 @@ export const allProducts = [
     color: 'Grey Three with Core Black and Solar Yellow highlights',
     price: 12999,
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1639572604550-7b958a14eaa9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhZGlkYXMlMjBubWR8ZW58MHx8fHwxNzU4MDIxODQ3fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1639572604550-7b958a14eaa9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhZGlkYXMlMjBubWR8ZW58MHx8fHwxNzU4MDIxODQ3fDA&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'adidas nmd',
     description: 'Streetwear sneaker with modern knit design and responsive midsole.',
     availableColors: ['#A9A9A9', '#000000', '#FFFF00'],
@@ -111,7 +127,7 @@ export const allProducts = [
     color: 'Carbon Black with Blue details',
     price: 13499,
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1586021924063-4aa1c5080c33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhZGlkYXMlMjB0ZXJyZXh8ZW58MHx8fHwxNzU4MDIxODQ3fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1586021924063-4aa1c5080c33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhZGlkYXMlMjB0ZXJyZXh8ZW58MHx8fHwxNzU4MDIxODQ3fDA&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'adidas terrex',
     description: 'Durable outdoor hiking shoe with waterproof Gore-Tex lining.',
     availableColors: ['#36454F', '#0000FF', '#000000'],
@@ -137,7 +153,7 @@ export const allProducts = [
     color: 'Cloud White with Blue accents',
     price: 9499,
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1558917622-a5df5c5118a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhZGlkYXMlMjBmb3J1bSUyMGxvd3xlbnwwfHx8fDE3NTgwMjQ5MjR8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1558917622-a5df5c5118a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhZGlkYXMlMjBmb3J1bSUyMGxvd3xlbnwwfHx8fDE3NTgwMjQ5MjR8MA&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'adidas forum low',
     description: '80s basketball classic reimagined with modern comfort.',
     availableColors: ['#FFFFFF', '#0000FF', '#F5F5F5'],
@@ -150,7 +166,7 @@ export const allProducts = [
     color: 'Light Beige with Grey tint',
     price: 21999,
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1501803294363-0c7199756920?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhZGlkYXMlMjB5ZWV6eSUyMGJvb3N0fGVufDB8fHx8MTc1ODAyNDkyNHww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1501803294363-0c7199756920?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhZGlkYXMlMjB5ZWV6eSUyMGJvb3N0fGVufDB8fHx8MTc1ODAyNDkyNHww&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'adidas yeezy boost',
     description: 'Iconic lifestyle sneaker designed with Primeknit and Boost sole.',
     availableColors: ['#F5F5DC', '#808080', '#000000'],
@@ -176,7 +192,7 @@ export const allProducts = [
     color: 'Navy Blue with White stripes',
     price: 3499,
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1518002171953-a080ee817e1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YWRpZGFzJTIwYWRpbGV0dGUlMjBzbGlkZXN8ZW58MHx8fHwxNzU4MDI0OTI0fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1518002171953-a080ee817e1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YWRpZGFzJTIwYWRpbGV0dGUlMjBzbGlkZXN8ZW58MHx8fHwxNzU4MDI0OTI0fDA&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'adidas adilette slides',
     description: 'Casual slip-on slides, simple yet iconic.',
     availableColors: ['#000080', '#FFFFFF'],
@@ -189,7 +205,7 @@ export const allProducts = [
     color: 'Triple White (all white classic)',
     price: 8999,
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1636718281370-b5e3f51a5af2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxuaWtlJTIwYWlyJTIwZm9yY2V8ZW58MHx8fHwxNzU4MDIxODQ3fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1636718281370-b5e3f51a5af2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxuaWtlJTIwYWlyJTIwZm9yY2V8ZW58MHx8fHwxNzU4MDIxODQ3fDA&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'nike air force',
     description: 'Timeless basketball-inspired sneaker, versatile for casual wear.',
     availableColors: ['#FFFFFF', '#000000'],
@@ -202,7 +218,7 @@ export const allProducts = [
     color: 'Black with University Red accents',
     price: 12499,
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1660633777105-9521b3757393?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxuaWtlJTIwYWlyJTIwbWF4fGVufDB8fHx8MTc1ODAyMTg0N3ww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1660633777105-9521b3757393?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxuaWtlJTIwYWlyJTIwbWF4fGVufDB8fHx8MTc1ODAyMTg0N3ww&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'nike air max',
     description: 'Lifestyle sneaker with a large visible Air unit for soft cushioning.',
     availableColors: ['#000000', '#FF0000', '#FFFFFF'],
@@ -215,7 +231,7 @@ export const allProducts = [
     color: 'Bright Volt Green with White midsole',
     price: 19999,
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1739138054456-0aca1b90e4a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxuaWtlJTIwdmFwb3JmbHl8ZW58MHx8fHwxNzU4MDIxODQ3fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1739138054456-0aca1b90e4a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxuaWtlJTIwdmFwb3JmbHl8ZW58MHx8fHwxNzU4MDIxODQ3fDA&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'nike vaporfly',
     description: 'Elite running shoe designed for speed and marathon performance.',
     availableColors: ['#ADFF2F', '#FFFFFF', '#000000'],
@@ -228,7 +244,7 @@ export const allProducts = [
     color: 'White base with Varsity Blue overlays',
     price: 9499,
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1592962879424-fab5e296b7d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxuaWtlJTIwZHVuayUyMGxvd3xlbnwwfHx8fDE3NTgwMjE4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1592962879424-fab5e296b7d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxuaWtlJTIwZHVuayUyMGxvd3xlbnwwfHx8fDE3NTgwMjE4NDd8MA&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'nike dunk low',
     description: 'Popular streetwear sneaker, originally designed for basketball.',
     availableColors: ['#FFFFFF', '#0000CD', '#000000'],
@@ -254,7 +270,7 @@ export const allProducts = [
     color: 'White with Black swoosh',
     price: 8499,
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1596727673606-500a903fb8e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxuaWtlJTIwYmxhemVyfGVufDB8fHx8MTc1ODAyNDkyNHww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1596727673606-500a903fb8e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxuaWtlJTIwYmxhemVyfGVufDB8fHx8MTc1ODAyNDkyNHww&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'nike blazer',
     description: 'Retro basketball sneaker with old-school vibe and suede details.',
     availableColors: ['#FFFFFF', '#000000'],
@@ -280,7 +296,7 @@ export const allProducts = [
     color: 'White with Orange accents',
     price: 14499,
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1739132268718-53d64165d29a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuaWtlJTIwcnVubmluZyUyMHNob2V8ZW58MHx8fHwxNzU4MDI0OTIzfDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1739132268718-53d64165d29a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuaWtlJTIwcnVubmluZyUyMHNob2V8ZW58MHx8fHwxNzU4MDI0OTIzfDA&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'nike running shoe',
     description: 'High-performance running shoe with React foam cushioning.',
     availableColors: ['#FFFFFF', '#FFA500', '#000000'],
@@ -371,7 +387,7 @@ export const allProducts = [
     color: 'Dark Navy with Lime Green accents',
     price: 11499,
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1545289414-1c3cb1c06238?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxOXx8cHVtYXxlbnwwfHx8fDE3NTgwMjY4MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1545289414-1c3cb1c06238?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxOXx8cHVtYXxlbnwwfHx8fDE3NTgwMjY4MTJ8MA&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'puma voyage nitro',
     description: 'Trail running shoe with Nitro cushioning for comfort on rough terrain.',
     availableColors: ['#000080', '#32CD32'],
@@ -384,7 +400,7 @@ export const allProducts = [
     color: 'White with Gold logo details',
     price: 7499,
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1655476546240-d25fcff696bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwdW1hJTIwY2FsaSUyMHNuZWFrZXJ8ZW58MHx8fHwxNzU4MDI0OTI0fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1655476546240-d25fcff696bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwdW1hJTIwY2FsaSUyMHNuZWFrZXJ8ZW58MHx8fHwxNzU4MDI0OTI0fDA&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'puma cali sneaker',
     description: 'Casual sneaker with clean leather look, inspired by California vibes.',
     availableColors: ['#FFFFFF', '#FFD700'],
@@ -397,7 +413,7 @@ export const allProducts = [
     color: 'Purple with Red accents',
     price: 12999,
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1615204318936-5fb910ff2de3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwdW1hJTIwYmFza2V0YmFsbCUyMHNob2V8ZW58MHx8fHwxNzU4MDI0OTI0fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1615204318936-5fb910ff2de3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwdW1hJTIwYmFza2V0YmFsbCUyMHNob2V8ZW58MHx8fHwxNzU4MDI0OTI0fDA&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'puma basketball shoe',
     description: 'LaMelo Ball’s signature basketball shoe with bold futuristic style.',
     availableColors: ['#800080', '#FF0000'],
@@ -410,7 +426,7 @@ export const allProducts = [
     color: 'Navy Blue with White formstrip',
     price: 4999,
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1602504968646-5e26fd0725d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwdW1hJTIwc21hc2glMjBzaG9lfGVufDB8fHx8MTc1ODAyNDkyNHww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1602504968646-5e26fd0725d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwdW1hJTIwc21hc2glMjBzaG9lfGVufDB8fHx8MTc1ODAyNDkyNHww&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'puma smash shoe',
     description: 'Everyday lifestyle sneaker with suede finish and simple design.',
     availableColors: ['#000080', '#FFFFFF'],
@@ -423,7 +439,7 @@ export const allProducts = [
     color: 'Bright Orange with Black details',
     price: 13499,
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1715693754047-4c0b56576495?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwdW1hJTIwcnVubmluZyUyMHNob2V8ZW58MHx8fHwxNzU4MDI0OTI2fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1715693754047-4c0b56576495?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwdW1hJTIwcnVubmluZyUyMHNob2V8ZW58MHx8fHwxNzU4MDI0OTI2fDA&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'puma running shoe',
     description: 'Performance running shoe with responsive Nitro foam.',
     availableColors: ['#FFA500', '#000000'],
@@ -436,7 +452,7 @@ export const allProducts = [
     color: 'Yellow with Black accents',
     price: 15499,
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1551224197-50f10009befa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwdW1hJTIwZm9vdGJhbGwlMjBib290fGVufDB8fHx8MTc1ODAyNDkyNHww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1551224197-50f10009befa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwdW1hJTIwZm9vdGJhbGwlMjBib290fGVufDB8fHx8MTc1ODAyNDkyNHww&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'puma football boot',
     description: 'High-tech football boot built for agility and control.',
     availableColors: ['#FFFF00', '#000000'],
@@ -462,7 +478,7 @@ export const allProducts = [
     color: 'White with Silver detailing',
     price: 55999,
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1628413993904-94ecb60f1239?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxOXx8bmlrZXxlbnwwfHx8fDE3NTgwMjcwMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1628413993904-94ecb60f1239?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxOXx8bmlrZXxlbnwwfHx8fDE3NTgwMjcwMTZ8MA&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'prada americas cup',
     description: 'Iconic luxury sneaker originally designed for sailing, now a streetwear classic.',
     availableColors: ['#FFFFFF', '#C0C0C0'],
@@ -475,7 +491,7 @@ export const allProducts = [
     color: 'Polished Black leather',
     price: 74999,
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1521093470119-a3acdc43374a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxuaWtlfGVufDB8fHx8MTc1ODAyNzAxNnww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1521093470119-a3acdc43374a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxuaWtlfGVufDB8fHx8MTc1ODAyNzAxNnww&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'prada monolith loafer',
     description: 'Statement leather loafer with oversized sole for a luxury-meets-street vibe.',
     availableColors: ['#000000'],
@@ -501,7 +517,7 @@ export const allProducts = [
     color: 'Black with White sole',
     price: 68999,
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1529810313688-44ea1c2d81d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNHx8c2hvZXN8ZW58MHx8fHwxNzU4MDIyNDM0fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1529810313688-44ea1c2d81d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNHx8c2hvZXN8ZW58MHx8fHwxNzU4MDIyNDM0fDA&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'prada high top',
     description: 'High-top sneaker crafted in nylon with thick rubber sole for modern streetwear.',
     availableColors: ['#000000', '#FFFFFF'],
@@ -553,7 +569,7 @@ export const allProducts = [
     color: 'White with Grey detailing',
     price: 70499,
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1626298038175-e9f383124e1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwdW1hfGVufDB8fHx8MTc1ODAyNjgxMnww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1626298038175-e9f383124e1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwdW1hfGVufDB8fHx8MTc1ODAyNjgxMnww&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'prada knit shoe',
     description: 'Futuristic sneaker with flexible knit upper and thick rubber sole.',
     availableColors: ['#FFFFFF', '#808080'],

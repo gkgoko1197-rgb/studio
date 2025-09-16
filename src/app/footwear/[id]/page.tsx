@@ -4,7 +4,6 @@
 
 import { useState, useEffect } from 'react';
 import Image from 'next/image';
-import { useRouter } from 'next/navigation';
 import { Button } from '@/components/ui/button';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Label } from '@/components/ui/label';
@@ -16,11 +15,20 @@ import { useToast } from "@/hooks/use-toast"
 import { allProducts } from '@/lib/products';
 
 export default function ProductDetailPage({ params }: { params: { id: string } }) {
-  const router = useRouter();
   const { toast } = useToast();
   const product = allProducts.find(p => p.id === params.id);
   const [selectedColor, setSelectedColor] = useState(product?.availableColors[0]);
   const [selectedSize, setSelectedSize] = useState<string | null>(null);
+  const [isAdded, setIsAdded] = useState(false);
+
+
+  useEffect(() => {
+    if (!product || !selectedSize) return;
+
+    const cart = JSON.parse(localStorage.getItem('cart') || '[]');
+    const itemInCart = cart.some((item: any) => item.id === product.id && item.size === selectedSize);
+    setIsAdded(itemInCart);
+  }, [product, selectedSize]);
 
   if (!product) {
     return (
@@ -61,8 +69,11 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
     
     localStorage.setItem('cart', JSON.stringify(existingCart));
     window.dispatchEvent(new Event('storage'));
-    
-    router.push('/cart'); 
+    setIsAdded(true);
+    toast({
+        title: "Added to Cart",
+        description: `${product.name} (Size: ${selectedSize})`,
+    });
   };
 
   return (
@@ -133,8 +144,13 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
               </RadioGroup>
             </div>
 
-            <Button onClick={handleAddToCart} size="lg" className="w-full bg-yellow-500 hover:bg-yellow-600 text-black font-bold">
-              Add to Cart
+             <Button 
+                onClick={handleAddToCart} 
+                size="lg" 
+                className="w-full bg-yellow-500 hover:bg-yellow-600 text-black font-bold disabled:bg-green-500 disabled:text-white disabled:opacity-100"
+                disabled={isAdded}
+            >
+              {isAdded ? 'Added' : 'Add to Cart'}
             </Button>
           </div>
         </div>
