@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Heart, User, ShoppingCart } from 'lucide-react';
