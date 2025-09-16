@@ -9,7 +9,7 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 import { Badge } from '@/components/ui/badge';
 import Image from 'next/image';
 import { useToast } from '@/hooks/use-toast';
-import { Sparkles, Loader2, Bot, Search, Heart, User, ShoppingCart } from 'lucide-react';
+import { Sparkles, Loader2, Bot, Search, Heart, User, ShoppingCart, ArrowRight } from 'lucide-react';
 import { Hero } from './hero';
 
 const initialState = {
@@ -33,6 +33,25 @@ const NavLink = ({ href, children, sale = false }: { href: string; children: Rea
     {children}
   </a>
 );
+
+const FeaturedShoe = ({ name, description, imageUrl, imageHint, className }: { name: string, description: string, imageUrl: string, imageHint: string, className?: string }) => (
+  <div className={`relative group ${className}`}>
+    <Image
+      src={imageUrl}
+      alt={description}
+      width={600}
+      height={400}
+      className="object-cover w-full h-full"
+      data-ai-hint={imageHint}
+    />
+    <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors" />
+    <div className="absolute bottom-4 left-4 text-white">
+      <h3 className="font-bold text-lg">{name}</h3>
+      <p className="text-sm max-w-xs">{description}</p>
+    </div>
+  </div>
+);
+
 
 export default function KicksInfoPage() {
   const [state, formAction] = useFormState(getProductInfo, initialState);
@@ -73,6 +92,35 @@ export default function KicksInfoPage() {
       </header>
 
       <Hero />
+
+      <section className="py-12 px-4 md:px-6">
+        <div className="grid md:grid-cols-2 gap-4 max-w-7xl mx-auto">
+          <div className="grid grid-cols-2 grid-rows-2 gap-4">
+            <div className="relative col-span-1 row-span-1 flex items-center justify-center p-4 bg-white">
+               <Image src="https://picsum.photos/seed/shoe-red/600/400" alt="Red snake pattern shoe" width={600} height={400} className="object-contain max-h-full" data-ai-hint="red shoe" />
+            </div>
+            <div className="relative col-span-1 row-span-1 flex flex-col items-center justify-center p-8 bg-white text-black text-center">
+              <h3 className="text-lg font-bold">NIKE AIR FORCE 1 LOW CANVAS</h3>
+              <p className="text-sm">In a sea of basic AF1s, stand out a bit more.</p>
+            </div>
+            <div className="relative col-span-1 row-span-1 flex flex-col items-center justify-center p-8 bg-white text-black text-center">
+               <h3 className="text-lg font-bold">adidas Originals SUPERSTAR II</h3>
+              <p className="text-sm">The Year of the Snake catches the eye every time.</p>
+            </div>
+             <div className="relative col-span-1 row-span-1 flex items-center justify-center p-4 bg-white">
+              <Image src="https://picsum.photos/seed/shoe-tan/600/400" alt="Tan suede shoe" width={600} height={400} className="object-contain max-h-full" data-ai-hint="tan shoe" />
+            </div>
+          </div>
+          <div className="relative min-h-[400px] md:min-h-0">
+            <Image src="https://picsum.photos/seed/beyond-basics/600/800" alt="Model wearing standout shoes" fill className="object-cover" data-ai-hint="stylish shoes fashion" />
+            <div className="absolute inset-0 bg-black/30 flex flex-col justify-center items-start p-12 text-white">
+              <h2 className="text-5xl font-bold">BEYOND BASICS</h2>
+              <p className="text-lg mt-2">UNCOMMON MATERIALS AND STANDOUT TEXTURES</p>
+              <Button variant="link" className="text-white mt-4 p-0">EXPLORE <ArrowRight className="ml-2" /></Button>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <main className="flex-1 w-full px-4 py-8 mx-auto md:px-6 flex flex-col items-center justify-center">
         <div className="w-full max-w-2xl">
