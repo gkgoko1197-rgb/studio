@@ -290,7 +290,7 @@ const allProducts = [
   }
 ];
 
-const brands = [...new Set(allProducts.map(p => p.brand))];
+const brands = [...new Set(allProducts.map(p => p.brand.startsWith('adidas') ? 'Adidas' : p.brand))];
 
 
 const FilterDropdown = ({ title, items, selected, onFilterChange }: { title: string; items: string[]; selected: Record<string, boolean>; onFilterChange: (item: string, checked: boolean) => void }) => {
@@ -337,7 +337,7 @@ const ProductCard = ({ product }: { product: typeof allProducts[0] }) => {
                 alt={product.name}
                 width={400}
                 height={400}
-                className="object-contain w-full h-full p-4"
+                className="object-cover w-full h-full"
                 data-ai-hint={product.imageHint}
                 />
             </div>
@@ -375,7 +375,8 @@ export default function NewArrivalPage() {
     const filteredProducts = allProducts.filter(product => {
         const selected = Object.keys(selectedBrands).filter(b => selectedBrands[b]);
         if (selected.length === 0) return true;
-        return selected.includes(product.brand);
+        const productBrand = product.brand.startsWith('adidas') ? 'Adidas' : product.brand;
+        return selected.includes(productBrand);
     });
 
   return (
@@ -421,3 +422,5 @@ export default function NewArrivalPage() {
     </div>
   );
 }
+
+    
