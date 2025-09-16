@@ -398,7 +398,7 @@ export default function NewArrivalPage() {
 
         <section className="mb-8 w-full bg-white text-black py-8">
           <div className="container mx-auto px-4">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center rounded-lg">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
               <div className="flex justify-around">
                 <div>
                   <h3 className="text-red-600 font-bold mb-2">VIEW ALL</h3>
@@ -423,13 +423,13 @@ export default function NewArrivalPage() {
               </div>
               <div className="grid grid-cols-2 gap-4">
                 <div className="relative aspect-[3/4] overflow-hidden rounded-lg">
-                  <Image src="https://picsum.photos/seed/men-fashion/600/800" alt="Men's Fashion" fill className="object-cover" data-ai-hint="male model fashion" />
+                  <Image src="https://images.unsplash.com/photo-1554140863-3c45f1a813cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYWxlJTIwbW9kZWwlMjBmYXNoaW9ufGVufDB8fHx8MTc1ODAyMzYwNHww&ixlib=rb-4.1.0&q=80&w=1080" alt="Men's Fashion" fill className="object-cover" data-ai-hint="male model fashion" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end justify-center p-4">
                     <h3 className="text-white font-bold text-2xl">MEN</h3>
                   </div>
                 </div>
                 <div className="relative aspect-[3/4] overflow-hidden rounded-lg">
-                  <Image src="https://picsum.photos/seed/women-fashion/600/800" alt="Women's Fashion" fill className="object-cover" data-ai-hint="female model fashion" />
+                  <Image src="https://images.unsplash.com/photo-1546536133-d1b07a9c768e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmZW1hbGUlMjBtb2RlbCUyMGZhc2hpb258ZW58MHx8fHwxNzU4MDIzNjA0fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Women's Fashion" fill className="object-cover" data-ai-hint="female model fashion" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end justify-center p-4">
                     <h3 className="text-white font-bold text-2xl">WOMEN</h3>
                   </div>
@@ -470,3 +470,6 @@ export default function NewArrivalPage() {
     </div>
   );
 }
+
+
+    
