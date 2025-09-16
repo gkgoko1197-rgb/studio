@@ -7,7 +7,7 @@ import { StarRating } from '@/components/star-rating';
 
 const brands = [
   { name: 'adidas originals', logo: 'https://images.unsplash.com/photo-1658087252613-a4d09bf7a64c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhZGlkYXMlMjBvcmlnaW5hbHMlMjBsb2dvfGVufDB8fHx8MTc1ODAxOTU3OXww&ixlib=rb-4.1.0&q=80&w=1080', url: 'https://www.adidas.com', rating: 4 },
-  { name: 'Asics', logo: 'https://images.unsplash.com/photo-1660620835342-87c0e4c60800?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxBc2ljcyUyMGxvZ298ZW58MHx8fHwxNzU4MDE5NTc4fDA&ixlib=rb-4.1.0&q=80&w=1080', url: 'https://www.asics.com', rating: 3 },
+  { name: 'Asics', logo: 'https://images.unsplash.com/photo-1660620835342-87c0e4c60800?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHxBc2ljcyUyMGxvZ298ZW58MHx8fHwxNzU4MDE5NTc4fDA&ixlib=rb-4.1.0&q=80&w=1080', url: 'https://www.asics.com', rating: 3 },
   { name: 'Aries', logo: 'https://images.unsplash.com/photo-1653499676737-becf2c9562c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxBcmllcyUyMGxvZ298ZW58MHx8fHwxNzU4MDE5NTc4fDA&ixlib=rb-4.1.0&q=80&w=1080', url: 'https://www.ariesarise.com', rating: 4.5 },
   { name: 'Almost Gods', logo: 'https://images.unsplash.com/photo-1576570474501-125cfb390d7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxBbG1vc3QlMjBHb2RzJTIwbG9nb3xlbnwwfHx8fDE3NTgwMTk1Nzh8MA&ixlib=rb-4.1.0&q=80&w=1080', url: 'https://almostgods.com', rating: 3.1 },
   { name: 'Billionaire Boys Club', logo: 'https://images.unsplash.com/photo-1639270600602-b53ceeb9661a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxCaWxsaW9uYWlyZSUyMEJveXMlMjBDbHViJTIwbG9nb3xlbnwwfHx8fDE3NTgwMTk1Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080', url: 'https://www.bbcicecream.com', rating: 4.2 },
@@ -56,22 +56,22 @@ export default function BrandsPage() {
       <Header />
       <main className="flex-grow bg-white text-black py-8">
         <div className="container mx-auto px-4">
-            <h1 className="text-3xl font-headline font-bold mb-8 text-center uppercase tracking-wider">Brands</h1>
+            <h1 className="text-3xl font-headline font-bold mb-8 text-center uppercase tracking-wider text-white">Brands</h1>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8">
             {brands.map((brand) => (
                 <Link href={brand.url} key={brand.name} target="_blank" rel="noopener noreferrer" className="group">
-                <div className="bg-card border border-border rounded-lg p-4 flex flex-col items-center justify-center aspect-square transition-all duration-300 ease-in-out group-hover:shadow-lg group-hover:-translate-y-1">
+                <div className="bg-card border border-border rounded-lg p-4 flex flex-col items-center justify-center aspect-square transition-all duration-300 ease-in-out group-hover:shadow-lg group-hover:-translate-y-1 h-48 w-48 mx-auto">
                     <div className="w-full h-24 relative mb-2 flex items-center justify-center">
                     <Image
                         src={brand.logo}
                         alt={`${brand.name} logo`}
                         width={128}
                         height={96}
-                        className="object-contain w-full h-full"
+                        className="object-contain max-w-full max-h-full"
                         data-ai-hint={`${brand.name} logo`}
                     />
                     </div>
-                    <p className="text-center font-semibold capitalize mb-2">{brand.name}</p>
+                    <p className="text-center font-semibold uppercase mb-2 text-white">{brand.name}</p>
                     <StarRating rating={brand.rating} />
                 </div>
                 </Link>
