@@ -125,6 +125,61 @@ const allProducts = [
     description: 'Durable outdoor hiking shoe with waterproof Gore-Tex lining.'
   },
   {
+    id: 'adidas-gazelle',
+    brand: 'Adidas',
+    name: 'Adidas Gazelle',
+    color: 'Collegiate Green with White stripes',
+    price: '7,499',
+    rating: 4,
+    imageUrl: 'https://images.unsplash.com/photo-1628429437852-39ab3f75a7a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhZGlkYXMlMjBnYXplbGxlfGVufDB8fHx8MTc1ODMyMTUyNXww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageHint: 'adidas gazelle',
+    description: 'Retro-inspired suede sneaker, lightweight and stylish for daily wear.'
+  },
+  {
+    id: 'adidas-forum-low',
+    brand: 'Adidas',
+    name: 'Adidas Forum Low',
+    color: 'Cloud White with Blue accents',
+    price: '9,499',
+    rating: 4,
+    imageUrl: 'https://images.unsplash.com/photo-1633935552368-f245fb7986c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhZGlkYXMlMjBmb3J1bSUyMGxvd3xlbnwwfHx8fDE3NTgzMjE1MjV8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageHint: 'adidas forum low',
+    description: '80s basketball classic reimagined with modern comfort.'
+  },
+  {
+    id: 'adidas-yeezy-boost-350-v2',
+    brand: 'Adidas',
+    name: 'Adidas Yeezy Boost 350 V2',
+    color: 'Light Beige with Grey tint',
+    price: '21,999',
+    rating: 5,
+    imageUrl: 'https://images.unsplash.com/photo-1594297424258-c99b9a69d3f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhZGlkYXMlMjB5ZWV6eSUyMGJvb3N0JTIwMzUwJTIwdjJ8ZW58MHx8fHwxNzU4MzIxNTI2fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageHint: 'adidas yeezy boost',
+    description: 'Iconic lifestyle sneaker designed with Primeknit and Boost sole.'
+  },
+  {
+    id: 'adidas-ozweego',
+    brand: 'Adidas',
+    name: 'Adidas OZWEEGO',
+    color: 'Black with Neon Green highlights',
+    price: '10,499',
+    rating: 4,
+    imageUrl: 'https://images.unsplash.com/photo-1579549354067-c1c390940319?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhZGlkYXMlMjBvemVlZ298ZW58MHx8fHwxNzU4MzIxNTI2fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageHint: 'adidas ozweego',
+    description: 'Chunky sneaker with futuristic design and Adiprene cushioning.'
+  },
+  {
+    id: 'adidas-adilette-slides',
+    brand: 'Adidas',
+    name: 'Adidas Adilette Slides',
+    color: 'Navy Blue with White stripes',
+    price: '3,499',
+    rating: 4,
+    imageUrl: 'https://images.unsplash.com/photo-1563821819385-a40197a1a094?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhZGlkYXMlMjBhZGlsZXR0ZSUyMHNsaWRlc3xlbnwwfHx8fDE3NTgzMjE1MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageHint: 'adidas adilette slides',
+    description: 'Casual slip-on slides, simple yet iconic.'
+  },
+  {
     id: 'nike-air-force-1-07',
     brand: 'Nike',
     name: 'Nike Air Force 1 ’07',
@@ -178,6 +233,61 @@ const allProducts = [
     imageUrl: 'https://images.unsplash.com/photo-1617092548280-1ee1e99fd61d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxuaWtlJTIwcGVnYXN1cyUyMHRyYWlsfGVufDB8fHx8MTc1ODAyMTg0N3ww&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'nike pegasus trail',
     description: 'Trail running shoe with waterproof Gore-Tex for outdoor adventures.'
+  },
+  {
+    id: 'nike-blazer-mid-77-vintage',
+    brand: 'Nike',
+    name: 'Nike Blazer Mid ’77 Vintage',
+    color: 'White with Black swoosh',
+    price: '8,499',
+    rating: 4,
+    imageUrl: 'https://images.unsplash.com/photo-1607522370275-f14206abe5d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuaWtlJTIwYmxhemVyfGVufDB8fHx8MTc1ODMyMTUyNnww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageHint: 'nike blazer',
+    description: 'Retro basketball sneaker with old-school vibe and suede details.'
+  },
+  {
+    id: 'nike-air-jordan-1-mid-new',
+    brand: 'Nike',
+    name: 'Nike Air Jordan 1 Mid',
+    color: 'Red/Black/White (Chicago edition)',
+    price: '13,999',
+    rating: 5,
+    imageUrl: 'https://images.unsplash.com/photo-1511556820780-d912e42b4980?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuaWtlJTIwYWlyJTIwam9yZGFuJTIwMSUyMG1pZHxlbnwwfHx8fDE3NTgzMjE1MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageHint: 'air jordan 1 mid',
+    description: 'Iconic Jordan sneaker blending style and basketball heritage.'
+  },
+  {
+    id: 'nike-react-infinity-run-flyknit-3',
+    brand: 'Nike',
+    name: 'Nike React Infinity Run Flyknit 3',
+    color: 'White with Orange accents',
+    price: '14,499',
+    rating: 5,
+    imageUrl: 'https://images.unsplash.com/photo-1542291026-7eec264c27ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuaWtlJTIwcmVuaW5nJTIwc2hvZXxlbnwwfHx8fDE3NTgzMjE1MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageHint: 'nike running shoe',
+    description: 'High-performance running shoe with React foam cushioning.'
+  },
+  {
+    id: 'nike-air-max-90',
+    brand: 'Nike',
+    name: 'Nike Air Max 90',
+    color: 'Grey with Infrared highlights',
+    price: '10,499',
+    rating: 4,
+    imageUrl: 'https://images.unsplash.com/photo-1560769629-975ec94e6a86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuaWtlJTIwYWlyJTIwbWF4JTIwOTB8ZW58MHx8fHwxNzU4MzIxNTI3fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageHint: 'nike air max 90',
+    description: 'Classic lifestyle runner with visible Air unit and timeless design.'
+  },
+  {
+    id: 'nike-lebron-witness-7',
+    brand: 'Nike',
+    name: 'Nike LeBron Witness 7',
+    color: 'Black with Gold details',
+    price: '11,499',
+    rating: 5,
+    imageUrl: 'https://images.unsplash.com/photo-1592018809164-3e215357eda3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuaWtlJTIwbGVicm9uJTIwc2hvZXxlbnwwfHx8fDE3NTgzMjE1MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageHint: 'nike lebron shoe',
+    description: 'Basketball shoe built for speed, power, and lightweight stability.'
   },
   {
     id: 'puma-rs-x3-puzzle',
@@ -235,6 +345,61 @@ const allProducts = [
     description: 'Trail running shoe with Nitro cushioning for comfort on rough terrain.'
   },
   {
+    id: 'puma-cali-star',
+    brand: 'Puma',
+    name: 'Puma Cali Star',
+    color: 'White with Gold logo details',
+    price: '7,499',
+    rating: 4,
+    imageUrl: 'https://images.unsplash.com/photo-1527010154944-8c43d81d137f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwdW1hJTIwY2FsaSUyMHNuZWFrZXJ8ZW58MHx8fHwxNzU4MzIxNTI3fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageHint: 'puma cali sneaker',
+    description: 'Casual sneaker with clean leather look, inspired by California vibes.'
+  },
+  {
+    id: 'puma-mb-02-basketball',
+    brand: 'Puma',
+    name: 'Puma MB.02 Basketball',
+    color: 'Purple with Red accents',
+    price: '12,999',
+    rating: 5,
+    imageUrl: 'https://images.unsplash.com/photo-1633171822794-a4b5b4a6b2a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwdW1hJTIwYmFza2V0YmFsbCUyMHNob2V8ZW58MHx8fHwxNzU4MzIxNTI3fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageHint: 'puma basketball shoe',
+    description: 'LaMelo Ball’s signature basketball shoe with bold futuristic style.'
+  },
+  {
+    id: 'puma-smash-v2',
+    brand: 'Puma',
+    name: 'Puma Smash v2',
+    color: 'Navy Blue with White formstrip',
+    price: '4,999',
+    rating: 4,
+    imageUrl: 'https://images.unsplash.com/photo-1596704018118-2c2a5b9d7a2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwdW1hJTIwc21hc2glMjBzaG9lfGVufDB8fHx8MTc1ODMyMTUyN3ww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageHint: 'puma smash shoe',
+    description: 'Everyday lifestyle sneaker with suede finish and simple design.'
+  },
+  {
+    id: 'puma-deviate-nitro-2',
+    brand: 'Puma',
+    name: 'Puma Deviate Nitro 2',
+    color: 'Bright Orange with Black details',
+    price: '13,499',
+    rating: 5,
+    imageUrl: 'https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwdW1hJTIwcnVubmluZyUyMHNob2V8ZW58MHx8fHwxNzU4MzIxNTI3fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageHint: 'puma running shoe',
+    description: 'Performance running shoe with responsive Nitro foam.'
+  },
+  {
+    id: 'puma-future-z-1-4-fg-ag',
+    brand: 'Puma',
+    name: 'Puma Future Z 1.4 FG/AG',
+    color: 'Yellow with Black accents',
+    price: '15,499',
+    rating: 4,
+    imageUrl: 'https://images.unsplash.com/photo-1575444754962-d5a242a48383?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwdW1hJTIwZm9vdGJhbGwlMjBib290fGVufDB8fHx8MTc1ODMyMTUyN3ww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageHint: 'puma football boot',
+    description: 'High-tech football boot built for agility and control.'
+  },
+  {
     id: 'prada-cloudbust-thunder',
     brand: 'Prada',
     name: 'Prada Cloudbust Thunder',
@@ -288,6 +453,61 @@ const allProducts = [
     imageUrl: 'https://images.unsplash.com/photo-1529810313688-44ea1c2d81d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNHx8c2hvZXN8ZW58MHx8fHwxNzU4MDIyNDM0fDA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'prada high top',
     description: 'High-top sneaker crafted in nylon with thick rubber sole for modern streetwear.'
+  },
+  {
+    id: 'prada-linea-rossa-runner',
+    brand: 'Prada',
+    name: 'Prada Linea Rossa Runner',
+    color: 'Grey with Red Prada stripe',
+    price: '65,999',
+    rating: 4,
+    imageUrl: 'https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcmFkYSUyMHJ1bm5lciUyMHNob2V8ZW58MHx8fHwxNzU4MzIxNTI4fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageHint: 'prada runner shoe',
+    description: 'Sporty yet luxury sneaker from the Linea Rossa collection.'
+  },
+  {
+    id: 'prada-downtown-high-top',
+    brand: 'Prada',
+    name: 'Prada Downtown High-Top',
+    color: 'White with Black details',
+    price: '72,999',
+    rating: 5,
+    imageUrl: 'https://images.unsplash.com/photo-1562183241-b937e95585b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcmFkYSUyMGhpZ2glMjB0b3AlMjBzaG9lfGVufDB8fHx8MTc1ODMyMTUyOHww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageHint: 'prada high top shoe',
+    description: 'Luxury high-top sneaker for urban streetwear styling.'
+  },
+  {
+    id: 'prada-slip-on-leather-sneaker',
+    brand: 'Prada',
+    name: 'Prada Slip-On Leather Sneaker',
+    color: 'Polished Black',
+    price: '66,499',
+    rating: 4,
+    imageUrl: 'https://images.unsplash.com/photo-1608231387042-89d0ac72c839?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcmFkYSUyMHNsipb24lMjBzaG9lfGVufDB8fHx8MTc1ODMyMTUyOHww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageHint: 'prada slipon shoe',
+    description: 'Minimal luxury slip-on crafted in fine Italian leather.'
+  },
+  {
+    id: 'prada-technical-knit-sneaker',
+    brand: 'Prada',
+    name: 'Prada Technical Knit Sneaker',
+    color: 'White with Grey detailing',
+    price: '70,499',
+    rating: 5,
+    imageUrl: 'https://images.unsplash.com/photo-1543508282-6c1f427f732f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcmFkYSUyMGtuaXQlMjBzaG9lfGVufDB8fHx8MTc1ODMyMTUyOHww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageHint: 'prada knit shoe',
+    description: 'Futuristic sneaker with flexible knit upper and thick rubber sole.'
+  },
+  {
+    id: 'prada-derby-lace-up-shoe',
+    brand: 'Prada',
+    name: 'Prada Derby Lace-Up Shoe',
+    color: 'Glossy Black',
+    price: '78,999',
+    rating: 4,
+    imageUrl: 'https://images.unsplash.com/photo-1549497531-64f19541a547?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcmFkYSUyMGxhY2V1cCUyMHNob2V8ZW58MHx8fHwxNzU4MzIxNTI4fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageHint: 'prada laceup shoe',
+    description: 'Formal-meets-street shoe crafted in premium leather with chunky sole.'
   }
 ];
 
