@@ -229,7 +229,7 @@ const allProducts = [
     color: 'Dark Navy with Lime Green accents',
     price: '11,499',
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1582976973525-22278e3589c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwdW1hJTIwdm95YWdlJTIwbml0cm98ZW58MHx8fHwxNzU4MDIxODQ3fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1512374382149-233c42b6a83b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzaG9lc3xlbnwwfHx8fDE3NTgwMjI0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'puma voyage nitro',
     description: 'Trail running shoe with Nitro cushioning for comfort on rough terrain.'
   },
@@ -428,5 +428,6 @@ export default function NewArrivalPage() {
     
 
     
+
 
 
