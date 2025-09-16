@@ -27,7 +27,7 @@ import { Footer } from '@/components/footer';
 import { cn } from '@/lib/utils';
 
 
-const products = [
+const allProducts = [
   {
     id: 'samba-og',
     brand: 'adidas Originals',
@@ -68,10 +68,232 @@ const products = [
     imageUrl: 'https://images.unsplash.com/photo-1623816874982-aab879ea7073?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYXNrZXRiYWxsJTIwc2hvZXxlbnwwfHx8fDE3NTgwMTM1NDh8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'basketball shoe',
   },
+    {
+    id: 'adidas-ultraboost-22',
+    brand: 'Adidas',
+    name: 'Adidas Ultraboost 22',
+    color: 'Core Black with Solar Red accents',
+    price: '14,999',
+    rating: 5,
+    imageUrl: 'https://picsum.photos/seed/ultraboost/400/400',
+    imageHint: 'adidas ultraboost',
+    description: 'Premium running shoe with Boost cushioning for comfort and energy return.'
+  },
+  {
+    id: 'adidas-stan-smith',
+    brand: 'Adidas',
+    name: 'Adidas Stan Smith',
+    color: 'Cloud White with Green heel tab',
+    price: '8,499',
+    rating: 4,
+    imageUrl: 'https://picsum.photos/seed/stansmith/400/400',
+    imageHint: 'adidas stan smith',
+    description: 'Classic lifestyle sneaker, minimalist design, versatile for daily wear.'
+  },
+  {
+    id: 'adidas-nmd-r1',
+    brand: 'Adidas',
+    name: 'Adidas NMD_R1',
+    color: 'Grey Three with Core Black and Solar Yellow highlights',
+    price: '12,999',
+    rating: 4,
+    imageUrl: 'https://picsum.photos/seed/nmd/400/400',
+    imageHint: 'adidas nmd',
+    description: 'Streetwear sneaker with modern knit design and responsive midsole.'
+  },
+  {
+    id: 'adidas-predator-accuracy',
+    brand: 'Adidas',
+    name: 'Adidas Predator Accuracy',
+    color: 'Bright Red with White stripes',
+    price: '10,499',
+    rating: 4,
+    imageUrl: 'https://picsum.photos/seed/predator/400/400',
+    imageHint: 'adidas predator',
+    description: 'Football/soccer shoe designed for precision, grip, and control.'
+  },
+  {
+    id: 'adidas-terrex-swift-r3-gtx',
+    brand: 'Adidas',
+    name: 'Adidas Terrex Swift R3 GTX',
+    color: 'Carbon Black with Blue details',
+    price: '13,499',
+    rating: 5,
+    imageUrl: 'https://picsum.photos/seed/terrex/400/400',
+    imageHint: 'adidas terrex',
+    description: 'Durable outdoor hiking shoe with waterproof Gore-Tex lining.'
+  },
+  {
+    id: 'nike-air-force-1-07',
+    brand: 'Nike',
+    name: 'Nike Air Force 1 ’07',
+    color: 'Triple White (all white classic)',
+    price: '8,999',
+    rating: 5,
+    imageUrl: 'https://picsum.photos/seed/airforce1/400/400',
+    imageHint: 'nike air force',
+    description: 'Timeless basketball-inspired sneaker, versatile for casual wear.'
+  },
+  {
+    id: 'nike-air-max-270',
+    brand: 'Nike',
+    name: 'Nike Air Max 270',
+    color: 'Black with University Red accents',
+    price: '12,499',
+    rating: 4,
+    imageUrl: 'https://picsum.photos/seed/airmax270/400/400',
+    imageHint: 'nike air max',
+    description: 'Lifestyle sneaker with a large visible Air unit for soft cushioning.'
+  },
+  {
+    id: 'nike-zoomx-vaporfly-next-2',
+    brand: 'Nike',
+    name: 'Nike ZoomX Vaporfly NEXT% 2',
+    color: 'Bright Volt Green with White midsole',
+    price: '19,999',
+    rating: 5,
+    imageUrl: 'https://picsum.photos/seed/vaporfly/400/400',
+    imageHint: 'nike vaporfly',
+    description: 'Elite running shoe designed for speed and marathon performance.'
+  },
+  {
+    id: 'nike-dunk-low-retro',
+    brand: 'Nike',
+    name: 'Nike Dunk Low Retro',
+    color: 'White base with Varsity Blue overlays',
+    price: '9,499',
+    rating: 4,
+    imageUrl: 'https://picsum.photos/seed/dunklow/400/400',
+    imageHint: 'nike dunk low',
+    description: 'Popular streetwear sneaker, originally designed for basketball.'
+  },
+  {
+    id: 'nike-pegasus-trail-4-gtx',
+    brand: 'Nike',
+    name: 'Nike Pegasus Trail 4 GTX',
+    color: 'Black with Dark Smoke Grey and Blue details',
+    price: '13,999',
+    rating: 5,
+    imageUrl: 'https://picsum.photos/seed/pegasus/400/400',
+    imageHint: 'nike pegasus trail',
+    description: 'Trail running shoe with waterproof Gore-Tex for outdoor adventures.'
+  },
+  {
+    id: 'puma-rs-x3-puzzle',
+    brand: 'Puma',
+    name: 'Puma RS-X³ Puzzle',
+    color: 'White with Multicolor overlays (Blue, Red, Yellow accents)',
+    price: '8,499',
+    rating: 4,
+    imageUrl: 'https://picsum.photos/seed/pumarsx/400/400',
+    imageHint: 'puma rsx',
+    description: 'Chunky retro-inspired sneaker with bold design and extra comfort.'
+  },
+  {
+    id: 'puma-future-rider-play-on',
+    brand: 'Puma',
+    name: 'Puma Future Rider Play On',
+    color: 'Black base with Neon Green and Red details',
+    price: '7,999',
+    rating: 4,
+    imageUrl: 'https://picsum.photos/seed/pumarider/400/400',
+    imageHint: 'puma future rider',
+    description: 'Lightweight street sneaker inspired by classic 80s running shoes.'
+  },
+  {
+    id: 'puma-suede-classic-xxi',
+    brand: 'Puma',
+    name: 'Puma Suede Classic XXI',
+    color: 'Forest Green with White sole and formstrip',
+    price: '6,999',
+    rating: 4,
+    imageUrl: 'https://picsum.photos/seed/pumasuede/400/400',
+    imageHint: 'puma suede',
+    description: 'Iconic lifestyle sneaker with soft suede upper, casual and timeless.'
+  },
+  {
+    id: 'puma-ultra-match-fg-ag',
+    brand: 'Puma',
+    name: 'Puma Ultra Match FG/AG',
+    color: 'Fiery Orange with Black Puma logo',
+    price: '9,499',
+    rating: 4,
+    imageUrl: 'https://picsum.photos/seed/pumaultra/400/400',
+    imageHint: 'puma ultra match',
+    description: 'Football shoe built for speed and agility on firm/astro grass.'
+  },
+  {
+    id: 'puma-voyage-nitro-2',
+    brand: 'Puma',
+    name: 'Puma Voyage Nitro 2',
+    color: 'Dark Navy with Lime Green accents',
+    price: '11,499',
+    rating: 5,
+    imageUrl: 'https://picsum.photos/seed/pumavoyage/400/400',
+    imageHint: 'puma voyage nitro',
+    description: 'Trail running shoe with Nitro cushioning for comfort on rough terrain.'
+  },
+  {
+    id: 'prada-cloudbust-thunder',
+    brand: 'Prada',
+    name: 'Prada Cloudbust Thunder',
+    color: 'Black with White midsole',
+    price: '69,999',
+    rating: 5,
+    imageUrl: 'https://picsum.photos/seed/pradacloudbust/400/400',
+    imageHint: 'prada cloudbust',
+    description: 'Bold futuristic sneaker with chunky sole and technical design.'
+  },
+  {
+    id: 'prada-americas-cup-sneaker',
+    brand: 'Prada',
+    name: 'Prada America’s Cup Sneaker',
+    color: 'White with Silver detailing',
+    price: '55,999',
+    rating: 5,
+    imageUrl: 'https://picsum.photos/seed/pradacup/400/400',
+    imageHint: 'prada americas cup',
+    description: 'Iconic luxury sneaker originally designed for sailing, now a streetwear classic.'
+  },
+  {
+    id: 'prada-monolith-loafer',
+    brand: 'Prada',
+    name: 'Prada Monolith Loafer',
+    color: 'Polished Black leather',
+    price: '74,999',
+    rating: 5,
+    imageUrl: 'https://picsum.photos/seed/pradamonolith/400/400',
+    imageHint: 'prada monolith loafer',
+    description: 'Statement leather loafer with oversized sole for a luxury-meets-street vibe.'
+  },
+  {
+    id: 'prada-downtown-sneaker',
+    brand: 'Prada',
+    name: 'Prada Downtown Sneaker',
+    color: 'White with Red Prada logo stripe',
+    price: '62,499',
+    rating: 4,
+    imageUrl: 'https://picsum.photos/seed/pradadowntown/400/400',
+    imageHint: 'prada downtown sneaker',
+    description: 'Sleek low-top sneaker combining luxury and casual everyday style.'
+  },
+  {
+    id: 'prada-wheel-nylon-high-top',
+    brand: 'Prada',
+    name: 'Prada Wheel Nylon High-Top',
+    color: 'Black with White sole',
+    price: '68,999',
+    rating: 4,
+    imageUrl: 'https://picsum.photos/seed/pradawheel/400/400',
+    imageHint: 'prada high top',
+    description: 'High-top sneaker crafted in nylon with thick rubber sole for modern streetwear.'
+  }
 ];
 
-const FilterDropdown = ({ title, items }: { title: string; items: string[] }) => {
-  const [selected, setSelected] = useState<Record<string, boolean>>({});
+const brands = [...new Set(allProducts.map(p => p.brand.includes('adidas') ? 'Adidas' : p.brand))];
+
+
+const FilterDropdown = ({ title, items, selected, onFilterChange }: { title: string; items: string[]; selected: Record<string, boolean>; onFilterChange: (item: string, checked: boolean) => void }) => {
 
   return (
     <DropdownMenu>
@@ -85,7 +307,7 @@ const FilterDropdown = ({ title, items }: { title: string; items: string[] }) =>
             <DropdownMenuCheckboxItem
             key={item}
             checked={selected[item] || false}
-            onCheckedChange={(checked) => setSelected(prev => ({...prev, [item]: !!checked}))}
+            onCheckedChange={(checked) => onFilterChange(item, !!checked)}
           >
             {item}
           </DropdownMenuCheckboxItem>
@@ -95,7 +317,7 @@ const FilterDropdown = ({ title, items }: { title: string; items: string[] }) =>
   )
 }
 
-const ProductCard = ({ product }: { product: typeof products[0] }) => {
+const ProductCard = ({ product }: { product: typeof allProducts[0] }) => {
     const [isFavorite, setIsFavorite] = useState(false);
 
     const toggleFavorite = (e: React.MouseEvent) => {
@@ -144,6 +366,19 @@ const ProductCard = ({ product }: { product: typeof products[0] }) => {
 }
 
 export default function NewArrivalPage() {
+    const [selectedBrands, setSelectedBrands] = useState<Record<string, boolean>>({});
+
+    const handleBrandFilterChange = (brand: string, checked: boolean) => {
+        setSelectedBrands(prev => ({...prev, [brand]: checked}));
+    };
+
+    const filteredProducts = allProducts.filter(product => {
+        const selected = Object.keys(selectedBrands).filter(b => selectedBrands[b]);
+        if (selected.length === 0) return true;
+        const brand = product.brand.includes('adidas') ? 'Adidas' : product.brand;
+        return selected.includes(brand);
+    });
+
   return (
     <div className="flex flex-col min-h-screen bg-background text-foreground">
     <Header />
@@ -158,7 +393,7 @@ export default function NewArrivalPage() {
 
         <div className="flex flex-wrap items-center gap-4 mb-8">
           <div className="flex flex-wrap gap-4">
-            <FilterDropdown title="Brand" items={["Adidas", "Nike", "Puma", "Prada"]} />
+            <FilterDropdown title="Brand" items={brands} selected={selectedBrands} onFilterChange={handleBrandFilterChange}/>
           </div>
           <div className="flex items-center gap-2 ml-auto">
             <span className="text-sm font-medium">Sort by:</span>
@@ -177,7 +412,7 @@ export default function NewArrivalPage() {
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
-          {products.map((product) => (
+          {filteredProducts.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}
         </div>
