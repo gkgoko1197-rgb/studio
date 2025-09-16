@@ -483,7 +483,7 @@ const allProducts = [
     color: 'Polished Black',
     price: '66,499',
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1608231387042-89d0ac72c839?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcmFkYSUyMHNsipb24lMjBzaG9lfGVufDB8fHx8MTc1ODMyMTUyOHww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1608231387042-89d0ac72c839?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcmFkYSUyMHNsaXBvbiUyMHNob2V8ZW58MHx8fHwxNzU4MzI4MjYzfDA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'prada slipon shoe',
     description: 'Minimal luxury slip-on crafted in fine Italian leather.'
   },
@@ -494,7 +494,7 @@ const allProducts = [
     color: 'White with Grey detailing',
     price: '70,499',
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1543508282-6c1f427f732f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcmFkYSUyMGtuaXQlMjBzaG9lfGVufDB8fHx8MTc1ODMyMTUyOHww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1543508282-6c1f427f732f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcmFkYSUyMGtuaXQlMjBzaG9lfGVufDB8fHx8MTc1ODMyODI2M3ww&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'prada knit shoe',
     description: 'Futuristic sneaker with flexible knit upper and thick rubber sole.'
   },
@@ -505,7 +505,7 @@ const allProducts = [
     color: 'Glossy Black',
     price: '78,999',
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1549497531-64f19541a547?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcmFkYSUyMGxhY2V1cCUyMHNob2V8ZW58MHx8fHwxNzU4MzIxNTI4fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1549497531-64f19541a547?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcmFkYSUyMGxhY2V1cCUyMHNob2V8ZW58MHx8fHwxNzU4MzI4MjYzfDA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'prada laceup shoe',
     description: 'Formal-meets-street shoe crafted in premium leather with chunky sole.'
   }
