@@ -1,54 +1,30 @@
+
 "use client";
 
-import { useFormState, useFormStatus } from 'react-dom';
-import { useEffect } from 'react';
-import { getProductInfo } from '@/app/actions';
-import { Input } from '@/components/ui/input';
-import { Button } from '@/components/ui/button';
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
-import { Badge } from '@/components/ui/badge';
 import Image from 'next/image';
-import { useToast } from '@/hooks/use-toast';
-import { Sparkles, Loader2, Bot, Search, Heart, User, ShoppingCart, ArrowRight, Instagram, Facebook } from 'lucide-react';
+import { Card, CardContent } from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
+import { ArrowRight } from 'lucide-react';
 import { Hero } from './hero';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
+import { Header } from './header';
+import { Footer } from './footer';
 
-const initialState = {
-  productDetails: null,
-  styleRecommendations: null,
-  error: null,
-};
-
-function SubmitButton() {
-  const { pending } = useFormStatus();
-  return (
-    <Button type="submit" disabled={pending} className="w-full sm:w-auto">
-      {pending ? <Loader2 className="animate-spin mr-2" /> : <Sparkles className="mr-2" />}
-      {pending ? 'Analyzing...' : 'Get Info'}
-    </Button>
-  );
-}
-
-const NavLink = ({ href, children, sale = false }: { href: string; children: React.ReactNode, sale?: boolean }) => (
-  <a href={href} className={`text-sm font-medium uppercase tracking-wider ${sale ? 'text-primary' : 'text-foreground'} hover:text-primary transition-colors`}>
-    {children}
-  </a>
-);
 
 const storeLocations = [
   {
     name: 'Hyderabad',
-    imageUrl: 'https://picsum.photos/seed/hyderabad/800/600',
+    imageUrl: 'https://picsum.photos/seed/store1/800/600',
     imageHint: 'store interior',
   },
   {
     name: 'Mumbai',
-    imageUrl: 'https://picsum.photos/seed/mumbai/800/600',
+    imageUrl: 'https://picsum.photos/seed/store2/800/600',
     imageHint: 'modern store',
   },
   {
     name: 'Bangalore',
-    imageUrl: 'https://picsum.photos/seed/bangalore/800/600',
+    imageUrl: 'https://picsum.photos/seed/store3/800/600',
     imageHint: 'store graffiti',
   },
   {
@@ -70,44 +46,9 @@ const storeLocations = [
 
 
 export default function KicksInfoPage() {
-  const [state, formAction] = useFormState(getProductInfo, initialState);
-  const { toast } = useToast();
-
-  useEffect(() => {
-    if (state.error) {
-      toast({
-        variant: 'destructive',
-        title: 'Uh oh! Something went wrong.',
-        description: state.error,
-      });
-    }
-  }, [state, toast]);
-
   return (
     <div className="flex flex-col min-h-screen bg-background text-foreground">
-      <header className="py-4 px-4 sm:px-6 lg:px-8 border-b border-border/50">
-        <div className="flex justify-between items-center mb-4">
-          <div className="flex-1"></div>
-          <h1 className="text-3xl font-bold text-center tracking-widest flex-1">SUPERKICKS</h1>
-          <div className="flex items-center justify-end gap-4 flex-1">
-            <a href="/favourite" className="hover:opacity-75 transition-opacity" aria-label="Favorites">
-              <Heart className="h-6 w-6" />
-            </a>
-            <a href="/account" className="hover:opacity-75 transition-opacity" aria-label="User profile">
-              <User className="h-6 w-6" />
-            </a>
-            <a href="/cart" className="hover:opacity-75 transition-opacity" aria-label="Shopping cart">
-              <ShoppingCart className="h-6 w-6" />
-            </a>
-          </div>
-        </div>
-        <nav className="flex justify-center items-center gap-6">
-          <NavLink href="/">Home</NavLink>
-          <NavLink href="#">New Arrival</NavLink>
-          <NavLink href="/footwear">Footwear</NavLink>
-          <NavLink href="#">Brands</NavLink>
-        </nav>
-      </header>
+      <Header />
 
       <Hero />
 
@@ -207,47 +148,7 @@ export default function KicksInfoPage() {
         </Carousel>
       </section>
 
-      <footer className="bg-black text-white py-12 px-4 md:px-6">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div>
-            <h3 className="font-bold text-lg mb-4 tracking-wider">INFORMATION</h3>
-            <ul className="space-y-2 text-sm text-gray-400">
-              <li><a href="#" className="hover:text-white">ABOUT US</a></li>
-              <li><a href="#" className="hover:text-white">CONTACT US</a></li>
-              <li><a href="#" className="hover:text-white">RELEASES</a></li>
-              <li><a href="#" className="hover:text-white">STORE LOCATOR</a></li>
-              <li><a href="#" className="hover:text-white">BRANDS</a></li>
-              <li><a href="#" className="hover:text-white">BLOGS</a></li>
-            </ul>
-          </div>
-          <div>
-            <h3 className="font-bold text-lg mb-4 tracking-wider">IMPORTANT LINKS</h3>
-            <ul className="space-y-2 text-sm text-gray-400">
-              <li><a href="#" className="hover:text-white">HELP CENTER</a></li>
-              <li><a href="#" className="hover:text-white">FAQ</a></li>
-              <li><a href="#" className="hover:text-white">PRIVACY POLICY</a></li>
-              <li><a href="#" className="hover:text-white">COLLABORATE WITH US</a></li>
-              <li><a href="#" className="hover:text-white">RETURN & EXCHANGE</a></li>
-              <li><a href="#" className="hover:text-white">TERMS & CONDITIONS</a></li>
-              <li><a href="#" className="hover:text-white">ORDER & SHIPPING</a></li>
-              <li><a href="#" className="hover:text-white">GIFT CARD</a></li>
-            </ul>
-          </div>
-          <div>
-            <h3 className="font-bold text-lg mb-4 tracking-wider">NEWSLETTER</h3>
-            <p className="text-sm text-gray-400 mb-4">GET TO KNOW MORE ABOUT TRENDS & STYLE</p>
-            <form className="flex">
-              <Input type="email" placeholder="EMAIL" className="bg-white text-black rounded-none flex-grow" />
-              <Button type="submit" className="bg-red-600 text-white rounded-none px-6">SUBSCRIBE</Button>
-            </form>
-            <h3 className="font-bold text-lg mt-8 mb-4 tracking-wider">SOCIAL MEDIA</h3>
-            <div className="flex gap-4">
-              <a href="#" aria-label="Instagram"><Instagram className="h-6 w-6 text-gray-400 hover:text-white" /></a>
-              <a href="#" aria-label="Facebook"><Facebook className="h-6 w-6 text-gray-400 hover:text-white" /></a>
-            </div>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }

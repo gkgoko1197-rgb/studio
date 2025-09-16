@@ -1,3 +1,4 @@
+
 'use client';
 
 import { useState } from 'react';
@@ -21,6 +22,8 @@ import {
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
+import { Header } from '@/components/header';
+import { Footer } from '@/components/footer';
 
 
 const products = [
@@ -85,7 +88,9 @@ const FilterDropdown = ({ title, items }: { title: string; items: string[] }) =>
 
 export default function FootwearPage() {
   return (
-    <div className="bg-white text-black min-h-screen">
+    <div className="flex flex-col min-h-screen bg-background text-foreground">
+    <Header />
+    <div className="bg-white text-black">
       <div className="container mx-auto px-4 py-8">
         <div className="text-sm text-gray-500 mb-2">
             <Link href="/" className="hover:underline">Home</Link>
@@ -148,6 +153,8 @@ export default function FootwearPage() {
           ))}
         </div>
       </div>
+    </div>
+    <Footer />
     </div>
   );
 }
