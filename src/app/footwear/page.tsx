@@ -196,7 +196,7 @@ const allProducts = [
     color: 'Black base with Neon Green and Red details',
     price: '7,999',
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1589705871144-28789357cd30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwdW1hJTIwZnV0dXJlJTIwcmlkZXJ8ZW58MHx8fHwxNzU4MDIxODQ3fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzaG9lc3xlbnwwfHx8fDE3NTgwMjI0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'puma future rider',
     description: 'Lightweight street sneaker inspired by classic 80s running shoes.'
   },
@@ -427,4 +427,5 @@ export default function FootwearPage() {
     
 
     
+
 
