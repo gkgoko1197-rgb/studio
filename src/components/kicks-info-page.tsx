@@ -38,18 +38,33 @@ const NavLink = ({ href, children, sale = false }: { href: string; children: Rea
 const storeLocations = [
   {
     name: 'Hyderabad',
-    imageUrl: 'https://picsum.photos/seed/1/800/600',
+    imageUrl: 'https://picsum.photos/seed/hyderabad/800/600',
     imageHint: 'store interior',
   },
   {
     name: 'Mumbai',
-    imageUrl: 'https://picsum.photos/seed/2/800/600',
+    imageUrl: 'https://picsum.photos/seed/mumbai/800/600',
     imageHint: 'modern store',
   },
   {
     name: 'Bangalore',
-    imageUrl: 'https://picsum.photos/seed/3/800/600',
+    imageUrl: 'https://picsum.photos/seed/bangalore/800/600',
     imageHint: 'store graffiti',
+  },
+  {
+    name: 'Tamil Nadu',
+    imageUrl: 'https://picsum.photos/seed/tamilnadu/800/600',
+    imageHint: 'shoe store',
+  },
+  {
+    name: 'Kerala',
+    imageUrl: 'https://picsum.photos/seed/kerala/800/600',
+    imageHint: 'urban storefront',
+  },
+  {
+    name: 'Pune',
+    imageUrl: 'https://picsum.photos/seed/pune/800/600',
+    imageHint: 'sneaker shop',
   },
 ];
 
@@ -242,5 +257,3 @@ export default function KicksInfoPage() {
     </div>
   );
 }
-
-    
