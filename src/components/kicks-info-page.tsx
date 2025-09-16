@@ -104,7 +104,7 @@ export default function KicksInfoPage() {
         <nav className="flex justify-center items-center gap-6">
           <NavLink href="/">Home</NavLink>
           <NavLink href="#">New Arrival</NavLink>
-          <NavLink href="#">Footwear</NavLink>
+          <NavLink href="/footwear">Footwear</NavLink>
           <NavLink href="#">Brands</NavLink>
         </nav>
       </header>
