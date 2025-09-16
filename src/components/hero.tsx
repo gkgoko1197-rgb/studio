@@ -61,7 +61,7 @@ export function Hero() {
               className="w-full pl-10 h-12 text-lg bg-white text-black border-transparent"
             />
           </div>
-          <Button className="bg-yellow-500 text-black hover:bg-yellow-600 rounded-full text-lg font-bold px-10 py-6">
+          <Button className="bg-yellow-500 text-black hover:bg-yellow-600 rounded-full text-base font-bold px-8 py-4">
             Shop Now
           </Button>
         </div>
