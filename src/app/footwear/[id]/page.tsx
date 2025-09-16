@@ -13,67 +13,12 @@ import { Footer } from '@/components/footer';
 import { Star } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useToast } from "@/hooks/use-toast"
-
-
-const products = [
-  {
-    id: 'samba-og',
-    brand: 'adidas Originals',
-    name: 'SAMBA OG',
-    color: 'DARK BROWN/OFF WHITE/GUM',
-    price: 13999,
-    rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1698278138023-4b3ea545369c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzbmltYWwlMjBwcmludCUyMHNob2V8ZW58MHx8fHwxNzU4MDMyNzYxfDA&ixlib=rb-4.1.0&q=80&w=1080',
-    imageHint: 'animal print shoe',
-    description: 'A modern take on a classic silhouette, the Samba OG features a premium leather upper with suede overlays and the iconic 3-Stripes.',
-    availableColors: ['#4A2A2A', '#F5F5F5', '#3B3B3B'],
-    availableSizes: ['6', '7', '8', '9', '10', '11', '12'],
-  },
-  {
-    id: 'air-jordan-1-low-se',
-    brand: 'Jordan',
-    name: 'AIR JORDAN 1 LOW SE',
-    color: 'OIL GREY/WHITE-CAVE STONE-ARCTI...',
-    price: 11495,
-    rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1709421115137-33a7266a4f5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtdWx0aWNvbG9yJTIwc25lYWtlcnxlbnwwfHx8fDE3NTgwMzI4NDN8MA&ixlib=rb-4.1.0&q=80&w=1080',
-    imageHint: 'multicolor sneaker',
-    description: 'Inspired by the original that debuted in 1985, the Air Jordan 1 Low offers a clean, classic look that\'s familiar yet always fresh.',
-    availableColors: ['#808080', '#FFFFFF', '#A9A9A9'],
-    availableSizes: ['7', '8', '9', '10', '11'],
-  },
-  {
-    id: 'air-jordan-1-low',
-    brand: 'Jordan',
-    name: 'AIR JORDAN 1 LOW',
-    color: 'SAIL/DEEP ROYAL BLUE-STADIUM...',
-    price: 8995,
-    rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1709421115591-5a82a71ae813?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtdWx0aWNvbG9yJTIwc25lYWtlcnxlbnwwfHx8fDE3NTgwMzI4NDN8MA&ixlib=rb-4.1.0&q=80&w=1080',
-    imageHint: 'colorful sneaker',
-    description: 'The Air Jordan 1 Low is a lifestyle sneaker from Jordan Brand, a subsidiary of Nike. It is a low-top version of the iconic Air Jordan 1 High.',
-    availableColors: ['#F5F5DC', '#00008B', '#FFD700'],
-    availableSizes: ['6', '7', '8', '9', '10', '11', '12'],
-  },
-  {
-    id: 'air-jordan-1-mid',
-    brand: 'Jordan',
-    name: 'AIR JORDAN 1 MID',
-    color: 'BLACK/STARFISH-WHITE-SAIL',
-    price: 11495,
-    rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1623816874982-aab879ea7073?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYXNrZXRiYWxsJTIwc2hvZXxlbnwwfHx8fDE3NTgwMTM1NDh8MA&ixlib=rb-4.1.0&q=80&w=1080',
-    imageHint: 'basketball shoe',
-    description: 'The Air Jordan 1 Mid shoe is inspired by the first AJ1, offering fans of Jordan retros a chance to follow in the footsteps of greatness.',
-    availableColors: ['#000000', '#FFA500', '#FFFFFF'],
-    availableSizes: ['8', '9', '10', '11', '12', '13'],
-  },
-];
+import { allProducts } from '@/lib/products';
 
 export default function ProductDetailPage({ params }: { params: { id: string } }) {
   const router = useRouter();
   const { toast } = useToast();
-  const product = products.find(p => p.id === params.id);
+  const product = allProducts.find(p => p.id === params.id);
   const [selectedColor, setSelectedColor] = useState(product?.availableColors[0]);
   const [selectedSize, setSelectedSize] = useState<string | null>(null);
 
