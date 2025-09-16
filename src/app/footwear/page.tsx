@@ -391,51 +391,6 @@ export default function FootwearPage() {
         </div>
         <h1 className="text-3xl font-bold tracking-wider mb-8">FOOTWEAR FOR MEN & WOMEN</h1>
 
-        <div className="mb-12 p-8 bg-card rounded-lg">
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div>
-              <h3 className="text-xl font-bold mb-4">Adidas (5 Shoes)</h3>
-              <ul className="space-y-3 text-sm">
-                <li><strong>Ultraboost 22</strong> – ₹14,999 | Running shoe with Boost cushioning | <span className="text-muted-foreground">Black/Red</span></li>
-                <li><strong>Stan Smith</strong> – ₹8,499 | Classic lifestyle sneaker | <span className="text-muted-foreground">White/Green</span></li>
-                <li><strong>NMD_R1</strong> – ₹12,999 | Streetwear sneaker with knit design | <span className="text-muted-foreground">Grey/Yellow</span></li>
-                <li><strong>Predator Accuracy</strong> – ₹10,499 | Football shoe for control & grip | <span className="text-muted-foreground">Red/White</span></li>
-                <li><strong>Terrex Swift R3 GTX</strong> – ₹13,499 | Waterproof hiking shoe | <span className="text-muted-foreground">Black/Blue</span></li>
-              </ul>
-            </div>
-            <div>
-              <h3 className="text-xl font-bold mb-4">🔵 Nike (5 Shoes)</h3>
-              <ul className="space-y-3 text-sm">
-                <li><strong>Air Force 1 ’07</strong> – ₹8,999 | Classic basketball-inspired sneaker | <span className="text-muted-foreground">White</span></li>
-                <li><strong>Air Max 270</strong> – ₹12,499 | Lifestyle sneaker with large Air unit | <span className="text-muted-foreground">Black/Red</span></li>
-                <li><strong>ZoomX Vaporfly NEXT% 2</strong> – ₹19,999 | Marathon running shoe | <span className="text-muted-foreground">Volt Green/White</span></li>
-                <li><strong>Dunk Low Retro</strong> – ₹9,499 | Streetwear sneaker, basketball origins | <span className="text-muted-foreground">White/Blue</span></li>
-                <li><strong>Pegasus Trail 4 GTX</strong> – ₹13,999 | Trail running shoe, waterproof | <span className="text-muted-foreground">Black/Grey</span></li>
-              </ul>
-            </div>
-            <div>
-              <h3 className="text-xl font-bold mb-4">🟠 Puma (5 Shoes)</h3>
-              <ul className="space-y-3 text-sm">
-                <li><strong>RS-X³ Puzzle</strong> – ₹8,499 | Retro chunky sneaker | <span className="text-muted-foreground">White/Multicolor</span></li>
-                <li><strong>Future Rider Play On</strong> – ₹7,999 | Lightweight casual sneaker | <span className="text-muted-foreground">Black/Neon Green</span></li>
-                <li><strong>Suede Classic XXI</strong> – ₹6,999 | Timeless suede lifestyle shoe | <span className="text-muted-foreground">Green/White</span></li>
-                <li><strong>Ultra Match FG/AG</strong> – ₹9,499 | Football shoe for speed & agility | <span className="text-muted-foreground">Orange/Black</span></li>
-                <li><strong>Voyage Nitro 2</strong> – ₹11,499 | Trail running shoe | <span className="text-muted-foreground">Navy/Lime Green</span></li>
-              </ul>
-            </div>
-            <div>
-              <h3 className="text-xl font-bold mb-4">⚫ Prada (5 Shoes)</h3>
-              <ul className="space-y-3 text-sm">
-                <li><strong>Cloudbust Thunder</strong> – ₹69,999 | Futuristic chunky sneaker | <span className="text-muted-foreground">Black/White</span></li>
-                <li><strong>America’s Cup Sneaker</strong> – ₹55,999 | Iconic luxury sailing sneaker | <span className="text-muted-foreground">White/Silver</span></li>
-                <li><strong>Monolith Loafer</strong> – ₹74,999 | Oversized sole luxury loafer | <span className="text-muted-foreground">Black Leather</span></li>
-                <li><strong>Downtown Sneaker</strong> – ₹62,499 | Sleek low-top sneaker | <span className="text-muted-foreground">White/Red logo</span></li>
-                <li><strong>Wheel Nylon High-Top</strong> – ₹68,999 | Luxury nylon high-top sneaker | <span className="text-muted-foreground">Black/White</span></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
         <div className="flex flex-wrap items-center gap-4 mb-8">
           <div className="flex flex-wrap gap-4">
             <FilterDropdown title="Brand" items={brands} selected={selectedBrands} onFilterChange={handleBrandFilterChange} />
@@ -467,16 +422,3 @@ export default function FootwearPage() {
     </div>
   );
 }
-
-    
-
-    
-
-    
-
-
-
-
-
-
-
