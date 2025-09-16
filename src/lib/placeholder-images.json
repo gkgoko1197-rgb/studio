@@ -3,8 +3,26 @@
     {
       "id": "shoe-1",
       "description": "A pair of modern sneakers.",
-      "imageUrl": "https://picsum.photos/seed/shoe1/600/600",
+      "imageUrl": "https://picsum.photos/seed/shoe1/1200/600",
       "imageHint": "shoe sneaker"
+    },
+    {
+      "id": "shoe-2",
+      "description": "Close up of a running shoe.",
+      "imageUrl": "https://picsum.photos/seed/shoe2/1200/600",
+      "imageHint": "running shoe"
+    },
+    {
+      "id": "shoe-3",
+      "description": "A person wearing stylish sneakers.",
+      "imageUrl": "https://picsum.photos/seed/shoe3/1200/600",
+      "imageHint": "stylish sneaker"
+    },
+    {
+      "id": "shoe-4",
+      "description": "A pair of basketball shoes.",
+      "imageUrl": "https://picsum.photos/seed/shoe4/1200/600",
+      "imageHint": "basketball shoe"
     }
   ]
 }

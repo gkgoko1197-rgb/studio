@@ -10,6 +10,7 @@ import { Badge } from '@/components/ui/badge';
 import Image from 'next/image';
 import { useToast } from '@/hooks/use-toast';
 import { Sparkles, Loader2, Bot, Search, Heart, User, ShoppingCart } from 'lucide-react';
+import { Hero } from './hero';
 
 const initialState = {
   productDetails: null,
@@ -70,6 +71,8 @@ export default function KicksInfoPage() {
           <NavLink href="#" sale>Sale</NavLink>
         </nav>
       </header>
+
+      <Hero />
 
       <main className="flex-1 w-full px-4 py-8 mx-auto md:px-6 flex flex-col items-center justify-center">
         <div className="w-full max-w-2xl">
