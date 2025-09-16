@@ -55,7 +55,7 @@ export default function BrandsPage() {
     <div className="flex flex-col min-h-screen bg-background text-foreground">
       <Header />
       <main className="flex-grow container mx-auto px-4 py-8">
-        <h1 className="text-3xl font-bold mb-8 text-center">Brands</h1>
+        <h1 className="text-3xl font-headline font-bold mb-8 text-center uppercase tracking-wider">Brands</h1>
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8">
           {brands.map((brand) => (
             <Link href={brand.url} key={brand.name} target="_blank" rel="noopener noreferrer" className="group">
