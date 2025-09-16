@@ -8,7 +8,6 @@ import { Input } from '@/components/ui/input';
 import { Separator } from '@/components/ui/separator';
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
-import { useToast } from "@/hooks/use-toast"
 import { useRouter } from 'next/navigation';
 
 const cartItems = [
@@ -28,7 +27,6 @@ const cartItems = [
 
 export default function CartPage() {
     const router = useRouter();
-    const { toast } = useToast();
 
     const subtotal = cartItems.reduce((acc, item) => acc + item.price * item.quantity, 0);
     const shipping = 0;

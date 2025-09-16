@@ -10,7 +10,7 @@ import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Label } from '@/components/ui/label';
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
-import { Star, Check } from 'lucide-react';
+import { Star } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useToast } from "@/hooks/use-toast"
 
@@ -49,7 +49,7 @@ const products = [
     color: 'SAIL/DEEP ROYAL BLUE-STADIUM...',
     price: '8,995',
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1709421115591-5a82a71ae813?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtdWx0aWNvbG9yJTIwc25lYWtlcnxlbnwwfHx8fDE3NTgwMzI_4NDN8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1709421115591-5a82a71ae813?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtdWx0aWNvbG9yJTIwc25lYWtlcnxlbnwwfHx8fDE3NTgwMzI4NDN8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'colorful sneaker',
     description: 'The Air Jordan 1 Low is a lifestyle sneaker from Jordan Brand, a subsidiary of Nike. It is a low-top version of the iconic Air Jordan 1 High.',
     availableColors: ['#F5F5DC', '#00008B', '#FFD700'],
@@ -76,7 +76,6 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
   const product = products.find(p => p.id === params.id);
   const [selectedColor, setSelectedColor] = useState(product?.availableColors[0]);
   const [selectedSize, setSelectedSize] = useState<string | null>(null);
-  const [isAdded, setIsAdded] = useState(false);
 
   if (!product) {
     return (
@@ -99,9 +98,7 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
       return;
     }
     // In a real app, you would add the product to a cart state/context
-    setIsAdded(true);
-    // You can optionally still navigate, or let the user navigate manually
-    // router.push('/cart'); 
+    router.push('/cart'); 
   };
 
   return (
@@ -152,10 +149,7 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
 
             <div className="mb-8">
               <h3 className="font-semibold mb-2">Size (UK)</h3>
-              <RadioGroup value={selectedSize || ''} onValueChange={(size) => {
-                setSelectedSize(size);
-                setIsAdded(false); // Reset when size changes
-              }} className="flex flex-wrap gap-2">
+              <RadioGroup value={selectedSize || ''} onValueChange={setSelectedSize} className="flex flex-wrap gap-2">
                 {product.availableSizes.map(size => (
                   <div key={size}>
                     <RadioGroupItem value={size} id={`size-${size}`} className="sr-only" />
@@ -175,20 +169,8 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
               </RadioGroup>
             </div>
 
-            <Button 
-              onClick={handleAddToCart} 
-              size="lg" 
-              className={cn("w-full font-bold", isAdded ? "bg-green-600 hover:bg-green-700 text-white" : "bg-yellow-500 hover:bg-yellow-600 text-black")}
-              disabled={isAdded}
-            >
-              {isAdded ? (
-                <>
-                  <Check className="mr-2 h-5 w-5" />
-                  Added
-                </>
-              ) : (
-                'Add to Cart'
-              )}
+            <Button onClick={handleAddToCart} size="lg" className="w-full bg-yellow-500 hover:bg-yellow-600 text-black font-bold">
+              Add to Cart
             </Button>
           </div>
         </div>
