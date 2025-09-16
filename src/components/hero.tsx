@@ -12,6 +12,9 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { Input } from "@/components/ui/input";
+import { Button } from "@/components/ui/button";
+import { Search } from "lucide-react";
 
 export function Hero() {
   const plugin = React.useRef(
@@ -19,12 +22,10 @@ export function Hero() {
   );
 
   return (
-    <section className="w-full">
+    <section className="w-full relative">
       <Carousel
         plugins={[plugin.current]}
         className="w-full"
-        onMouseEnter={plugin.current.stop}
-        onMouseLeave={plugin.current.play}
         opts={{
           loop: true,
         }}
@@ -48,6 +49,21 @@ export function Hero() {
         <CarouselPrevious className="absolute left-4 top-1/2 -translate-y-1/2 z-10 hidden sm:flex" />
         <CarouselNext className="absolute right-4 top-1/2 -translate-y-1/2 z-10 hidden sm:flex" />
       </Carousel>
+      <div className="absolute inset-0 flex items-center justify-center z-20">
+        <div className="w-full max-w-md flex flex-col items-center gap-4 p-4">
+          <div className="relative w-full">
+            <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
+            <Input
+              type="search"
+              placeholder="Search for kicks..."
+              className="w-full pl-10 h-12 text-lg rounded-full bg-background/80 backdrop-blur-sm border-border/60"
+            />
+          </div>
+          <Button className="bg-yellow-500 text-black hover:bg-yellow-600 rounded-full text-lg font-bold px-10 py-6">
+            Shop Now
+          </Button>
+        </div>
+      </div>
     </section>
   );
 }
