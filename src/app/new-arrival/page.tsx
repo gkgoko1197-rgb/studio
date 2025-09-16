@@ -273,7 +273,7 @@ const allProducts = [
     color: 'White with Red Prada logo stripe',
     price: '62,499',
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1517553671890-501b4f29ea61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwcmFkYSUyMGRvd250b3duJTIwc25lYWtlcnxlbnwwfHx8fDE3NTgwMjE4NDd8MA&ixlib-rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1517553671890-501b4f29ea61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwcmFkYSUyMGRvd250b3duJTIwc25lYWtlcnxlbnwwfHx8fDE3NTgwMjE4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'prada downtown sneaker',
     description: 'Sleek low-top sneaker combining luxury and casual everyday style.'
   },
@@ -291,7 +291,6 @@ const allProducts = [
 ];
 
 const brands = [...new Set(allProducts.map(p => {
-    if (p.brand.toLowerCase().includes('adidas')) return 'Adidas';
     return p.brand;
 }))];
 
@@ -379,63 +378,65 @@ export default function NewArrivalPage() {
 
     const filteredProducts = allProducts.filter(product => {
         if (activeBrands.length === 0) return true;
-        const productBrand = product.brand.toLowerCase().includes('adidas') ? 'Adidas' : product.brand;
-        return activeBrands.includes(productBrand);
+        return activeBrands.includes(product.brand);
     });
 
   return (
     <div className="flex flex-col min-h-screen bg-background text-foreground">
     <Header />
     <div className="bg-background text-foreground">
-      <div className="container mx-auto px-4 py-8">
+      <div className="container mx-auto px-4 pt-8">
         <div className="text-sm text-muted-foreground mb-2">
             <Link href="/" className="hover:underline">Home</Link>
              / 
             <span className="font-medium">New Arrivals</span>
         </div>
         <h1 className="text-3xl font-bold tracking-wider mb-8">NEW ARRIVALS</h1>
+      </div>
 
-        <section className="mb-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-white text-black p-4 rounded-lg">
-            <div className="flex justify-around">
-              <div>
-                <h3 className="text-red-600 font-bold mb-2">VIEW ALL</h3>
-                <ul className="space-y-1">
-                  <li><Link href="#" className="hover:underline text-black">MEN</Link></li>
-                  <li><Link href="#" className="hover:underline text-black">WOMEN</Link></li>
-                </ul>
-              </div>
-              <div>
-                <h3 className="text-red-600 font-bold mb-2">VIEW ALL BRANDS</h3>
-                <ul className="space-y-1">
-                  <li><Link href="#" className="hover:underline text-black">NIKE</Link></li>
-                  <li><Link href="#" className="hover:underline text-black">ADIDAS ORIGINALS</Link></li>
-                  <li><Link href="#" className="hover:underline text-black">JORDAN</Link></li>
-                  <li><Link href="#" className="hover:underline text-black">NEW BALANCE</Link></li>
-                  <li><Link href="#" className="hover:underline text-black">ASICS</Link></li>
-                  <li><Link href="#" className="hover:underline text-black">PUMA</Link></li>
-                  <li><Link href="#" className="hover:underline text-black">CONVERSE</Link></li>
-                  <li><Link href="#" className="hover:underline text-black">REEBOK</Link></li>
-                </ul>
-              </div>
-            </div>
-            <div className="grid grid-cols-2 gap-4">
-               <div className="relative aspect-[3/4]">
-                <Image src="https://picsum.photos/seed/men-fashion/600/800" alt="Men's Fashion" fill className="object-cover" data-ai-hint="male model fashion" />
-                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end justify-center p-4">
-                  <h3 className="text-white font-bold text-2xl">MEN</h3>
+        <section className="mb-8 w-full bg-white text-black py-8">
+          <div className="container mx-auto px-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center rounded-lg">
+              <div className="flex justify-around">
+                <div>
+                  <h3 className="text-red-600 font-bold mb-2">VIEW ALL</h3>
+                  <ul className="space-y-1">
+                    <li><Link href="#" className="hover:underline text-black">MEN</Link></li>
+                    <li><Link href="#" className="hover:underline text-black">WOMEN</Link></li>
+                  </ul>
+                </div>
+                <div>
+                  <h3 className="text-red-600 font-bold mb-2">VIEW ALL BRANDS</h3>
+                  <ul className="space-y-1">
+                    <li><Link href="#" className="hover:underline text-black">NIKE</Link></li>
+                    <li><Link href="#" className="hover:underline text-black">ADIDAS ORIGINALS</Link></li>
+                    <li><Link href="#" className="hover:underline text-black">JORDAN</Link></li>
+                    <li><Link href="#" className="hover:underline text-black">NEW BALANCE</Link></li>
+                    <li><Link href="#" className="hover:underline text-black">ASICS</Link></li>
+                    <li><Link href="#" className="hover:underline text-black">PUMA</Link></li>
+                    <li><Link href="#" className="hover:underline text-black">CONVERSE</Link></li>
+                    <li><Link href="#" className="hover:underline text-black">REEBOK</Link></li>
+                  </ul>
                 </div>
               </div>
-              <div className="relative aspect-[3/4]">
-                <Image src="https://picsum.photos/seed/women-fashion/600/800" alt="Women's Fashion" fill className="object-cover" data-ai-hint="female model fashion" />
-                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end justify-center p-4">
-                  <h3 className="text-white font-bold text-2xl">WOMEN</h3>
+              <div className="grid grid-cols-2 gap-4">
+                <div className="relative aspect-[3/4]">
+                  <Image src="https://picsum.photos/seed/men-fashion/600/800" alt="Men's Fashion" fill className="object-cover" data-ai-hint="male model fashion" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end justify-center p-4">
+                    <h3 className="text-white font-bold text-2xl">MEN</h3>
+                  </div>
+                </div>
+                <div className="relative aspect-[3/4]">
+                  <Image src="https://picsum.photos/seed/women-fashion/600/800" alt="Women's Fashion" fill className="object-cover" data-ai-hint="female model fashion" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end justify-center p-4">
+                    <h3 className="text-white font-bold text-2xl">WOMEN</h3>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
         </section>
-
+      <div className="container mx-auto px-4 pb-8">
         <div className="flex flex-wrap items-center gap-4 mb-8">
           <div className="flex flex-wrap gap-4">
             <FilterDropdown title="Brand" items={brands} selected={selectedBrands} onFilterChange={handleBrandFilterChange}/>
@@ -467,15 +468,3 @@ export default function NewArrivalPage() {
     </div>
   );
 }
-
-    
-
-    
-
-    
-
-
-
-
-
-
