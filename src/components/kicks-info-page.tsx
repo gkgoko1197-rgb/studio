@@ -19,7 +19,7 @@ const storeLocations = [
   },
   {
     name: 'Mumbai',
-    imageUrl: 'https://images.unsplash.com/photo-1654796374480-65940eaf0df2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBzdG9yZXxlbnwwfHx8fDE3NTgwMTYyMTN8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1654796374480-65940eaf0df2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBzdG9yZXxlbnwwfHx8MTc1ODAxNjIxM3ww&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'modern store',
   },
   {
@@ -124,13 +124,12 @@ export default function KicksInfoPage() {
               <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
                 <div className="p-1">
                   <Card className="overflow-hidden border-0">
-                    <CardContent className="p-0 relative">
+                    <CardContent className="p-0 relative aspect-video">
                       <Image
                         src={store.imageUrl}
                         alt={`Superkicks store in ${store.name}`}
-                        width={800}
-                        height={600}
-                        className="object-cover w-full h-full"
+                        fill
+                        className="object-cover"
                         data-ai-hint={store.imageHint}
                       />
                        <div className="absolute inset-0 bg-black/40" />
