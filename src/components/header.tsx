@@ -1,5 +1,7 @@
+
 "use client";
 
+import { useState, useEffect } from 'react';
 import { Heart, User, ShoppingCart } from 'lucide-react';
 import Link from 'next/link';
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetFooter, SheetTrigger } from "@/components/ui/sheet";
@@ -8,20 +10,17 @@ import Image from 'next/image';
 import { Separator } from '@/components/ui/separator';
 import { useRouter } from 'next/navigation';
 
-
-const cartItems = [
-  {
-    id: 'samba-og',
-    brand: 'adidas Originals',
-    name: 'SAMBA OG',
-    color: 'DARK BROWN/OFF WHITE/GUM',
-    price: 13999,
-    size: '9',
-    quantity: 1,
-    imageUrl: 'https://images.unsplash.com/photo-1698278138023-4b3ea545369c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzbmltYWwlMjBwcmludCUyMHNob2V8ZW58MHx8fHwxNzU4MDMyNzYxfDA&ixlib=rb-4.1.0&q=80&w=1080',
-    imageHint: 'animal print shoe',
-  }
-];
+interface CartItem {
+  id: string;
+  brand: string;
+  name: string;
+  color: string;
+  price: number;
+  size: string;
+  quantity: number;
+  imageUrl: string;
+  imageHint: string;
+}
 
 
 const NavLink = ({ href, children }: { href: string; children: React.ReactNode }) => (
@@ -32,6 +31,37 @@ const NavLink = ({ href, children }: { href: string; children: React.ReactNode }
 
 const CartSheet = () => {
     const router = useRouter();
+    const [cartItems, setCartItems] = useState<CartItem[]>([]);
+    
+    useEffect(() => {
+        const storedCart = JSON.parse(localStorage.getItem('cart') || '[]');
+        setCartItems(storedCart);
+
+        const handleStorageChange = () => {
+            const updatedCart = JSON.parse(localStorage.getItem('cart') || '[]');
+            setCartItems(updatedCart);
+        };
+
+        window.addEventListener('storage', handleStorageChange);
+        return () => window.removeEventListener('storage', handleStorageChange);
+    }, []);
+
+    const updateQuantity = (id: string, size: string, quantity: number) => {
+        const newCartItems = cartItems.map(item => {
+            if (item.id === id && item.size === size) {
+                return { ...item, quantity: Math.max(0, quantity) };
+            }
+            return item;
+        }).filter(item => item.quantity > 0);
+        setCartItems(newCartItems);
+        localStorage.setItem('cart', JSON.stringify(newCartItems));
+        window.dispatchEvent(new Event('storage'));
+    };
+
+    const removeItem = (id: string, size: string) => {
+        updateQuantity(id, size, 0);
+    };
+
     const subtotal = cartItems.reduce((acc, item) => acc + item.price * item.quantity, 0);
     const shipping = 0;
     const total = subtotal + shipping;
@@ -65,7 +95,7 @@ const CartSheet = () => {
                         <div className="flex-1 overflow-y-auto -mx-6 px-6">
                             <div className="space-y-6">
                                 {cartItems.map((item) => (
-                                    <div key={item.id} className="flex items-start gap-4">
+                                    <div key={`${item.id}-${item.size}`} className="flex items-start gap-4">
                                         <div className="w-24 h-24 bg-muted rounded-md flex items-center justify-center p-2 shrink-0">
                                             <Image 
                                                 src={item.imageUrl} 
@@ -84,7 +114,7 @@ const CartSheet = () => {
                                         </div>
                                         <div className="text-right">
                                             <p className="font-semibold">₹{item.price.toLocaleString()}</p>
-                                            <Button variant="link" size="sm" className="text-destructive p-0 h-auto mt-1">Remove</Button>
+                                            <Button variant="link" size="sm" onClick={() => removeItem(item.id, item.size)} className="text-destructive p-0 h-auto mt-1">Remove</Button>
                                         </div>
                                     </div>
                                 ))}

@@ -2,7 +2,7 @@
 
 'use client'
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { Button } from '@/components/ui/button';
@@ -21,7 +21,7 @@ const products = [
     brand: 'adidas Originals',
     name: 'SAMBA OG',
     color: 'DARK BROWN/OFF WHITE/GUM',
-    price: '13,999',
+    price: 13999,
     rating: 4,
     imageUrl: 'https://images.unsplash.com/photo-1698278138023-4b3ea545369c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzbmltYWwlMjBwcmludCUyMHNob2V8ZW58MHx8fHwxNzU4MDMyNzYxfDA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'animal print shoe',
@@ -34,7 +34,7 @@ const products = [
     brand: 'Jordan',
     name: 'AIR JORDAN 1 LOW SE',
     color: 'OIL GREY/WHITE-CAVE STONE-ARCTI...',
-    price: '11,495',
+    price: 11495,
     rating: 5,
     imageUrl: 'https://images.unsplash.com/photo-1709421115137-33a7266a4f5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtdWx0aWNvbG9yJTIwc25lYWtlcnxlbnwwfHx8fDE3NTgwMzI4NDN8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'multicolor sneaker',
@@ -47,7 +47,7 @@ const products = [
     brand: 'Jordan',
     name: 'AIR JORDAN 1 LOW',
     color: 'SAIL/DEEP ROYAL BLUE-STADIUM...',
-    price: '8,995',
+    price: 8995,
     rating: 4,
     imageUrl: 'https://images.unsplash.com/photo-1709421115591-5a82a71ae813?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtdWx0aWNvbG9yJTIwc25lYWtlcnxlbnwwfHx8fDE3NTgwMzI4NDN8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'colorful sneaker',
@@ -60,7 +60,7 @@ const products = [
     brand: 'Jordan',
     name: 'AIR JORDAN 1 MID',
     color: 'BLACK/STARFISH-WHITE-SAIL',
-    price: '11,495',
+    price: 11495,
     rating: 5,
     imageUrl: 'https://images.unsplash.com/photo-1623816874982-aab879ea7073?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYXNrZXRiYWxsJTIwc2hvZXxlbnwwfHx8fDE3NTgwMTM1NDh8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'basketball shoe',
@@ -97,7 +97,26 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
       })
       return;
     }
-    // In a real app, you would add the product to a cart state/context
+    
+    const cartItem = {
+      ...product,
+      price: product.price,
+      size: selectedSize,
+      quantity: 1,
+    };
+    
+    const existingCart = JSON.parse(localStorage.getItem('cart') || '[]');
+    const existingProductIndex = existingCart.findIndex((item: any) => item.id === cartItem.id && item.size === cartItem.size);
+
+    if (existingProductIndex > -1) {
+      existingCart[existingProductIndex].quantity += 1;
+    } else {
+      existingCart.push(cartItem);
+    }
+    
+    localStorage.setItem('cart', JSON.stringify(existingCart));
+    window.dispatchEvent(new Event('storage'));
+    
     router.push('/cart'); 
   };
 
@@ -126,7 +145,7 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
                     <Star key={i} className={cn("h-5 w-5", i < product.rating ? "text-yellow-400 fill-current" : "text-muted-foreground")} />
                 ))}
             </div>
-            <p className="text-2xl font-bold mb-4">₹{product.price}</p>
+            <p className="text-2xl font-bold mb-4">₹{product.price.toLocaleString()}</p>
             <p className="mb-6">{product.description}</p>
 
             <div className="mb-6">

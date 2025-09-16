@@ -1,6 +1,7 @@
 
 'use client'
 
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
@@ -10,23 +11,50 @@ import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 import { useRouter } from 'next/navigation';
 
-const cartItems = [
-  {
-    id: 'samba-og',
-    brand: 'adidas Originals',
-    name: 'SAMBA OG',
-    color: 'DARK BROWN/OFF WHITE/GUM',
-    price: 13999,
-    size: '9',
-    quantity: 1,
-    imageUrl: 'https://images.unsplash.com/photo-1698278138023-4b3ea545369c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzbmltYWwlMjBwcmludCUyMHNob2V8ZW58MHx8fHwxNzU4MDMyNzYxfDA&ixlib=rb-4.1.0&q=80&w=1080',
-    imageHint: 'animal print shoe',
-  }
-];
-
+interface CartItem {
+  id: string;
+  brand: string;
+  name: string;
+  color: string;
+  price: number;
+  size: string;
+  quantity: number;
+  imageUrl: string;
+  imageHint: string;
+}
 
 export default function CartPage() {
     const router = useRouter();
+    const [cartItems, setCartItems] = useState<CartItem[]>([]);
+
+    useEffect(() => {
+        const storedCart = JSON.parse(localStorage.getItem('cart') || '[]');
+        setCartItems(storedCart);
+        
+        const handleStorageChange = () => {
+            const updatedCart = JSON.parse(localStorage.getItem('cart') || '[]');
+            setCartItems(updatedCart);
+        };
+
+        window.addEventListener('storage', handleStorageChange);
+        return () => window.removeEventListener('storage', handleStorageChange);
+    }, []);
+
+    const updateQuantity = (id: string, size: string, quantity: number) => {
+        const newCartItems = cartItems.map(item => {
+            if (item.id === id && item.size === size) {
+                return { ...item, quantity: Math.max(0, quantity) };
+            }
+            return item;
+        }).filter(item => item.quantity > 0);
+        setCartItems(newCartItems);
+        localStorage.setItem('cart', JSON.stringify(newCartItems));
+        window.dispatchEvent(new Event('storage'));
+    };
+    
+    const removeItem = (id: string, size: string) => {
+        updateQuantity(id, size, 0);
+    };
 
     const subtotal = cartItems.reduce((acc, item) => acc + item.price * item.quantity, 0);
     const shipping = 0;
@@ -53,7 +81,7 @@ export default function CartPage() {
                     <div className="md:col-span-2">
                         <div className="space-y-6">
                             {cartItems.map((item) => (
-                                <div key={item.id} className="flex items-start gap-4">
+                                <div key={`${item.id}-${item.size}`} className="flex items-start gap-4">
                                     <div className="w-24 h-24 bg-muted rounded-md flex items-center justify-center p-2 shrink-0">
                                         <Image 
                                             src={item.imageUrl} 
@@ -69,13 +97,13 @@ export default function CartPage() {
                                         <p className="text-sm text-muted-foreground">{item.brand}</p>
                                         <p className="text-sm text-muted-foreground">Size: {item.size}</p>
                                         <div className="flex items-center gap-2 mt-2">
-                                            <label htmlFor={`quantity-${item.id}`} className="text-sm">Quantity:</label>
-                                            <Input type="number" id={`quantity-${item.id}`} defaultValue={item.quantity} className="w-16 h-8" min="1" />
+                                            <label htmlFor={`quantity-${item.id}-${item.size}`} className="text-sm">Quantity:</label>
+                                            <Input type="number" id={`quantity-${item.id}-${item.size}`} value={item.quantity} onChange={(e) => updateQuantity(item.id, item.size, parseInt(e.target.value))} className="w-16 h-8" min="1" />
                                         </div>
                                     </div>
                                     <div className="text-right">
                                         <p className="font-semibold">₹{item.price.toLocaleString()}</p>
-                                        <Button variant="link" size="sm" className="text-destructive p-0 h-auto mt-1">Remove</Button>
+                                        <Button variant="link" size="sm" onClick={() => removeItem(item.id, item.size)} className="text-destructive p-0 h-auto mt-1">Remove</Button>
                                     </div>
                                 </div>
                             ))}
