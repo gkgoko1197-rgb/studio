@@ -1,9 +1,10 @@
+
 "use client";
 
 import * as React from "react";
 import Image from "next/image";
 import Autoplay from "embla-carousel-autoplay";
-
+import { useFormState, useFormStatus } from 'react-dom';
 import {
   Carousel,
   CarouselContent,
@@ -15,13 +16,29 @@ import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Search } from "lucide-react";
+import { searchProducts } from "@/app/actions/search-products";
+import { ProductCard } from "@/components/product-card";
+import Link from "next/link";
+
+
+function SearchButton() {
+    const { pending } = useFormStatus();
+    return (
+        <Button type="submit" className="absolute right-3 top-1/2 -translate-y-1/2 h-full px-2 text-black z-10 hover:opacity-75 transition-opacity" aria-label="Search" disabled={pending}>
+            <Search className="h-5 w-5" />
+        </Button>
+    );
+}
 
 export function Hero() {
   const plugin = React.useRef(
     Autoplay({ delay: 3000, stopOnInteraction: false })
   );
 
+  const [state, formAction] = useFormState(searchProducts, { products: [], error: null });
+
   return (
+    <>
     <section className="w-full relative">
       <Carousel
         plugins={[plugin.current]}
@@ -51,21 +68,39 @@ export function Hero() {
       </Carousel>
       <div className="absolute inset-0 flex items-center justify-center z-20">
         <div className="w-full max-w-md flex flex-col items-center gap-4 p-4">
-          <div className="relative w-full">
-            <button className="absolute right-3 top-1/2 -translate-y-1/2 h-full px-2 text-black z-10 hover:opacity-75 transition-opacity" aria-label="Search">
-              <Search className="h-5 w-5" />
-            </button>
-            <Input
-              type="search"
-              placeholder="Search for kicks..."
-              className="w-full pr-10 h-12 text-lg bg-white text-black border-transparent"
-            />
-          </div>
-          <Button className="bg-yellow-500 text-white hover:bg-yellow-600 text-base font-bold px-8 py-4">
-            Shop Now
+            <form action={formAction} className="relative w-full">
+                <SearchButton />
+                <Input
+                name="query"
+                type="search"
+                placeholder="Search for kicks..."
+                className="w-full pr-10 h-12 text-lg bg-white text-black border-transparent"
+                />
+            </form>
+          <Button asChild className="bg-yellow-500 text-white hover:bg-yellow-600 text-base font-bold px-8 py-4">
+            <Link href="/footwear">Shop Now</Link>
           </Button>
         </div>
       </div>
     </section>
+     {state?.products && state.products.length > 0 && (
+        <section className="py-12 px-4 md:px-6">
+            <div className="container mx-auto">
+                <h2 className="text-2xl font-bold mb-8">Search Results</h2>
+                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                {state.products.map(product => (
+                    <ProductCard
+                    key={product.id}
+                    product={product}
+                    isFavorite={false}
+                    onToggleFavorite={() => {}}
+                    />
+                ))}
+                </div>
+            </div>
+        </section>
+    )}
+    {state?.error && <p className="text-red-500 text-center py-4">{state.error}</p>}
+    </>
   );
 }
