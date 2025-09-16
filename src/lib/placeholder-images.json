@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "shoe-1",
+      "description": "A pair of modern sneakers.",
+      "imageUrl": "https://picsum.photos/seed/shoe1/600/600",
+      "imageHint": "shoe sneaker"
+    }
+  ]
 }
