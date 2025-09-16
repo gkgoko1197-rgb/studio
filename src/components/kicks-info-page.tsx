@@ -90,28 +90,22 @@ export default function KicksInfoPage() {
           <div className="flex-1"></div>
           <h1 className="text-3xl font-bold text-center tracking-widest flex-1">SUPERKICKS</h1>
           <div className="flex items-center justify-end gap-4 flex-1">
-            <button className="hover:opacity-75 transition-opacity" aria-label="Search">
-              <Search className="h-6 w-6" />
-            </button>
-            <button className="hover:opacity-75 transition-opacity" aria-label="Favorites">
+            <a href="/favourite" className="hover:opacity-75 transition-opacity" aria-label="Favorites">
               <Heart className="h-6 w-6" />
-            </button>
-            <button className="hover:opacity-75 transition-opacity" aria-label="User profile">
+            </a>
+            <a href="/account" className="hover:opacity-75 transition-opacity" aria-label="User profile">
               <User className="h-6 w-6" />
-            </button>
-            <button className="hover:opacity-75 transition-opacity" aria-label="Shopping cart">
+            </a>
+            <a href="/cart" className="hover:opacity-75 transition-opacity" aria-label="Shopping cart">
               <ShoppingCart className="h-6 w-6" />
-            </button>
+            </a>
           </div>
         </div>
         <nav className="flex justify-center items-center gap-6">
+          <NavLink href="/">Home</NavLink>
           <NavLink href="#">New Arrival</NavLink>
           <NavLink href="#">Footwear</NavLink>
-          <NavLink href="#">Apparel</NavLink>
-          <NavLink href="#">Accessories</NavLink>
           <NavLink href="#">Brands</NavLink>
-          <NavLink href="#">Blogs</NavLink>
-          <NavLink href="#" sale>Sale</NavLink>
         </nav>
       </header>
 
