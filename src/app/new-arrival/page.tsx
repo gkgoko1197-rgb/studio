@@ -45,7 +45,7 @@ const allProducts = [
     color: 'OIL GREY/WHITE-CAVE STONE-ARCTI...',
     price: '11,495',
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1580894530783-559dece3d9a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtdWx0aWNvbG9yJTIwc25lYWtlcnxlbnwwfHx8fDE3NTgwMjE4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1580894529572-79b20170f355?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtdWx0aWNvbG9yJTIwc25lYWtlcnxlbnwwfHx8fDE3NTgwMjE4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'multicolor sneaker',
   },
   {
@@ -291,6 +291,7 @@ const allProducts = [
 ];
 
 const brands = [...new Set(allProducts.map(p => {
+    if (p.brand.toLowerCase().includes('adidas')) return 'Adidas';
     return p.brand;
 }))];
 
@@ -378,7 +379,8 @@ export default function NewArrivalPage() {
 
     const filteredProducts = allProducts.filter(product => {
         if (activeBrands.length === 0) return true;
-        return activeBrands.includes(product.brand);
+        const productBrand = product.brand.toLowerCase().includes('adidas') ? 'Adidas' : product.brand;
+        return activeBrands.includes(productBrand);
     });
 
   return (
@@ -420,13 +422,13 @@ export default function NewArrivalPage() {
                 </div>
               </div>
               <div className="grid grid-cols-2 gap-4">
-                <div className="relative aspect-[3/4]">
+                <div className="relative aspect-[3/4] overflow-hidden rounded-lg">
                   <Image src="https://picsum.photos/seed/men-fashion/600/800" alt="Men's Fashion" fill className="object-cover" data-ai-hint="male model fashion" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end justify-center p-4">
                     <h3 className="text-white font-bold text-2xl">MEN</h3>
                   </div>
                 </div>
-                <div className="relative aspect-[3/4]">
+                <div className="relative aspect-[3/4] overflow-hidden rounded-lg">
                   <Image src="https://picsum.photos/seed/women-fashion/600/800" alt="Women's Fashion" fill className="object-cover" data-ai-hint="female model fashion" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end justify-center p-4">
                     <h3 className="text-white font-bold text-2xl">WOMEN</h3>
