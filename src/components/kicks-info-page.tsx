@@ -38,17 +38,17 @@ const NavLink = ({ href, children, sale = false }: { href: string; children: Rea
 const storeLocations = [
   {
     name: 'Hyderabad',
-    imageUrl: 'https://picsum.photos/seed/hyderabad/800/600',
+    imageUrl: 'https://picsum.photos/seed/1/800/600',
     imageHint: 'store interior',
   },
   {
     name: 'Mumbai',
-    imageUrl: 'https://picsum.photos/seed/mumbai/800/600',
+    imageUrl: 'https://picsum.photos/seed/2/800/600',
     imageHint: 'modern store',
   },
   {
     name: 'Bangalore',
-    imageUrl: 'https://picsum.photos/seed/bangalore/800/600',
+    imageUrl: 'https://picsum.photos/seed/3/800/600',
     imageHint: 'store graffiti',
   },
 ];
@@ -75,10 +75,18 @@ export default function KicksInfoPage() {
           <div className="flex-1"></div>
           <h1 className="text-3xl font-bold text-center tracking-widest flex-1">SUPERKICKS</h1>
           <div className="flex items-center justify-end gap-4 flex-1">
-            <Search className="h-6 w-6" />
-            <Heart className="h-6 w-6" />
-            <User className="h-6 w-6" />
-            <ShoppingCart className="h-6 w-6" />
+            <button className="hover:opacity-75 transition-opacity" aria-label="Search">
+              <Search className="h-6 w-6" />
+            </button>
+            <button className="hover:opacity-75 transition-opacity" aria-label="Favorites">
+              <Heart className="h-6 w-6" />
+            </button>
+            <button className="hover:opacity-75 transition-opacity" aria-label="User profile">
+              <User className="h-6 w-6" />
+            </button>
+            <button className="hover:opacity-75 transition-opacity" aria-label="Shopping cart">
+              <ShoppingCart className="h-6 w-6" />
+            </button>
           </div>
         </div>
         <nav className="flex justify-center items-center gap-6">
@@ -152,7 +160,7 @@ export default function KicksInfoPage() {
         </div>
       </section>
 
-      <section className="py-12 bg-background">
+      <section className="py-12 bg-white text-black">
         <h2 className="text-3xl font-bold text-center mb-8 tracking-widest">STORES</h2>
         <Carousel
           opts={{
@@ -185,8 +193,8 @@ export default function KicksInfoPage() {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious className="absolute left-[-50px] top-1/2 -translate-y-1/2 hidden sm:flex" />
-          <CarouselNext className="absolute right-[-50px] top-1/2 -translate-y-1/2 hidden sm:flex" />
+          <CarouselPrevious className="absolute left-[-50px] top-1/2 -translate-y-1/2 hidden sm:flex bg-white text-black border-black" />
+          <CarouselNext className="absolute right-[-50px] top-1/2 -translate-y-1/2 hidden sm:flex bg-white text-black border-black" />
         </Carousel>
       </section>
 
@@ -234,7 +242,5 @@ export default function KicksInfoPage() {
     </div>
   );
 }
-
-    
 
     
