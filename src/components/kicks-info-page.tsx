@@ -14,32 +14,32 @@ import { Footer } from './footer';
 const storeLocations = [
   {
     name: 'Hyderabad',
-    imageUrl: 'https://picsum.photos/seed/store1/800/600',
+    imageUrl: 'https://images.unsplash.com/photo-1651506439842-d233c54a3626?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzdG9yZSUyMGludGVyaW9yfGVufDB8fHx8MTc1ODAxNjIxNHww&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'store interior',
   },
   {
     name: 'Mumbai',
-    imageUrl: 'https://picsum.photos/seed/store2/800/600',
+    imageUrl: 'https://images.unsplash.com/photo-1654796374480-65940eaf0df2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBzdG9yZXxlbnwwfHx8fDE3NTgwMTYyMTN8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'modern store',
   },
   {
     name: 'Bangalore',
-    imageUrl: 'https://picsum.photos/seed/store3/800/600',
+    imageUrl: 'https://images.unsplash.com/photo-1608869302296-e502092f8a94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdG9yZSUyMGdyYWZmaXRpfGVufDB8fHx8MTc1ODAxNjIxNXww&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'store graffiti',
   },
   {
     name: 'Tamil Nadu',
-    imageUrl: 'https://picsum.photos/seed/tamilnadu/800/600',
+    imageUrl: 'https://images.unsplash.com/photo-1527090526205-beaac8dc3c62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzaG9lJTIwc3RvcmV8ZW58MHx8fHwxNzU4MDE2MjEzfDA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'shoe store',
   },
   {
     name: 'Kerala',
-    imageUrl: 'https://picsum.photos/seed/kerala/800/600',
+    imageUrl: 'https://images.unsplash.com/photo-1631192933275-63ca64bd0728?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx1cmJhbiUyMHN0b3JlZnJvbnR8ZW58MHx8fHwxNzU4MDE2MjEzfDA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'urban storefront',
   },
   {
     name: 'Pune',
-    imageUrl: 'https://picsum.photos/seed/pune/800/600',
+    imageUrl: 'https://images.unsplash.com/photo-1715001374698-dea6311634fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzbmVha2VyJTIwc2hvcHxlbnwwfHx8fDE3NTgwMTYyMTN8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'sneaker shop',
   },
 ];
