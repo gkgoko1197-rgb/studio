@@ -35,7 +35,7 @@ const allProducts = [
     color: 'DARK BROWN/OFF WHITE/GUM',
     price: '13,999',
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1671645157068-4acba7dd37f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhbmltYWwlMjBwcmludCUyMHNob2V8ZW58MHx8fHwxNzU4MDIxODQ3fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1698278138023-4b3ea545369c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzbmltYWwlMjBwcmludCUyMHNob2V8ZW58MHx8fHwxNzU4MDMyNzYxfDA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'animal print shoe',
   },
   {
@@ -45,7 +45,7 @@ const allProducts = [
     color: 'OIL GREY/WHITE-CAVE STONE-ARCTI...',
     price: '11,495',
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1580894530783-559dece3d9a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtdWx0aWNvbG9yJTIwc25lYWtlcnxlbnwwfHx8fDE3NTgwMjE4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1709421115137-33a7266a4f5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtdWx0aWNvbG9yJTIwc25lYWtlcnxlbnwwfHx8fDE3NTgwMzI4NDN8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'multicolor sneaker',
   },
   {
@@ -55,7 +55,7 @@ const allProducts = [
     color: 'SAIL/DEEP ROYAL BLUE-STADIUM...',
     price: '8,995',
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1724921195505-4f76193a8fb2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2xvcmZ1bCUyMHNuZWFrZXJ8ZW58MHx8fHwxNzU4MDIxODQ3fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1709421115591-5a82a71ae813?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtdWx0aWNvbG9yJTIwc25lYWtlcnxlbnwwfHx8fDE3NTgwMzI4NDN8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'colorful sneaker',
   },
   {
@@ -65,7 +65,7 @@ const allProducts = [
     color: 'BLACK/STARFISH-WHITE-SAIL',
     price: '11,495',
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1559924547-e7abd15411d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiYXNrZXRiYWxsJTIwc2hvZXxlbnwwfHx8fDE3NTgwMTM1NDh8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1623816874982-aab879ea7073?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYXNrZXRiYWxsJTIwc2hvZXxlbnwwfHx8fDE3NTgwMTM1NDh8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'basketball shoe',
   },
     {
@@ -421,6 +421,8 @@ export default function NewArrivalPage() {
     </div>
   );
 }
+
+    
 
     
 
