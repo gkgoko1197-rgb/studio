@@ -2,12 +2,11 @@
 
 import { Heart, User, ShoppingCart } from 'lucide-react';
 import Link from 'next/link';
-import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetFooter } from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetFooter, SheetTrigger } from "@/components/ui/sheet";
 import { Button } from '@/components/ui/button';
 import Image from 'next/image';
 import { Separator } from '@/components/ui/separator';
 import { useRouter } from 'next/navigation';
-import { SheetTrigger } from '@/components/ui/sheet';
 
 
 const cartItems = [
@@ -139,7 +138,7 @@ export function Header() {
             </div>
             <nav className="flex justify-center items-center gap-6">
                 <NavLink href="/">Home</NavLink>
-                <NavLink href="#">New Arrival</NavLink>
+                <NavLink href="/new-arrival">New Arrival</NavLink>
                 <NavLink href="/footwear">Footwear</NavLink>
                 <NavLink href="/brands">Brands</NavLink>
             </nav>
