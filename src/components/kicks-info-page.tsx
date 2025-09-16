@@ -122,6 +122,35 @@ export default function KicksInfoPage() {
         </div>
       </section>
 
+      <section className="py-12 px-4 md:px-6">
+        <div className="grid md:grid-cols-2 gap-4 max-w-7xl mx-auto">
+          <div className="relative min-h-[400px] md:min-h-0">
+            <Image src="https://picsum.photos/seed/timeless/800/800" alt="Timeless classic sneakers" fill className="object-cover" data-ai-hint="classic sneakers" />
+            <div className="absolute inset-0 bg-black/40 flex flex-col justify-center items-start p-12 text-white">
+              <h2 className="text-5xl font-bold">TIMELESS CLASSICS</h2>
+              <p className="text-lg mt-2">SNEAKERS THAT ARE NEVER OUT OF STYLE</p>
+              <Button variant="link" className="text-white mt-4 p-0">EXPLORE <ArrowRight className="ml-2" /></Button>
+            </div>
+          </div>
+          <div className="grid grid-cols-2 grid-rows-2 gap-4">
+            <div className="relative col-span-1 row-span-1 flex items-center justify-center p-4 bg-white">
+               <Image src="https://picsum.photos/seed/airforce/600/400" alt="Nike Air Force 1 '07" width={600} height={400} className="object-contain max-h-full" data-ai-hint="white sneaker" />
+            </div>
+            <div className="relative col-span-1 row-span-1 flex flex-col items-center justify-center p-8 bg-white text-black text-center">
+              <h3 className="text-lg font-bold">adidas Originals Samba OG</h3>
+              <p className="text-sm">Real ones know the Samba wave is never over.</p>
+            </div>
+            <div className="relative col-span-1 row-span-1 flex flex-col items-center justify-center p-8 bg-white text-black text-center">
+               <h3 className="text-lg font-bold">NIKE AIR FORCE 1 '07</h3>
+              <p className="text-sm">Every rotation needs one.</p>
+            </div>
+             <div className="relative col-span-1 row-span-1 flex items-center justify-center p-4 bg-white">
+              <Image src="https://picsum.photos/seed/samba/600/400" alt="adidas Originals SUPERSTAR II" width={600} height={400} className="object-contain max-h-full" data-ai-hint="classic adidas" />
+            </div>
+          </div>
+        </div>
+      </section>
+
       <main className="flex-1 w-full px-4 py-8 mx-auto md:px-6 flex flex-col items-center justify-center">
         <div className="w-full max-w-2xl">
           <p className="text-center text-muted-foreground mb-8 text-lg">
