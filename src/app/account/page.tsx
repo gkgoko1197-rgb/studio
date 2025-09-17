@@ -3,13 +3,31 @@ import Link from 'next/link';
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Checkbox } from "@/components/ui/checkbox";
-import { Rocket } from 'lucide-react';
 import { Header } from '@/components/header';
+
+const SneakerIcon = ({ className }: { className?: string }) => (
+    <svg 
+        xmlns="http://www.w3.org/2000/svg" 
+        width="24" 
+        height="24" 
+        viewBox="0 0 24 24" 
+        fill="none" 
+        stroke="currentColor" 
+        strokeWidth="2" 
+        strokeLinecap="round" 
+        strokeLinejoin="round" 
+        className={className}
+    >
+        <path d="M21.64 16.24 18.06 10.4a4 4 0 0 0-3.4-2.02h-4.5a2 2 0 0 0-2 2v2.27a2.5 2.5 0 0 1-.64 1.6L3.1 19.5a1 1 0 0 0 .8 1.6h14.4a2 2 0 0 0 2-2l1.34-5.36Z"/>
+        <path d="M10.19 8.37 8.5 12h3.5"/>
+    </svg>
+);
+
 
 const SuperkicksLogo = () => (
   <div className="flex flex-col items-center gap-2 text-white">
     <div className="bg-white rounded-full p-4">
-      <Rocket className="w-10 h-10 text-black" />
+      <SneakerIcon className="w-10 h-10 text-black" />
     </div>
     <span className="text-2xl font-bold tracking-wider">SUPERKICKS</span>
   </div>
@@ -40,7 +58,7 @@ export default function AccountPage() {
             <div className="md:hidden mb-12 flex justify-center">
                  <div className="flex flex-col items-center gap-2 text-black">
                     <div className="bg-black rounded-full p-4">
-                    <Rocket className="w-10 h-10 text-white" />
+                    <SneakerIcon className="w-10 h-10 text-white" />
                     </div>
                     <span className="text-2xl font-bold tracking-wider">SUPERKICKS</span>
                 </div>
