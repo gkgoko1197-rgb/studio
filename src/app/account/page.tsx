@@ -9,7 +9,7 @@ import { Header } from '@/components/header';
 const SpacerLogo = () => (
   <div className="flex flex-col items-center gap-2">
     <div className="bg-white rounded-full p-4">
-      <Rocket className="w-10 h-10 text-blue-600" />
+      <Rocket className="w-10 h-10 text-blue-800" />
     </div>
     <span className="text-2xl font-bold tracking-wider">Spacer</span>
   </div>
@@ -22,7 +22,7 @@ export default function AccountPage() {
     <Header />
     <div className="min-h-screen grid grid-cols-1 md:grid-cols-5 bg-background text-foreground">
       {/* Left Column */}
-      <div className="hidden md:flex md:col-span-2 bg-blue-600 text-white p-12 flex-col justify-between relative">
+      <div className="hidden md:flex md:col-span-2 bg-blue-800 text-white p-12 flex-col justify-between relative">
         <div className="absolute inset-y-0 right-0 w-24 bg-gradient-to-r from-transparent to-background"></div>
 
         <div className="relative z-10">
@@ -71,7 +71,7 @@ export default function AccountPage() {
               </label>
             </div>
             <div className="flex items-center gap-4 pt-4">
-              <Button className="w-full bg-blue-600 hover:bg-blue-700 text-white rounded-full">Sign Up</Button>
+              <Button className="w-full bg-blue-800 hover:bg-blue-900 text-white rounded-full">Sign Up</Button>
               <Button variant="outline" className="w-full rounded-full">Sign In</Button>
             </div>
           </form>
