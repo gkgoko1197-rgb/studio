@@ -6,24 +6,28 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { Header } from '@/components/header';
 
 const SneakerIcon = ({ className }: { className?: string }) => (
-    <svg 
-        xmlns="http://www.w3.org/2000/svg" 
-        width="24" 
-        height="24" 
-        viewBox="0 0 24 24" 
-        fill="none" 
-        stroke="currentColor" 
-        strokeWidth="2" 
-        strokeLinecap="round" 
-        strokeLinejoin="round" 
-        className={className}
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
     >
-        <path d="M7 17V7" />
-        <path d="M11 17L17 17" />
-        <path d="M12.4 12.37a2.5 2.5 0 0 1 0-4.74" />
-        <path d="M15.41 12.12a5 5 0 0 1 2.39-3.3" />
-        <path d="M6.16 6.16a12.19 12.19 0 0 1 12.55 3.32" />
-        <path d="M3 20.87a2 2 0 0 0 1.88.13L10.5 18" />
+      <path d="M4.4 16.6 3 15" />
+      <path d="M4.4 16.6 3 15" />
+      <path d="M14 18.5V13" />
+      <path d="m5 17-1-2" />
+      <path d="m19 17 1-2" />
+      <path d="M12 19H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-3.5" />
+      <path d="m14 13-1.5-3" />
+      <path d="M9.5 13 8 10" />
+      <path d="M18.5 13H17" />
+      <path d="M7 13H5.5" />
     </svg>
 );
 
