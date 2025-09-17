@@ -1,12 +1,10 @@
 
 'use client';
 
-import { useState } from 'react';
 import Link from 'next/link';
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Checkbox } from "@/components/ui/checkbox";
-import { cn } from '@/lib/utils';
 
 const SneakerIcon = ({ className }: { className?: string }) => (
     <svg
@@ -41,14 +39,9 @@ const SuperkicksLogo = () => (
 
 
 export default function AccountPage() {
-  const [isFormVisible, setIsFormVisible] = useState(false);
-
   return (
-    <div className="min-h-screen bg-background text-foreground overflow-hidden">
-      <div className={cn(
-        "absolute top-0 left-0 h-full w-full md:w-3/5 bg-black text-white p-12 flex flex-col justify-center items-center transition-transform duration-700 ease-in-out z-20",
-        isFormVisible ? "md:translate-x-2/3" : "md:translate-x-0"
-      )}>
+    <div className="min-h-screen grid grid-cols-1 md:grid-cols-5 bg-background text-foreground">
+      <div className="hidden md:flex md:col-span-2 bg-black text-white p-12 flex-col justify-center items-center">
         <div className="text-center">
             <div className="mb-16 flex justify-center">
               <SuperkicksLogo />
@@ -56,18 +49,9 @@ export default function AccountPage() {
             <p className="text-sm font-bold uppercase text-center mb-8">
               Shoes are the first step to making an impression.
             </p>
-            {!isFormVisible && (
-              <Button onClick={() => setIsFormVisible(true)} className="bg-blue-600 hover:bg-blue-700 text-white mt-4">
-                Sign Up
-              </Button>
-            )}
         </div>
       </div>
-
-      <div className={cn(
-        "absolute top-0 left-0 h-full w-full md:w-2/5 bg-white text-black flex flex-col justify-center p-8 md:p-16 transition-transform duration-700 ease-in-out z-10",
-        isFormVisible ? "translate-x-0" : "-translate-x-full"
-      )}>
+      <div className="md:col-span-3 flex flex-col justify-center p-8 md:p-16">
         <div className="w-full max-w-sm mx-auto">
           <h2 className="text-3xl font-bold mb-8">Create your account</h2>
           <form className="space-y-6">
