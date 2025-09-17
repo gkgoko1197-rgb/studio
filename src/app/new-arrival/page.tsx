@@ -115,7 +115,7 @@ export default function NewArrivalPage() {
         </div>
         <h1 className="text-3xl font-bold tracking-wider mb-8">NEW ARRIVALS</h1>
 
-        <div className="mb-12">
+        <div className="mb-12 border rounded-lg p-4">
             <h2 className="text-2xl font-bold text-center mb-6 bg-yellow-500 text-black p-4 rounded-lg">Best Shoes Brand</h2>
             <Table>
               <TableHeader>
