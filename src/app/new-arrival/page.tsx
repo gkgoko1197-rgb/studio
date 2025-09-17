@@ -25,16 +25,16 @@ import { StarRating } from '@/components/star-rating';
 
 const brands = [...new Set(newArrivals.map(p => p.brand))];
 const brandData = [
-  { name: 'Nike', logo: 'https://img.logoipsum.com/310.svg', priceRange: '₹3,000 - ₹15,000+', rating: 4.5, ratingText: '4.5/5' },
-  { name: 'Adidas', logo: 'https://img.logoipsum.com/284.svg', priceRange: '₹2,500 - ₹12,000+', rating: 4.5, ratingText: '4.5/5' },
-  { name: 'Puma', logo: 'https://img.logoipsum.com/312.svg', priceRange: '₹2,000 - ₹10,000+', rating: 4.3, ratingText: '4.3/5' },
-  { name: 'Gucci', logo: 'https://img.logoipsum.com/260.svg', priceRange: '₹35,000 - ₹1,00,000+', rating: 4.6, ratingText: '4.6/5' },
-  { name: 'Reebok', logo: 'https://img.logoipsum.com/313.svg', priceRange: '₹2,000 - ₹8,000+', rating: 4.2, ratingText: '4.2/5' },
-  { name: 'New Balance', logo: 'https://img.logoipsum.com/308.svg', priceRange: '₹3,000 - ₹15,000+', rating: 4.4, ratingText: '4.4/5' },
-  { name: 'Vans', logo: 'https://img.logoipsum.com/324.svg', priceRange: '₹2,000 - ₹7,000+', rating: 4.3, ratingText: '4.3/5' },
-  { name: 'Skechers', logo: 'https://img.logoipsum.com/243.svg', priceRange: '₹2,500 - ₹8,000+', rating: 4.3, ratingText: '4.3/5' },
-  { name: 'Woodland', logo: 'https://img.logoipsum.com/255.svg', priceRange: '₹3,000 - ₹8,000+', rating: 4.0, ratingText: '4.0/5' },
-  { name: 'Asics', logo: 'https://img.logoipsum.com/285.svg', priceRange: '₹3,500 - ₹15,000+', rating: 4.5, ratingText: '4.5/5' },
+  { name: 'Nike', logo: 'https://img.logoipsum.com/310.svg', priceRange: '₹3,000 - ₹15,000+', rating: 5, url: 'https://www.nike.com' },
+  { name: 'Adidas', logo: 'https://img.logoipsum.com/284.svg', priceRange: '₹2,500 - ₹12,000+', rating: 4, url: 'https://www.adidas.com' },
+  { name: 'Puma', logo: 'https://img.logoipsum.com/312.svg', priceRange: '₹2,000 - ₹10,000+', rating: 2, url: 'https://puma.com' },
+  { name: 'Gucci', logo: 'https://img.logoipsum.com/260.svg', priceRange: '₹35,000 - ₹1,00,000+', rating: 3, url: 'https://www.gucci.com' },
+  { name: 'Reebok', logo: 'https://img.logoipsum.com/313.svg', priceRange: '₹2,000 - ₹8,000+', rating: 3.5, url: 'https://www.reebok.com' },
+  { name: 'New Balance', logo: 'https://img.logoipsum.com/308.svg', priceRange: '₹3,000 - ₹15,000+', rating: 4.8, url: 'https://www.newbalance.com' },
+  { name: 'Vans', logo: 'https://img.logoipsum.com/324.svg', priceRange: '₹2,000 - ₹7,000+', rating: 4.3, url: 'https://www.vans.com' },
+  { name: 'Skechers', logo: 'https://img.logoipsum.com/243.svg', priceRange: '₹2,500 - ₹8,000+', rating: 3.8, url: 'https://www.skechers.com' },
+  { name: 'Woodland', logo: 'https://img.logoipsum.com/255.svg', priceRange: '₹3,000 - ₹8,000+', rating: 4.0, url: 'https://www.woodlandworldwide.com' },
+  { name: 'Asics', logo: 'https://img.logoipsum.com/285.svg', priceRange: '₹3,500 - ₹15,000+', rating: 4.2, url: 'https://www.asics.com' },
 ];
 
 
@@ -129,16 +129,22 @@ export default function NewArrivalPage() {
                 <TableBody>
                     {brandData.map((brand) => (
                         <TableRow key={brand.name}>
-                            <TableCell className="font-medium">{brand.name}</TableCell>
+                            <TableCell className="font-medium">
+                                <Link href={brand.url} target="_blank" rel="noopener noreferrer" className="hover:underline">
+                                    {brand.name}
+                                </Link>
+                            </TableCell>
                             <TableCell className="flex justify-center items-center">
                                 <div className="relative w-24 h-12">
                                 <Image src={brand.logo} alt={`${brand.name} Logo`} fill className="object-contain" />
                                 </div>
                             </TableCell>
                             <TableCell>{brand.priceRange}</TableCell>
-                            <TableCell className="flex items-center gap-2">
-                                <span>{brand.ratingText}</span>
-                                <StarRating rating={brand.rating} />
+                            <TableCell>
+                                <div className="flex items-center gap-2">
+                                    <StarRating rating={brand.rating} />
+                                    <span className='w-12 text-left'>({brand.rating.toFixed(1)}/5)</span>
+                                </div>
                             </TableCell>
                         </TableRow>
                     ))}
