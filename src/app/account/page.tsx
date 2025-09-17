@@ -70,7 +70,7 @@ export default function AccountPage() {
         </div>
         <div className="hidden md:block relative">
             <Image 
-                src="https://picsum.photos/seed/couple/1200/1800"
+                src="https://picsum.photos/seed/couple/1600/2400"
                 alt="Fashionable couple standing together"
                 fill
                 className="object-cover"
