@@ -63,7 +63,7 @@ export default function AccountPage() {
             <h1 className="text-4xl font-bold mb-4">WELCOME</h1>
             <h2 className="text-xl mb-4 uppercase">Good shoes take you to good places</h2>
             <p className="text-blue-100">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.
+              SuperKiks brings you stylish and comfortable footwear designed for every step of your journey. Our shoes blend quality, durability, and trend to keep you moving with confidence
             </p>
           </div>
 
