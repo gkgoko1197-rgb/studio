@@ -17,7 +17,7 @@ export default function AccountPage() {
         <Card className="w-full max-w-md p-8 shadow-lg">
           <CardContent className="flex flex-col items-center text-center p-0">
             <div className="w-40 h-40 mb-6 border-4 border-primary p-1 rounded-md">
-                <Image src="https://picsum.photos/seed/kamesh/200/200" alt="KAMESH" width={200} height={200} className="object-cover w-full h-full rounded-md" data-ai-hint="male portrait" />
+                <Image src="/images/account-kamesh.jpg" alt="KAMESH" width={200} height={200} className="object-cover w-full h-full rounded-md" data-ai-hint="male portrait" />
             </div>
             <h1 className="text-3xl font-bold">KAMESH</h1>
             <div className="text-muted-foreground mt-4 space-y-2 text-lg">
