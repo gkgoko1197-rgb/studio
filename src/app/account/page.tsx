@@ -54,10 +54,6 @@ export default function AccountPage() {
                         <Button className="w-full bg-black hover:bg-gray-800 text-white font-bold">Sign In</Button>
                     </div>
                 </form>
-
-                <p className="text-center text-sm text-muted-foreground mt-8">
-                    Don't have an account? <Link href="#" className="font-semibold hover:underline">Sign up</Link>
-                </p>
             </div>
         </div>
         <div className="hidden md:block relative">
@@ -69,13 +65,6 @@ export default function AccountPage() {
                 data-ai-hint="female model"
             />
              <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-black/20 p-8 flex flex-col justify-between text-white">
-                <div>
-                  <h3 className="text-5xl font-serif tracking-wider">Aespa</h3>
-                </div>
-                <div className="text-right">
-                  <h3 className="text-5xl font-serif">Karina 카리나</h3>
-                  <p className="max-w-md ml-auto mt-2 text-sm">aespa (에스파)는 대한민국의 SM 엔터테인먼트 소속 4인조 다국적 걸그룹이다. SMCU 프로젝트의 첫 주자로 나서게 되며</p>
-                </div>
             </div>
         </div>
     </div>
