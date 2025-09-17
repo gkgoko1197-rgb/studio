@@ -67,7 +67,7 @@ export default function KicksInfoPage() {
               <p className="text-sm">The Year of the Snake catches the eye every time.</p>
             </div>
              <div className="relative col-span-1 row-span-1 flex items-center justify-center p-4 bg-white rounded-md">
-              <Image src="https://images.unsplash.com/photo-1595950653106-60904f39b8f2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&q=80" alt="Tan suede shoe" width={600} height={400} className="object-contain max-h-full rounded-md" data-ai-hint="tan shoe" />
+              <Image src="https://images.unsplash.com/photo-1529810313688-44ea1c2d81d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNHx8U0hPRVN8ZW58MHx8fHwxNzU4MTE3Njk2fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Tan suede shoe" width={600} height={400} className="object-contain max-h-full rounded-md" data-ai-hint="tan shoe" />
             </div>
           </div>
           <div className="relative min-h-[400px] md:min-h-0 rounded-md overflow-hidden">
@@ -93,7 +93,7 @@ export default function KicksInfoPage() {
           </div>
           <div className="grid grid-cols-2 grid-rows-2 gap-4">
             <div className="relative col-span-1 row-span-1 flex items-center justify-center p-4 bg-white rounded-md">
-               <Image src="https://images.unsplash.com/photo-1600269452121-4f2616e53c64?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&q=80" alt="Nike Air Force 1 '07" width={600} height={400} className="object-contain max-h-full rounded-md" data-ai-hint="white sneaker" />
+               <Image src="https://images.unsplash.com/photo-1603808033192-082d6919d3e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxOHx8U0hPRVN8ZW58MHx8fHwxNzU4MTE3Njk2fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Nike Air Force 1 '07" width={600} height={400} className="object-contain max-h-full rounded-md" data-ai-hint="white sneaker" />
             </div>
             <div className="relative col-span-1 row-span-1 flex flex-col items-center justify-center p-8 bg-white text-black text-center rounded-md">
               <h3 className="text-lg font-bold uppercase">ADIDAS ORIGINALS SAMBA OG</h3>
@@ -104,7 +104,7 @@ export default function KicksInfoPage() {
               <p className="text-sm">Every rotation needs one.</p>
             </div>
              <div className="relative col-span-1 row-span-1 flex items-center justify-center p-4 bg-white rounded-md">
-              <Image src="https://images.unsplash.com/photo-1608231387042-89d0ac72c723?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&q=80" alt="adidas Originals SUPERSTAR II" width={600} height={400} className="object-contain max-h-full rounded-md" data-ai-hint="classic adidas" />
+              <Image src="https://images.unsplash.com/photo-1519415943484-9fa1873496d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxOXx8U0hPRVN8ZW58MHx8fHwxNzU4MTE3Njk2fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="adidas Originals SUPERSTAR II" width={600} height={400} className="object-contain max-h-full rounded-md" data-ai-hint="classic adidas" />
             </div>
           </div>
         </div>
