@@ -27,15 +27,15 @@ const brands = [...new Set(newArrivals.map(p => p.brand))];
 const brandData = [
     { name: 'Nike', logo: 'https://images.unsplash.com/photo-1644338912375-f46319e7bf5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxOaWtlJTIwbG9nb3xlbnwwfHx8fDE3NTgwMTk1Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹3,000 - ₹15,000+', rating: 5.0 },
     { name: 'Adidas', logo: 'https://images.unsplash.com/photo-1624196742995-fe4ec25be0a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxBZGlkYXMlMjBsb2dvfGVufDB8fHx8MTc1ODExMzg1OXww&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹2,500 - ₹12,000+', rating: 4.0 },
-    { name: 'Puma', logo: 'https://images.unsplash.com/photo-1740307952247-9965fe193da1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxQdW1hJTIwbG9nb3xlbnwwfHx8fDE3NTgwMTk1Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹2,000 - ₹10,000+', rating: 2.0 },
+    { name: 'Puma', logo: 'https://images.unsplash.com/photo-1740307952247-9965fe193da1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxQdW1hJTIwbG9nb3xlbnwwfHx8fDE3NTgwMTk1Nzl8MA&ixlib-rb-4.1.0&q=80&w=1080', priceRange: '₹2,000 - ₹10,000+', rating: 2.0 },
     { name: 'Gucci', logo: 'https://images.unsplash.com/photo-1601757584452-afeecd9426e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxHdWNjaSUyMGxvZ298ZW58MHx8fHwxNzU4MTEzODU5fDA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹35,000 - ₹1,00,000+', rating: 3.0 },
     { name: 'Reebok', logo: 'https://images.unsplash.com/photo-1700700736043-aa02d4678699?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxSZWVib2slMjBsb2dvfGVufDB8fHx8MTc1ODExMTk0OHww&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹2,000 - ₹8,000+', rating: 3.5 },
-    { name: 'New Balance', logo: 'https://images.unsplash.com/photo-1628760584600-6c31148991e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxOZXclMjBCYWxhbmNlJTIwbG9nb3xlbnwwfHx8fDE3NTgwMTk1Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹3,000 - ₹15,000+', rating: 4.8 },
-    { name: 'Vans', logo: 'https://images.unsplash.com/photo-1554260570-3d816b83f941?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxWYW5zJTIwbG9nb3xlbnwwfHx8fDE3NTgxMTM4NTl8MA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹2,000 - ₹7,000+', rating: 4.3 },
+    { name: 'New Balance', logo: 'https://images.unsplash.com/photo-1628760584600-6c31148991e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxOZXclMjBCYWxhbmNlJTIwbG9nb3xlbnwwfHx8fDE3NTgwMTk1Nzl8MA&ixlib-rb-4.1.0&q=80&w=1080', priceRange: '₹3,000 - ₹15,000+', rating: 4.8 },
+    { name: 'Vans', logo: 'https://images.unsplash.com/photo-1554260570-3d816b83f941?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxWYW5zJTIwbG9nb3xlbnwwfHx8fDE3NTgxMTM4NTl8MA&ixlib-rb-4.1.0&q=80&w=1080', priceRange: '₹2,000 - ₹7,000+', rating: 4.3 },
     { name: 'Skechers', logo: 'https://images.unsplash.com/photo-1568270932963-2d73682e243f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxTa2VjaGVycyUyMGxvZ298ZW58MHx8fHwxNzU4MTEzODYwfDA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹2,500 - ₹8,000+', rating: 3.8 },
-    { name: 'Woodland', logo: 'https://images.unsplash.com/photo-1734483671991-a43c37e16d67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxXb29kbGFuZCUyMGxvZ298ZW58MHx8fHwxNzU4MTEzODU5fDA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹3,000 - ₹8,000+', rating: 4.0 },
-    { name: 'Asics', logo: 'https://images.unsplash.com/photo-1641175177514-aa58e2b06d06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8QXNpY3MlMjBsb2dvfGVufDB8fHx8MTc1ODAxOTU3OHww&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹3,500 - ₹15,000+', rating: 4.2 },
-    { name: 'Under Armour', logo: 'https://images.unsplash.com/photo-1732118535748-4692e075a04a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxVbmRlciUyMEFybW91ciUyMGxvZ298ZW58MHx8fHwxNzU4MTEzODYwfDA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹3,000 - ₹12,000+', rating: 4.5 },
+    { name: 'Woodland', logo: 'https://images.unsplash.com/photo-1734483671991-a43c37e16d67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxXb29kbGFuZCUyMGxvZ298ZW58MHx8fHwxNzU4MTEzODU5fDA&ixlib-rb-4.1.0&q=80&w=1080', priceRange: '₹3,000 - ₹8,000+', rating: 4.0 },
+    { name: 'Asics', logo: 'https://images.unsplash.com/photo-1641175177514-aa58e2b06d06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8QXNpY3MlMjBsb2dvfGVufDB8fHx8MTc1ODAxOTU3OHww&ixlib-rb-4.1.0&q=80&w=1080', priceRange: '₹3,500 - ₹15,000+', rating: 4.2 },
+    { name: 'Under Armour', logo: 'https://images.unsplash.com/photo-1732118535748-4692e075a04a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxVbmRlciUyMEFybW91ciUyMGxvZ298ZW58MHx8fHwxNzU4MTEzODYwfDA&ixlib-rb-4.1.0&q=80&w=1080', priceRange: '₹3,000 - ₹12,000+', rating: 4.5 },
 ];
 
 const FilterDropdown = ({ title, items, selected, onFilterChange }: { title: string; items: string[]; selected: Record<string, boolean>; onFilterChange: (item: string, checked: boolean) => void }) => {
@@ -146,62 +146,64 @@ export default function NewArrivalPage() {
               </TableBody>
             </Table>
           </div>
-
-          <div className="mb-12">
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-                <div className="space-y-4">
-                    <h3 className="font-bold text-red-500">VIEW ALL</h3>
-                    <ul className="space-y-2">
-                        <li><Link href="/footwear?category=men" className="hover:underline">MEN</Link></li>
-                        <li><Link href="/footwear?category=women" className="hover:underline">WOMEN</Link></li>
-                    </ul>
-                </div>
-                <div className="space-y-4">
-                    <h3 className="font-bold text-red-500">VIEW ALL BRANDS</h3>
-                    <ul className="space-y-2">
-                        <li><Link href="#" className="hover:underline">REPRESENT</Link></li>
-                        <li><Link href="#" className="hover:underline">CARHARTT</Link></li>
-                        <li><Link href="#" className="hover:underline">ALMOST GODS</Link></li>
-                        <li><Link href="#" className="hover:underline">FDMTL</Link></li>
-                        <li><Link href="#" className="hover:underline">SUPERKICKS</Link></li>
-                        <li><Link href="#" className="hover:underline">SPORTY & RICH</Link></li>
-                        <li><Link href="#" className="hover:underline">EDWIN</Link></li>
-                        <li><Link href="#" className="hover:underline">PATTA</Link></li>
-                        <li><Link href="#" className="hover:underline">JAYWALKING</Link></li>
-                    </ul>
-                </div>
-                <div className="relative">
-                    <Image src="https://picsum.photos/seed/men-fashion/400/500" alt="Men's Fashion" width={400} height={500} className="object-cover w-full h-full rounded-lg" data-ai-hint="man fashion" />
-                    <div className="absolute inset-0 bg-black/30 flex items-end justify-center p-4">
-                        <h3 className="text-white font-bold text-2xl">MEN</h3>
+        </div>
+          <div className="mb-12 bg-white text-black py-12">
+            <div className="container mx-auto px-4">
+                <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+                    <div className="space-y-4">
+                        <h3 className="font-bold text-red-500">VIEW ALL</h3>
+                        <ul className="space-y-2">
+                            <li><Link href="/footwear?category=men" className="hover:underline">MEN</Link></li>
+                            <li><Link href="/footwear?category=women" className="hover:underline">WOMEN</Link></li>
+                        </ul>
                     </div>
-                </div>
-                <div className="relative">
-                    <Image src="https://picsum.photos/seed/women-fashion/400/500" alt="Women's Fashion" width={400} height={500} className="object-cover w-full h-full rounded-lg" data-ai-hint="woman fashion" />
-                    <div className="absolute inset-0 bg-black/30 flex items-end justify-center p-4">
-                        <h3 className="text-white font-bold text-2xl">WOMEN</h3>
+                    <div className="space-y-4">
+                        <h3 className="font-bold text-red-500">VIEW ALL BRANDS</h3>
+                        <ul className="space-y-2">
+                            <li><Link href="#" className="hover:underline">REPRESENT</Link></li>
+                            <li><Link href="#" className="hover:underline">CARHARTT</Link></li>
+                            <li><Link href="#" className="hover:underline">ALMOST GODS</Link></li>
+                            <li><Link href="#" className="hover:underline">FDMTL</Link></li>
+                            <li><Link href="#" className="hover:underline">SUPERKICKS</Link></li>
+                            <li><Link href="#" className="hover:underline">SPORTY & RICH</Link></li>
+                            <li><Link href="#" className="hover:underline">EDWIN</Link></li>
+                            <li><Link href="#" className="hover:underline">PATTA</Link></li>
+                            <li><Link href="#" className="hover:underline">JAYWALKING</Link></li>
+                        </ul>
+                    </div>
+                    <div className="relative">
+                        <Image src="https://picsum.photos/seed/men-fashion/400/500" alt="Men's Fashion" width={400} height={500} className="object-cover w-full h-full rounded-lg" data-ai-hint="man fashion" />
+                        <div className="absolute inset-0 bg-black/30 flex items-end justify-center p-4">
+                            <h3 className="text-white font-bold text-2xl">MEN</h3>
+                        </div>
+                    </div>
+                    <div className="relative">
+                        <Image src="https://picsum.photos/seed/women-fashion/400/500" alt="Women's Fashion" width={400} height={500} className="object-cover w-full h-full rounded-lg" data-ai-hint="woman fashion" />
+                        <div className="absolute inset-0 bg-black/30 flex items-end justify-center p-4">
+                            <h3 className="text-white font-bold text-2xl">WOMEN</h3>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-        
-        <div className="flex flex-wrap items-center gap-4 mb-8">
-          <div className="flex flex-wrap gap-4">
-            <FilterDropdown title="Brand" items={brands} selected={selectedBrands} onFilterChange={handleBrandFilterChange} />
-          </div>
-        </div>
+        <div className="container mx-auto px-4 py-8">
+            <div className="flex flex-wrap items-center gap-4 mb-8">
+            <div className="flex flex-wrap gap-4">
+                <FilterDropdown title="Brand" items={brands} selected={selectedBrands} onFilterChange={handleBrandFilterChange} />
+            </div>
+            </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
-          {filteredProducts.map((product) => (
-             <ProductCard 
-                key={product.id} 
-                product={product} 
-                isFavorite={favorites.some(fav => fav.id === product.id)}
-                onToggleFavorite={handleToggleFavorite}
-            />
-          ))}
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+            {filteredProducts.map((product) => (
+                <ProductCard 
+                    key={product.id} 
+                    product={product} 
+                    isFavorite={favorites.some(fav => fav.id === product.id)}
+                    onToggleFavorite={handleToggleFavorite}
+                />
+            ))}
+            </div>
         </div>
-      </div>
     </div>
     <Footer />
     </div>
