@@ -55,18 +55,15 @@ export default function AccountPage() {
       <main className="flex-grow flex items-center justify-center p-4">
         <div className="w-full max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 rounded-lg shadow-2xl overflow-hidden">
           {/* Left Side */}
-          <div className="relative flex items-center justify-center bg-card p-12">
-            <div className="w-96 h-96 bg-blue-600 text-white rounded-full flex flex-col justify-center items-center p-12 text-center relative overflow-hidden">
-              <div className="absolute -bottom-20 -left-20 w-48 h-48 bg-blue-500 rounded-full opacity-50"></div>
-              <div className="absolute -top-10 -right-20 w-64 h-64 bg-blue-500 rounded-full opacity-50"></div>
-              <h1 className="text-4xl font-bold mb-4 relative">WELCOME</h1>
-              <h2 className="text-xl mb-4 relative">YOUR HEADLINE NAME</h2>
-              <p className="text-blue-100 relative">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-              </p>
-            </div>
+          <div className="bg-blue-600 text-white p-12 flex flex-col justify-center items-start relative overflow-hidden">
+            <div className="absolute -bottom-20 -left-20 w-48 h-48 bg-blue-500 rounded-full opacity-50"></div>
+            <div className="absolute -top-10 -right-20 w-64 h-64 bg-blue-500 rounded-full opacity-50"></div>
+            <h1 className="text-4xl font-bold mb-4">WELCOME</h1>
+            <h2 className="text-xl mb-4">YOUR HEADLINE NAME</h2>
+            <p className="text-blue-100">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.
+            </p>
           </div>
-
 
           {/* Right Side - Sign In Form */}
           <div className="bg-card p-12">
