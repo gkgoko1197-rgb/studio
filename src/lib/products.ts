@@ -335,7 +335,7 @@ export const allProducts: Product[] = [
     color: 'White with Multicolor overlays (Blue, Red, Yellow accents)',
     price: 8499,
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1562273138-59564551d98a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwdW1hJTIwcnN4fGVufDB8fHx8MTc1ODExMDYyN3ww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1632993819204-3ad5253a4a72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNnx8cHVtYSUyMHNob2V8ZW58MHx8fHwxNzU4MTEwNjE5fDA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'puma rsx',
     description: 'Chunky retro-inspired sneaker with bold design and extra comfort.',
     availableColors: ['#FFFFFF', '#0000FF', '#FF0000', '#FFFF00'],
@@ -426,7 +426,7 @@ export const allProducts: Product[] = [
     color: 'Navy Blue with White formstrip',
     price: 4999,
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1626298038175-e9f383124e1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwdW1hJTIwc2hvZXN8ZW58MHx8fHwxNzU4MTA5MDE4fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1626298038175-e9f383124e1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwdW1hJTIwc2hvZXN8ZW58MHx8fHwxNzU4MTA5MDE4fDA&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'puma smash sneaker',
     description: 'Everyday lifestyle sneaker with suede finish and simple design.',
     availableColors: ['#000080', '#FFFFFF'],
@@ -517,7 +517,7 @@ export const allProducts: Product[] = [
     color: 'Black with White sole',
     price: 68999,
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1604868189265-219ba7bf7ea3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNnx8cHVtYSUyMHNob2VzfGVufDB8fHx8MTc1ODEwOTAxOHww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1604868189265-219ba7bf7ea3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNnx8cHVtYSUyMHNob2VzfGVufDB8fHx8MTc1ODEwOTAxOHww&ixlib-rb-4.1.0&q=80&w=1080',
     imageHint: 'prada high top',
     description: 'High-top sneaker crafted in nylon with thick rubber sole for modern streetwear.',
     availableColors: ['#000000', '#FFFFFF'],
@@ -590,6 +590,7 @@ export const allProducts: Product[] = [
 
 
     
+
 
 
 
