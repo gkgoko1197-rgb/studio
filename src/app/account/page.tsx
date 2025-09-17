@@ -59,14 +59,7 @@ export default function AccountPage() {
       </div>
 
       {/* Right Column */}
-      <div className="hidden md:flex md:col-span-2 bg-blue-800 text-white p-12 flex-col justify-between relative" style={{clipPath: 'url(#edge-clip)'}}>
-         <svg className="absolute w-0 h-0">
-          <defs>
-            <clipPath id="edge-clip" clipPathUnits="objectBoundingBox">
-               <path d="M 0.1,0 C 0.05,0.05, 0.05,0.15, 0.1,0.2 L 0.1,0.8 C 0.05,0.85, 0.05,0.95, 0.1,1 H 1 V 0 Z" />
-            </clipPath>
-          </defs>
-        </svg>
+      <div className="hidden md:flex md:col-span-2 bg-blue-800 text-white p-12 flex-col justify-between" style={{clipPath: 'polygon(20% 0, 100% 0, 100% 100%, 0% 100%)'}}>
         <div className="relative z-10">
           <h1 className="text-2xl font-semibold">Welcome to</h1>
           <div className="my-16 flex justify-center">
