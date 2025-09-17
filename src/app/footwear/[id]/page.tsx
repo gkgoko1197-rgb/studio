@@ -115,100 +115,104 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
   return (
     <div className="flex flex-col min-h-screen bg-background text-foreground">
       <Header />
-      <main className="flex-grow container mx-auto px-4 py-8">
-        <div className="mb-8">
-            <Button asChild variant="outline">
-                <Link href="/footwear">
-                    <ArrowLeft className="mr-2 h-4 w-4" />
-                    Back to Products
-                </Link>
-            </Button>
-        </div>
-        <div className="grid md:grid-cols-2 gap-12 items-start">
-          <div className="flex justify-center items-start sticky top-8">
-            <div className="aspect-square w-full max-w-md bg-black rounded-xl flex items-center justify-center p-4">
-              <Image
-                src={product.imageUrl}
-                alt={product.name}
-                width={500}
-                height={500}
-                className="object-contain rounded-md"
-                data-ai-hint={product.imageHint}
-              />
-            </div>
-          </div>
-          <div>
-            <h1 className="text-3xl font-bold">{product.name}</h1>
-            <p className="text-muted-foreground text-lg mb-2">{product.brand}</p>
-            <div className="flex items-center mb-4">
-                {[...Array(5)].map((_, i) => (
-                    <Star key={i} className={cn("h-5 w-5", i < product.rating ? "text-yellow-400 fill-current" : "text-muted-foreground")} />
-                ))}
-            </div>
-            <p className="text-2xl font-bold mb-4">₹{product.price.toLocaleString()}</p>
-            <p className="mb-6 text-base">{product.description}</p>
-
-            <div className="mb-6">
-              <h3 className="font-semibold mb-2 text-sm">Color</h3>
-              <div className="flex gap-2">
-                {product.availableColors.map(color => (
-                  <button
-                    key={color}
-                    onClick={() => setSelectedColor(color)}
-                    className={cn(
-                      "h-8 w-8 rounded-full border-2 transition-transform transform",
-                      selectedColor === color ? 'scale-110 border-primary' : 'border-border'
-                    )}
-                    style={{ backgroundColor: color }}
-                    aria-label={`Select color ${color}`}
-                  />
-                ))}
-              </div>
-            </div>
-
+      <main className="flex-grow">
+        <div className="container mx-auto px-4 py-8">
             <div className="mb-8">
-              <h3 className="font-semibold mb-2 text-sm">Size (UK)</h3>
-              <RadioGroup value={selectedSize || ''} onValueChange={setSelectedSize} className="flex flex-wrap gap-2">
-                {product.availableSizes.map(size => (
-                  <div key={size}>
-                    <RadioGroupItem value={size} id={`size-${size}`} className="sr-only" />
-                    <Label
-                      htmlFor={`size-${size}`}
-                      className={cn(
-                        "flex items-center justify-center rounded-md border-2 w-12 h-12 cursor-pointer transition-colors text-sm",
-                        selectedSize === size
-                          ? "bg-primary text-primary-foreground border-primary"
-                          : "bg-background hover:bg-accent"
-                      )}
-                    >
-                      {size}
-                    </Label>
-                  </div>
-                ))}
-              </RadioGroup>
+                <Button asChild variant="outline">
+                    <Link href="/footwear">
+                        <ArrowLeft className="mr-2 h-4 w-4" />
+                        Back to Products
+                    </Link>
+                </Button>
             </div>
+            <div className="grid md:grid-cols-2 gap-12 items-start">
+            <div className="flex justify-center items-start sticky top-8">
+                <div className="aspect-square w-full max-w-md bg-black rounded-xl flex items-center justify-center p-4">
+                <Image
+                    src={product.imageUrl}
+                    alt={product.name}
+                    width={500}
+                    height={500}
+                    className="object-contain rounded-md"
+                    data-ai-hint={product.imageHint}
+                />
+                </div>
+            </div>
+            <div>
+                <h1 className="text-3xl font-bold">{product.name}</h1>
+                <p className="text-muted-foreground text-lg mb-2">{product.brand}</p>
+                <div className="flex items-center mb-4">
+                    {[...Array(5)].map((_, i) => (
+                        <Star key={i} className={cn("h-5 w-5", i < product.rating ? "text-yellow-400 fill-current" : "text-muted-foreground")} />
+                    ))}
+                </div>
+                <p className="text-2xl font-bold mb-4">₹{product.price.toLocaleString()}</p>
+                <p className="mb-6 text-base">{product.description}</p>
 
-             <Button 
-                onClick={handleAddToCart} 
-                size="lg" 
-                className="w-full bg-yellow-500 hover:bg-yellow-600 text-black font-bold disabled:bg-green-500 disabled:text-white disabled:opacity-100"
-                disabled={isAdded}
-            >
-              {isAdded ? 'Added' : 'Add to Cart'}
-            </Button>
-          </div>
-        </div>
-        <div className="mt-24">
-            <h2 className="text-3xl font-bold mb-8">You Might Also Like</h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
-                {otherProducts.map((p) => (
-                    <ProductCard 
-                        key={p.id}
-                        product={p}
-                        isFavorite={favorites.some(fav => fav.id === p.id)}
-                        onToggleFavorite={handleToggleFavorite}
+                <div className="mb-6">
+                <h3 className="font-semibold mb-2 text-sm">Color</h3>
+                <div className="flex gap-2">
+                    {product.availableColors.map(color => (
+                    <button
+                        key={color}
+                        onClick={() => setSelectedColor(color)}
+                        className={cn(
+                        "h-8 w-8 rounded-full border-2 transition-transform transform",
+                        selectedColor === color ? 'scale-110 border-primary' : 'border-border'
+                        )}
+                        style={{ backgroundColor: color }}
+                        aria-label={`Select color ${color}`}
                     />
-                ))}
+                    ))}
+                </div>
+                </div>
+
+                <div className="mb-8">
+                <h3 className="font-semibold mb-2 text-sm">Size (UK)</h3>
+                <RadioGroup value={selectedSize || ''} onValueChange={setSelectedSize} className="flex flex-wrap gap-2">
+                    {product.availableSizes.map(size => (
+                    <div key={size}>
+                        <RadioGroupItem value={size} id={`size-${size}`} className="sr-only" />
+                        <Label
+                        htmlFor={`size-${size}`}
+                        className={cn(
+                            "flex items-center justify-center rounded-md border-2 w-12 h-12 cursor-pointer transition-colors text-sm",
+                            selectedSize === size
+                            ? "bg-primary text-primary-foreground border-primary"
+                            : "bg-background hover:bg-accent"
+                        )}
+                        >
+                        {size}
+                        </Label>
+                    </div>
+                    ))}
+                </RadioGroup>
+                </div>
+
+                <Button 
+                    onClick={handleAddToCart} 
+                    size="lg" 
+                    className="w-full bg-yellow-500 hover:bg-yellow-600 text-black font-bold disabled:bg-green-500 disabled:text-white disabled:opacity-100"
+                    disabled={isAdded}
+                >
+                {isAdded ? 'Added' : 'Add to Cart'}
+                </Button>
+            </div>
+            </div>
+        </div>
+        <div className="mt-24 py-12 bg-white text-black">
+            <div className="container mx-auto px-4">
+                <h2 className="text-3xl font-bold mb-8 text-center uppercase">More Suggestions</h2>
+                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                    {otherProducts.map((p) => (
+                        <ProductCard 
+                            key={p.id}
+                            product={p}
+                            isFavorite={favorites.some(fav => fav.id === p.id)}
+                            onToggleFavorite={handleToggleFavorite}
+                        />
+                    ))}
+                </div>
             </div>
         </div>
       </main>
