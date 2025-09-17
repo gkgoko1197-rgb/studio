@@ -146,7 +146,7 @@ export default function NewArrivalPage() {
                   </div>
                 </div>
                 <div className="relative aspect-[3/4] overflow-hidden rounded-lg">
-                  <Image src="https://images.unsplash.com/photo-1512316609839-ce289d3eba0a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=60" alt="Women's Fashion" fill className="object-cover rounded-md" data-ai-hint="girl fashion" />
+                  <Image src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=60" alt="Women's Fashion" fill className="object-cover rounded-md" data-ai-hint="girl fashion" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end justify-center p-4">
                     <h3 className="text-white font-bold text-2xl">WOMEN</h3>
                   </div>

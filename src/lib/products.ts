@@ -100,7 +100,7 @@ export const allProducts: Product[] = [
     color: 'Grey Three with Core Black and Solar Yellow highlights',
     price: 12999,
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1582203422366-614527faa89d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhZGlkYXMlMjBubWR8ZW58MHx8fHwxNzU4MDkxODg0fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNXx8bmlrZXxlbnwwfHx8fDE3NTgwMjcwMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'adidas nmd',
     description: 'Streetwear sneaker with modern knit design and responsive midsole.',
     availableColors: ['#A9A9A9', '#000000', '#FFFF00'],
@@ -592,3 +592,4 @@ export const allProducts: Product[] = [
     
 
     
+
