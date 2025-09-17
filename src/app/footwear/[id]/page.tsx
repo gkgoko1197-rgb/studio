@@ -126,7 +126,7 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
         </div>
         <div className="grid md:grid-cols-2 gap-12 items-start">
           <div className="flex justify-center items-start sticky top-8">
-            <div className="aspect-square w-full max-w-md bg-muted rounded-lg flex items-center justify-center p-4">
+            <div className="aspect-square w-full max-w-md bg-black rounded-xl flex items-center justify-center p-4">
               <Image
                 src={product.imageUrl}
                 alt={product.name}
