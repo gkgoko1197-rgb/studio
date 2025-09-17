@@ -70,11 +70,11 @@ export default function AccountPage() {
         </div>
         <div className="hidden md:block relative">
             <Image 
-                src="https://picsum.photos/seed/couple/1600/2400"
-                alt="Fashionable couple standing together"
+                src="https://picsum.photos/seed/style/1600/2400"
+                alt="Fashionable person"
                 fill
                 className="object-cover"
-                data-ai-hint="fashion couple"
+                data-ai-hint="fashion style"
             />
              <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-black/20 p-8 flex flex-col justify-between text-white">
             </div>
