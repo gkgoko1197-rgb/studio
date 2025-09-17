@@ -6,12 +6,12 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { Rocket } from 'lucide-react';
 import { Header } from '@/components/header';
 
-const SpacerLogo = () => (
-  <div className="flex flex-col items-center gap-2">
+const SuperkicksLogo = () => (
+  <div className="flex flex-col items-center gap-2 text-white">
     <div className="bg-white rounded-full p-4">
-      <Rocket className="w-10 h-10 text-blue-800" />
+      <Rocket className="w-10 h-10 text-black" />
     </div>
-    <span className="text-2xl font-bold tracking-wider">Spacer</span>
+    <span className="text-2xl font-bold tracking-wider">SUPERKICKS</span>
   </div>
 );
 
@@ -22,10 +22,28 @@ export default function AccountPage() {
     <Header />
     <div className="min-h-screen grid grid-cols-1 md:grid-cols-5 bg-background text-foreground">
       {/* Left Column */}
+      <div className="hidden md:flex md:col-span-2 bg-black text-white p-12 flex-col justify-between" style={{clipPath: 'polygon(0 0, 80% 0, 100% 100%, 0% 100%)'}}>
+        <div className="relative z-10">
+          <div className="my-16 flex justify-center">
+            <SuperkicksLogo />
+          </div>
+          <p className="text-sm font-bold uppercase">
+            Shoes are the first step to making an impression. Shoes are the first step to making an impression. Shoes are the first step to making an impression. Shoes are the first step to making an impression. Shoes are the first step to making an impression.
+          </p>
+        </div>
+        <div></div>
+      </div>
+
+      {/* Right Column */}
       <div className="col-span-1 md:col-span-3 bg-white text-black flex flex-col justify-center p-8 md:p-16">
         <div className="w-full max-w-sm mx-auto">
-            <div className="md:hidden mb-12">
-                 <SpacerLogo />
+            <div className="md:hidden mb-12 flex justify-center">
+                 <div className="flex flex-col items-center gap-2 text-black">
+                    <div className="bg-black rounded-full p-4">
+                    <Rocket className="w-10 h-10 text-white" />
+                    </div>
+                    <span className="text-2xl font-bold tracking-wider">SUPERKICKS</span>
+                </div>
             </div>
           <h2 className="text-3xl font-bold mb-8">Create your account</h2>
           <form className="space-y-6">
@@ -51,31 +69,14 @@ export default function AccountPage() {
               </label>
             </div>
             <div className="flex items-center gap-4 pt-4">
-              <Button className="w-full bg-blue-800 hover:bg-blue-900 text-white rounded-full">Sign Up</Button>
+              <Button className="w-full bg-black hover:bg-gray-800 text-white rounded-full">Sign Up</Button>
               <Button variant="outline" className="w-full rounded-full">Sign In</Button>
             </div>
           </form>
-        </div>
-      </div>
-
-      {/* Right Column */}
-      <div className="hidden md:flex md:col-span-2 bg-blue-800 text-white p-12 flex-col justify-between" style={{clipPath: 'polygon(20% 0, 100% 0, 100% 100%, 0% 100%)'}}>
-        <div className="relative z-10">
-          <h1 className="text-2xl font-semibold">Welcome to</h1>
-          <div className="my-16 flex justify-center">
-            <SpacerLogo />
-          </div>
-          <p className="text-sm text-blue-200">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-          </p>
-        </div>
-        <div className="text-xs text-blue-200 flex justify-center gap-4 relative z-10">
-          <Link href="#" className="hover:text-white">CREATOR HERE</Link>
-          <span>|</span>
-          <Link href="#" className="hover:text-white">DESIGNER HERE</Link>
         </div>
       </div>
     </div>
     </>
   );
 }
+
