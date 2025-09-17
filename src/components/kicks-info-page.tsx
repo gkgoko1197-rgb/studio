@@ -104,7 +104,7 @@ export default function KicksInfoPage() {
               <p className="text-sm">Every rotation needs one.</p>
             </div>
              <div className="relative col-span-1 row-span-1 flex items-center justify-center p-4 bg-white rounded-md">
-              <Image src="https://images.unsplash.com/photo-1695552836569-52a10c34d5ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjbGFzc2ljJTIwYWRpZGFzfGVufDB8fHx8MTc1ODAxNDk1MXww&ixlib=rb-4.1.0&q=80&w=1080" alt="adidas Originals SUPERSTAR II" width={600} height={400} className="object-contain max-h-full rounded-md" data-ai-hint="classic adidas" />
+              <Image src="https://images.unsplash.com/photo-1575537302964-96cd47c06b1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyMHx8U0hPRVN8ZW58MHx8fHwxNzU4MTE3Njk2fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="adidas Originals SUPERSTAR II" width={600} height={400} className="object-contain max-h-full rounded-md" data-ai-hint="classic adidas" />
             </div>
           </div>
         </div>
