@@ -29,7 +29,7 @@ const brands = [
   { name: 'Jordan', logo: 'https://images.unsplash.com/photo-1728555864830-499254793e04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsb2dvJTIwZHJlc3N8ZW58MHx8fHwxNzU4MTEyMTY5fDA&ixlib=rb-4.1.0&q=80&w=1080', url: 'https://www.nike.com/jordan', rating: 5.0 },
   { name: 'LaMJC', logo: 'https://images.unsplash.com/photo-1739055547874-4fe440a2bfea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxMYU1KQyUyMGxvZ298ZW58MHx8fHwxNzU4MDE5NTc4fDA&ixlib=rb-4.1.0&q=80&w=1080', url: 'https://lamjc.com', rating: 4.0 },
   { name: 'MM6 Maison Margiela', logo: 'https://images.unsplash.com/photo-1700769119909-e17037e1ec17?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxNTTYlMjBNYWlzb24lMjBNYXJnaWVsYSUyMGxvZ298ZW58MHx8fHwxNzU4MDE5NTc4fDA&ixlib=rb-4.1.0&q=80&w=1080', url: 'https://www.maisonmargiela.com/en-us/mm6', rating: 4.6 },
-  { name: 'Naked & Famous', logo: 'https://images.unsplash.com/photo-1612222869049-d8ec83637a3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNHx8bG9nb3xlbnwwfHx8fDE3NTgwMDYyNDJ8MA&ixlib=rb-4.1.0&q=80&w=1080', url: 'https://www.nakedandfamousdenim.com', rating: 4.2 },
+  { name: 'Naked & Famous', logo: 'https://images.unsplash.com/photo-1612222869049-d8ec83637a3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNHx8bG9nbyxlbnwwfHx8fDE3NTgwMDYyNDJ8MA&ixlib=rb-4.1.0&q=80&w=1080', url: 'https://www.nakedandfamousdenim.com', rating: 4.2 },
   { name: 'No Problemo', logo: 'https://images.unsplash.com/photo-1585944374711-d6221223317b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxOHx8bG9nbyUyMGRyZXNzfGVufDB8fHx8MTc1ODExMjE2OXww&ixlib=rb-4.1.0&q=80&w=1080', url: 'https://ariesarise.com/collections/no-problemo', rating: 4.3 },
   { name: 'New Balance', logo: 'https://images.unsplash.com/photo-1713471288083-d67cf693f448?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxOZXclMjBCYWxhbmNlJTIwbG9nb3xlbnwwfHx8fDE3NTgwMTk1Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080', url: 'https://www.newbalance.com', rating: 4.8 },
   { name: 'New Era', logo: 'https://images.unsplash.com/photo-1669217541257-f46f1d24712a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxOZXclMjBFcmElMjBsb2dvfGVufDB8fHx8MTc1ODAxOTU3OHww&ixlib=rb-4.1.0&q=80&w=1080', url: 'https://www.neweracap.com', rating: 4.4 },
@@ -55,13 +55,13 @@ export default function BrandsPage() {
   return (
     <div className="flex flex-col min-h-screen bg-background text-foreground">
       <Header />
-      <main className="flex-grow bg-white text-black py-8">
+      <main className="flex-grow bg-black text-white py-8">
         <div className="container mx-auto px-4">
-            <h1 className="text-3xl font-headline font-bold mb-8 text-center uppercase tracking-wider text-black">Brands</h1>
+            <h1 className="text-3xl font-headline font-bold mb-8 text-center uppercase tracking-wider text-white">Brands</h1>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8">
             {brands.map((brand) => (
                 <Link href={brand.url} key={brand.name} target="_blank" rel="noopener noreferrer" className="group block">
-                <div className="bg-card border border-border rounded-lg p-4 flex flex-col items-center justify-center aspect-square transition-all duration-300 ease-in-out group-hover:shadow-xl group-hover:-translate-y-2">
+                <div className="bg-card border border-border rounded-lg p-4 flex flex-col items-center justify-center h-48 w-full transition-all duration-300 ease-in-out group-hover:shadow-xl group-hover:-translate-y-2">
                     <div className="relative w-24 h-24 mb-4">
                     <Image
                         src={brand.logo}
@@ -71,7 +71,7 @@ export default function BrandsPage() {
                         data-ai-hint={`${brand.name} logo`}
                     />
                     </div>
-                    <p className="text-center font-semibold uppercase mb-2 text-black">{brand.name}</p>
+                    <p className="text-center font-semibold uppercase mb-2 text-white">{brand.name}</p>
                     <StarRating rating={brand.rating} />
                 </div>
                 </Link>
