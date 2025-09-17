@@ -84,7 +84,7 @@ export default function KicksInfoPage() {
       <section className="py-12 px-4 md:px-6">
         <div className="grid md:grid-cols-2 gap-2 max-w-7xl mx-auto">
           <div className="relative min-h-[400px] md:min-h-0 rounded-md overflow-hidden">
-            <Image src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Timeless classic sneakers" fill className="object-cover rounded-md" data-ai-hint="classic sneakers" />
+            <Image src="https://images.unsplash.com/photo-1584735174965-48c48d7edfde?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzaG9lfGVufDB8fHx8MTc1ODExODYzN3ww&ixlib=rb-4.1.0&q=80&w=1080" alt="Timeless classic sneakers" fill className="object-cover rounded-md" data-ai-hint="shoe" />
             <div className="absolute inset-0 bg-black/40 flex flex-col justify-center items-start p-12 text-white">
               <h2 className="text-5xl font-bold">TIMELESS CLASSICS</h2>
               <p className="text-lg mt-2">SNEAKERS THAT ARE NEVER OUT OF STYLE</p>
