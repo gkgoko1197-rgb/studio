@@ -1,4 +1,5 @@
 
+
 'use client';
 
 import { useState } from 'react';
@@ -9,17 +10,19 @@ import { Input } from "@/components/ui/input";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Header } from '@/components/header';
 import { useRouter } from 'next/navigation';
+import { ForgotPasswordModal } from '@/components/forgot-password-modal';
 
 
 const DiamondIcon = (props: React.SVGProps<SVGSVGElement>) => (
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <path d="M2.7 10.3a2.4 2.4 0 0 0 0 3.4l7.6 7.6c.9.9 2.5.9 3.4 0l7.6-7.6a2.4 2.4 0 0 0 0-3.4L13.7 2.7c-.9-.9-2.5-.9-3.4 0Z"/>
-  </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+        <path d="M11.83 2.52a2.4 2.4 0 0 1 2.34 0l7.66 4.42a2.4 2.4 0 0 1 1.17 2.08v8.8a2.4 2.4 0 0 1-1.17 2.08l-7.66 4.42a2.4 2.4 0 0 1-2.34 0l-7.66-4.42a2.4 2.4 0 0 1-1.17-2.08v-8.8a2.4 2.4 0 0 1 1.17-2.08l7.66-4.42Z"/>
+    </svg>
 );
 
 
 export default function AccountPage() {
     const router = useRouter();
+    const [isModalOpen, setIsModalOpen] = useState(false);
 
     const handleSignIn = () => {
         router.push('/');
@@ -53,7 +56,7 @@ export default function AccountPage() {
                             <Checkbox id="remember-me" />
                             <label htmlFor="remember-me" className="text-sm">Remember me</label>
                         </div>
-                        <Link href="#" className="text-sm hover:underline">Forgot Password</Link>
+                        <button type="button" onClick={() => setIsModalOpen(true)} className="text-sm hover:underline">Forgot Password</button>
                     </div>
 
                     <div className="space-y-4 pt-4">
@@ -74,6 +77,7 @@ export default function AccountPage() {
             </div>
         </div>
     </div>
+    <ForgotPasswordModal isOpen={isModalOpen} onOpenChange={setIsModalOpen} />
     </>
   );
 }
