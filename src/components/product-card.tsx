@@ -25,9 +25,8 @@ export const ProductCard = ({ product, isFavorite, onToggleFavorite }: { product
     };
 
     return (
-        <Link href={`/footwear/${product.id}`} passHref legacyBehavior>
-        <a className="block h-full">
-            <Card className="bg-card border-border overflow-hidden group h-full">
+        <Card className="bg-card border-border overflow-hidden group h-full">
+            <Link href={`/footwear/${product.id}`} passHref>
                 <CardContent className="p-0 relative">
                 <div className="aspect-square bg-muted flex items-center justify-center">
                     <Image
@@ -58,8 +57,7 @@ export const ProductCard = ({ product, isFavorite, onToggleFavorite }: { product
                  </div>
                 <p className="font-bold mt-2">₹{product.price.toLocaleString()}</p>
                 </div>
-            </Card>
-        </a>
-        </Link>
+            </Link>
+        </Card>
     )
 }
