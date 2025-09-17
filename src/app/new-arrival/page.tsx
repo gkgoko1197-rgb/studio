@@ -18,9 +18,25 @@ import { Footer } from '@/components/footer';
 import { newArrivals } from '@/lib/new-arrivals';
 import type { Product } from '@/lib/products';
 import { ProductCard } from '@/components/product-card';
+import Image from 'next/image';
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
+import { StarRating } from '@/components/star-rating';
 
 
 const brands = [...new Set(newArrivals.map(p => p.brand))];
+const brandData = [
+  { name: 'Nike', logo: 'https://img.logoipsum.com/310.svg', priceRange: '₹3,000 - ₹15,000+', rating: 4.5, ratingText: '4.5/5' },
+  { name: 'Adidas', logo: 'https://img.logoipsum.com/284.svg', priceRange: '₹2,500 - ₹12,000+', rating: 4.5, ratingText: '4.5/5' },
+  { name: 'Puma', logo: 'https://img.logoipsum.com/312.svg', priceRange: '₹2,000 - ₹10,000+', rating: 4.3, ratingText: '4.3/5' },
+  { name: 'Gucci', logo: 'https://img.logoipsum.com/260.svg', priceRange: '₹35,000 - ₹1,00,000+', rating: 4.6, ratingText: '4.6/5' },
+  { name: 'Reebok', logo: 'https://img.logoipsum.com/313.svg', priceRange: '₹2,000 - ₹8,000+', rating: 4.2, ratingText: '4.2/5' },
+  { name: 'New Balance', logo: 'https://img.logoipsum.com/308.svg', priceRange: '₹3,000 - ₹15,000+', rating: 4.4, ratingText: '4.4/5' },
+  { name: 'Vans', logo: 'https://img.logoipsum.com/324.svg', priceRange: '₹2,000 - ₹7,000+', rating: 4.3, ratingText: '4.3/5' },
+  { name: 'Skechers', logo: 'https://img.logoipsum.com/243.svg', priceRange: '₹2,500 - ₹8,000+', rating: 4.3, ratingText: '4.3/5' },
+  { name: 'Woodland', logo: 'https://img.logoipsum.com/255.svg', priceRange: '₹3,000 - ₹8,000+', rating: 4.0, ratingText: '4.0/5' },
+  { name: 'Asics', logo: 'https://img.logoipsum.com/285.svg', priceRange: '₹3,500 - ₹15,000+', rating: 4.5, ratingText: '4.5/5' },
+];
+
 
 const FilterDropdown = ({ title, items, selected, onFilterChange }: { title: string; items: string[]; selected: Record<string, boolean>; onFilterChange: (item: string, checked: boolean) => void }) => {
   return (
@@ -100,6 +116,36 @@ export default function NewArrivalPage() {
         </div>
         <h1 className="text-3xl font-bold tracking-wider mb-8">NEW ARRIVALS</h1>
 
+        <div className="mb-12 overflow-x-auto">
+            <Table>
+                <TableHeader>
+                    <TableRow className="bg-yellow-500 hover:bg-yellow-500/90">
+                        <TableHead className="font-bold text-black">Best Shoes Brand</TableHead>
+                        <TableHead className="font-bold text-black text-center">LOGO</TableHead>
+                        <TableHead className="font-bold text-black">Price Range (INR)</TableHead>
+                        <TableHead className="font-bold text-black">Rating</TableHead>
+                    </TableRow>
+                </TableHeader>
+                <TableBody>
+                    {brandData.map((brand) => (
+                        <TableRow key={brand.name}>
+                            <TableCell className="font-medium">{brand.name}</TableCell>
+                            <TableCell className="flex justify-center items-center">
+                                <div className="relative w-24 h-12">
+                                <Image src={brand.logo} alt={`${brand.name} Logo`} fill className="object-contain" />
+                                </div>
+                            </TableCell>
+                            <TableCell>{brand.priceRange}</TableCell>
+                            <TableCell className="flex items-center gap-2">
+                                <span>{brand.ratingText}</span>
+                                <StarRating rating={brand.rating} />
+                            </TableCell>
+                        </TableRow>
+                    ))}
+                </TableBody>
+            </Table>
+        </div>
+        
         <div className="flex flex-wrap items-center gap-4 mb-8">
           <div className="flex flex-wrap gap-4">
             <FilterDropdown title="Brand" items={brands} selected={selectedBrands} onFilterChange={handleBrandFilterChange} />
@@ -122,4 +168,3 @@ export default function NewArrivalPage() {
     </div>
   );
 }
-
