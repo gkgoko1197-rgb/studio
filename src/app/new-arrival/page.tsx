@@ -18,10 +18,25 @@ import { Footer } from '@/components/footer';
 import { newArrivals } from '@/lib/new-arrivals';
 import type { Product } from '@/lib/products';
 import { ProductCard } from '@/components/product-card';
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
+import Image from 'next/image';
+import { StarRating } from '@/components/star-rating';
 
 
 const brands = [...new Set(newArrivals.map(p => p.brand))];
 
+const brandData = [
+  { name: 'Nike', logo: 'https://img.logoipsum.com/289.svg', priceRange: '₹3,000 - ₹15,000+', rating: 5.0 },
+  { name: 'Adidas', logo: 'https://img.logoipsum.com/297.svg', priceRange: '₹2,500 - ₹12,000+', rating: 4.0 },
+  { name: 'Puma', logo: 'https://img.logoipsum.com/295.svg', priceRange: '₹2,000 - ₹10,000+', rating: 2.0 },
+  { name: 'Gucci', logo: 'https://img.logoipsum.com/296.svg', priceRange: '₹35,000 - ₹1,00,000+', rating: 3.0 },
+  { name: 'Reebok', logo: 'https://img.logoipsum.com/291.svg', priceRange: '₹2,000 - ₹8,000+', rating: 3.5 },
+  { name: 'New Balance', logo: 'https://img.logoipsum.com/290.svg', priceRange: '₹3,000 - ₹15,000+', rating: 4.8 },
+  { name: 'Vans', logo: 'https://img.logoipsum.com/292.svg', priceRange: '₹2,000 - ₹7,000+', rating: 4.3 },
+  { name: 'Skechers', logo: 'https://img.logoipsum.com/293.svg', priceRange: '₹2,500 - ₹8,000+', rating: 3.8 },
+  { name: 'Woodland', logo: 'https://img.logoipsum.com/294.svg', priceRange: '₹3,000 - ₹8,000+', rating: 4.0 },
+  { name: 'Asics', logo: 'https://img.logoipsum.com/284.svg', priceRange: '₹3,500 - ₹15,000+', rating: 4.2 },
+];
 
 const FilterDropdown = ({ title, items, selected, onFilterChange }: { title: string; items: string[]; selected: Record<string, boolean>; onFilterChange: (item: string, checked: boolean) => void }) => {
   return (
@@ -100,6 +115,33 @@ export default function NewArrivalPage() {
             <span className="font-medium">New Arrivals</span>
         </div>
         <h1 className="text-3xl font-bold tracking-wider mb-8">NEW ARRIVALS</h1>
+
+        <div className="mb-12">
+            <h2 className="text-2xl font-bold text-center mb-6">Best Shoes Brand</h2>
+            <Table>
+              <TableHeader>
+                <TableRow>
+                  <TableHead className="w-1/4 text-center">LOGO</TableHead>
+                  <TableHead className="w-1/4 text-center">Price Range (INR)</TableHead>
+                  <TableHead className="w-1/4 text-center">Rating</TableHead>
+                </TableRow>
+              </TableHeader>
+              <TableBody>
+                {brandData.map((brand) => (
+                  <TableRow key={brand.name}>
+                    <TableCell className="font-medium text-center">{brand.name}</TableCell>
+                    <TableCell className="text-center">{brand.priceRange}</TableCell>
+                    <TableCell className="text-center">
+                        <div className="flex items-center justify-center">
+                            <StarRating rating={brand.rating} />
+                            <span className="ml-2 text-muted-foreground">({brand.rating.toFixed(1)}/5)</span>
+                        </div>
+                    </TableCell>
+                  </TableRow>
+                ))}
+              </TableBody>
+            </Table>
+          </div>
         
         <div className="flex flex-wrap items-center gap-4 mb-8">
           <div className="flex flex-wrap gap-4">
