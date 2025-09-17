@@ -64,5 +64,3 @@ export const ProductCard = ({ product, isFavorite, onToggleFavorite }: { product
         </Card>
     )
 }
-
-    
