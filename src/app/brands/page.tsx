@@ -1,4 +1,5 @@
 
+
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 import Link from 'next/link';
@@ -54,24 +55,23 @@ export default function BrandsPage() {
   return (
     <div className="flex flex-col min-h-screen bg-background text-foreground">
       <Header />
-      <main className="flex-grow bg-white text-black py-8">
+      <main className="flex-grow bg-background text-foreground py-8">
         <div className="container mx-auto px-4">
-            <h1 className="text-3xl font-headline font-bold mb-8 text-center uppercase tracking-wider text-black">Brands</h1>
+            <h1 className="text-3xl font-headline font-bold mb-8 text-center uppercase tracking-wider text-foreground">Brands</h1>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8">
             {brands.map((brand) => (
                 <Link href={brand.url} key={brand.name} target="_blank" rel="noopener noreferrer" className="group block">
-                <div className="bg-card border border-border rounded-lg p-4 flex flex-col items-center justify-center aspect-square transition-all duration-300 ease-in-out group-hover:shadow-xl group-hover:-translate-y-2 h-48 w-48 mx-auto">
-                    <div className="w-full h-24 relative mb-2 flex items-center justify-center">
+                <div className="bg-card border border-border rounded-lg p-4 flex flex-col items-center justify-center aspect-square transition-all duration-300 ease-in-out group-hover:shadow-xl group-hover:-translate-y-2">
+                    <div className="relative w-full h-24 mb-4">
                     <Image
                         src={brand.logo}
                         alt={`${brand.name} logo`}
-                        width={128}
-                        height={96}
-                        className="object-contain max-w-full max-h-full rounded-md"
+                        fill
+                        className="object-contain rounded-md"
                         data-ai-hint={`${brand.name} logo`}
                     />
                     </div>
-                    <p className="text-center font-semibold uppercase mb-2 text-white">{brand.name}</p>
+                    <p className="text-center font-semibold uppercase mb-2 text-foreground">{brand.name}</p>
                     <StarRating rating={brand.rating} />
                 </div>
                 </Link>
@@ -83,7 +83,3 @@ export default function BrandsPage() {
     </div>
   );
 }
-
-    
-
-    
