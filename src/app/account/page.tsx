@@ -70,7 +70,7 @@ export default function AccountPage() {
           {/* Right Side - Sign In Form */}
           <div className="bg-card p-12">
             <h2 className="text-3xl font-bold mb-2">Sign in</h2>
-            <p className="text-muted-foreground mb-8">Lorem ipsum dolor sit amet, consectetuer adipiscing elit</p>
+            <p className="text-muted-foreground mb-8">SUPERKICKS</p>
             <Form {...form}>
               <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
                 <FormField
