@@ -172,13 +172,13 @@ export default function NewArrivalPage() {
                         </ul>
                     </div>
                     <div className="relative">
-                        <Image src="https://picsum.photos/seed/men-fashion/400/500" alt="Men's Fashion" width={400} height={500} className="object-cover w-full h-full rounded-lg" data-ai-hint="man fashion" />
+                        <Image src="https://images.unsplash.com/photo-1669575903350-9a349b411810?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBmYXNoaW9ufGVufDB8fHx8MTc1ODExNDYzMnww&ixlib=rb-4.1.0&q=80&w=1080" alt="Men's Fashion" width={400} height={500} className="object-cover w-full h-full rounded-lg" data-ai-hint="man fashion" />
                         <div className="absolute inset-0 bg-black/30 flex items-end justify-center p-4">
                             <h3 className="text-white font-bold text-2xl">MEN</h3>
                         </div>
                     </div>
                     <div className="relative">
-                        <Image src="https://picsum.photos/seed/women-fashion/400/500" alt="Women's Fashion" width={400} height={500} className="object-cover w-full h-full rounded-lg" data-ai-hint="woman fashion" />
+                        <Image src="https://images.unsplash.com/photo-1571513800374-df1bbe650e56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b21hbiUyMGZhc2hpb258ZW58MHx8fHwxNzU4MTE0NjMyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Women's Fashion" width={400} height={500} className="object-cover w-full h-full rounded-lg" data-ai-hint="woman fashion" />
                         <div className="absolute inset-0 bg-black/30 flex items-end justify-center p-4">
                             <h3 className="text-white font-bold text-2xl">WOMEN</h3>
                         </div>
