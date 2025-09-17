@@ -22,9 +22,14 @@ export default function AccountPage() {
     <Header />
     <div className="min-h-screen grid grid-cols-1 md:grid-cols-5 bg-background text-foreground">
       {/* Left Column */}
-      <div className="hidden md:flex md:col-span-2 bg-blue-800 text-white p-12 flex-col justify-between relative">
-        <div className="absolute inset-y-0 right-0 w-24 bg-gradient-to-r from-transparent to-background"></div>
-
+      <div className="hidden md:flex md:col-span-2 bg-blue-800 text-white p-12 flex-col justify-between relative" style={{clipPath: 'url(#edge-clip)'}}>
+         <svg className="absolute w-0 h-0">
+          <defs>
+            <clipPath id="edge-clip" clipPathUnits="objectBoundingBox">
+              <path d="M0,0 H0.9 C0.95,0.05, 0.95,0.15, 0.9,0.2 L0.9,0.8 C0.95,0.85, 0.95,0.95, 0.9,1 H0 V0 Z" />
+            </clipPath>
+          </defs>
+        </svg>
         <div className="relative z-10">
           <h1 className="text-2xl font-semibold">Welcome to</h1>
           <div className="my-16 flex justify-center">
