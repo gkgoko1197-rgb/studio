@@ -25,16 +25,16 @@ import { StarRating } from '@/components/star-rating';
 
 const brands = [...new Set(newArrivals.map(p => p.brand))];
 const brandData = [
-  { name: 'Nike', logo: 'https://img.logoipsum.com/310.svg', priceRange: '₹3,000 - ₹15,000+', rating: 5, url: 'https://www.nike.com' },
-  { name: 'Adidas', logo: 'https://img.logoipsum.com/284.svg', priceRange: '₹2,500 - ₹12,000+', rating: 4, url: 'https://www.adidas.com' },
-  { name: 'Puma', logo: 'https://img.logoipsum.com/312.svg', priceRange: '₹2,000 - ₹10,000+', rating: 2, url: 'https://puma.com' },
-  { name: 'Gucci', logo: 'https://img.logoipsum.com/260.svg', priceRange: '₹35,000 - ₹1,00,000+', rating: 3, url: 'https://www.gucci.com' },
-  { name: 'Reebok', logo: 'https://img.logoipsum.com/313.svg', priceRange: '₹2,000 - ₹8,000+', rating: 3.5, url: 'https://www.reebok.com' },
-  { name: 'New Balance', logo: 'https://img.logoipsum.com/308.svg', priceRange: '₹3,000 - ₹15,000+', rating: 4.8, url: 'https://www.newbalance.com' },
-  { name: 'Vans', logo: 'https://img.logoipsum.com/324.svg', priceRange: '₹2,000 - ₹7,000+', rating: 4.3, url: 'https://www.vans.com' },
-  { name: 'Skechers', logo: 'https://img.logoipsum.com/243.svg', priceRange: '₹2,500 - ₹8,000+', rating: 3.8, url: 'https://www.skechers.com' },
-  { name: 'Woodland', logo: 'https://img.logoipsum.com/255.svg', priceRange: '₹3,000 - ₹8,000+', rating: 4.0, url: 'https://www.woodlandworldwide.com' },
-  { name: 'Asics', logo: 'https://img.logoipsum.com/285.svg', priceRange: '₹3,500 - ₹15,000+', rating: 4.2, url: 'https://www.asics.com' },
+  { name: 'Nike', logo: 'https://images.unsplash.com/photo-1644338912375-f46319e7bf5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxOaWtlJTIwbG9nb3xlbnwwfHx8fDE3NTgwMTk1Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹3,000 - ₹15,000+', rating: 5, url: 'https://www.nike.com' },
+  { name: 'Adidas', logo: 'https://images.unsplash.com/photo-1555274175-75f4056dfd05?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhZGlkYXN8ZW58MHx8fHwxNzU4MDI2ODQ4fDA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹2,500 - ₹12,000+', rating: 4, url: 'https://www.adidas.com' },
+  { name: 'Puma', logo: 'https://images.unsplash.com/photo-1633523154731-d131470565d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwdW1hJTIwfGVufDB8fHx8MTc1ODExMjExNnww&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹2,000 - ₹10,000+', rating: 2, url: 'https://puma.com' },
+  { name: 'Gucci', logo: 'https://images.unsplash.com/photo-1542841926-2591e033324f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxndWNjaSUyMGxvZ298ZW58MHx8fHwxNzU4MzM5NDUwfDA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹35,000 - ₹1,00,000+', rating: 3, url: 'https://www.gucci.com' },
+  { name: 'Reebok', logo: 'https://images.unsplash.com/photo-1700700736043-aa02d4678699?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxSZWVib2slMjBsb2dvfGVufDB8fHx8MTc1ODExMTk0OHww&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹2,000 - ₹8,000+', rating: 3.5, url: 'https://www.reebok.com' },
+  { name: 'New Balance', logo: 'https://images.unsplash.com/photo-1713471288083-d67cf693f448?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxOZXclMjBCYWxhbmNlJTIwbG9nb3xlbnwwfHx8fDE3NTgwMTk1Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹3,000 - ₹15,000+', rating: 4.8, url: 'https://www.newbalance.com' },
+  { name: 'Vans', logo: 'https://images.unsplash.com/photo-1652954708817-692efcbae8a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxWYW5zJTIwbG9nb3xlbnwwfHx8fDE3NTgwMTk1Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹2,000 - ₹7,000+', rating: 4.3, url: 'https://www.vans.com' },
+  { name: 'Skechers', logo: 'https://images.unsplash.com/photo-1594951934994-e74f8f413a40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxza2VjaGVycyUyMGxvZ298ZW58MHx8fHwxNzU4MzM5NDUwfDA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹2,500 - ₹8,000+', rating: 3.8, url: 'https://www.skechers.com' },
+  { name: 'Woodland', logo: 'https://images.unsplash.com/photo-1619363539878-b11d2e1c9e88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b29kbGFuZCUyMGxvZ298ZW58MHx8fHwxNzU4MzM5NDUwfDA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹3,000 - ₹8,000+', rating: 4.0, url: 'https://www.woodlandworldwide.com' },
+  { name: 'Asics', logo: 'https://images.unsplash.com/photo-1750816204148-5d02aff367cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxBc2ljcyUyMGxvZ298ZW58MHx8fHwxNzU4MDE5NTc4fDA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹3,500 - ₹15,000+', rating: 4.2, url: 'https://www.asics.com' },
 ];
 
 
