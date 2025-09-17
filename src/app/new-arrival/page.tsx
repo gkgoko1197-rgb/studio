@@ -146,7 +146,7 @@ export default function NewArrivalPage() {
                   </div>
                 </div>
                 <div className="relative aspect-[3/4] overflow-hidden rounded-lg">
-                  <Image src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=60" alt="Women's Fashion" fill className="object-cover rounded-md" data-ai-hint="girl fashion" />
+                  <Image src="https://images.unsplash.com/photo-1581044777550-4cfa6ce6702e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=60" alt="Women's Fashion" fill className="object-cover rounded-md" data-ai-hint="girl image" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end justify-center p-4">
                     <h3 className="text-white font-bold text-2xl">WOMEN</h3>
                   </div>
@@ -159,19 +159,6 @@ export default function NewArrivalPage() {
         <div className="flex flex-wrap items-center gap-4 mb-8">
           <div className="flex flex-wrap gap-4">
             <FilterDropdown title="Brand" items={brands} selected={selectedBrands} onFilterChange={handleBrandFilterChange}/>
-          </div>
-           <div className="flex items-center gap-2 ml-auto">
-            <span className="text-sm font-medium">Sort by:</span>
-            <Select defaultValue="featured">
-              <SelectTrigger className="w-[180px]">
-                <SelectValue placeholder="Sort by" />
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="featured">Featured</SelectItem>
-                <SelectItem value="price-asc">Price: Low to High</SelectItem>
-                <SelectItem value="price-desc">Price: High to Low</SelectItem>
-              </SelectContent>
-            </Select>
           </div>
         </div>
 
