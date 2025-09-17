@@ -1,53 +1,17 @@
 
-
 'use client';
 
 import { useState, useEffect } from 'react';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuCheckboxItem,
-  DropdownMenuLabel,
-  DropdownMenuSeparator,
-  DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu"
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 import { allProducts, Product } from '@/lib/products';
 import { ProductCard } from '@/components/product-card';
 
-const brands = [...new Set(allProducts.map(p => p.brand))];
-
-
-const FilterDropdown = ({ title, items, selected, onFilterChange }: { title: string; items: string[]; selected: Record<string, boolean>; onFilterChange: (item: string, checked: boolean) => void }) => {
-  return (
-    <DropdownMenu>
-      <DropdownMenuTrigger asChild>
-        <Button variant="outline">{title}</Button>
-      </DropdownMenuTrigger>
-      <DropdownMenuContent className="w-56">
-        <DropdownMenuLabel>{title}</DropdownMenuLabel>
-        <DropdownMenuSeparator />
-        {items.map(item => (
-            <DropdownMenuCheckboxItem
-            key={item}
-            checked={selected[item] || false}
-            onCheckedChange={(checked) => onFilterChange(item, !!checked)}
-          >
-            {item}
-          </DropdownMenuCheckboxItem>
-        ))}
-      </DropdownMenuContent>
-    </DropdownMenu>
-  )
-}
-
 
 export default function NewArrivalPage() {
-    const [selectedBrands, setSelectedBrands] = useState<Record<string, boolean>>({});
     const [favorites, setFavorites] = useState<Product[]>([]);
 
     useEffect(() => {
@@ -63,10 +27,6 @@ export default function NewArrivalPage() {
         return () => window.removeEventListener('storage', handleStorageChange);
 
     }, []);
-
-    const handleBrandFilterChange = (brand: string, checked: boolean) => {
-        setSelectedBrands(prev => ({...prev, [brand]: checked}));
-    };
     
     const handleToggleFavorite = (product: Product) => {
         const isCurrentlyFavorite = favorites.some(fav => fav.id === product.id);
@@ -82,13 +42,6 @@ export default function NewArrivalPage() {
         localStorage.setItem('favorites', JSON.stringify(updatedFavorites));
         window.dispatchEvent(new Event('storage'));
     };
-
-    const activeBrands = Object.keys(selectedBrands).filter(b => selectedBrands[b]);
-
-    const filteredProducts = allProducts.filter(product => {
-        if (activeBrands.length === 0) return true;
-        return activeBrands.includes(product.brand);
-    });
 
   return (
     <div className="flex flex-col min-h-screen bg-background text-foreground">
@@ -146,14 +99,8 @@ export default function NewArrivalPage() {
           </div>
         </section>
       <div className="container mx-auto px-4 pb-8">
-        <div className="flex flex-wrap items-center gap-4 mb-8">
-          <div className="flex flex-wrap gap-4">
-            <FilterDropdown title="Brand" items={brands} selected={selectedBrands} onFilterChange={handleBrandFilterChange}/>
-          </div>
-        </div>
-
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
-          {filteredProducts.map((product) => (
+          {allProducts.map((product) => (
             <ProductCard 
                 key={product.id} 
                 product={product}
