@@ -4,7 +4,8 @@
 import * as React from "react";
 import Image from "next/image";
 import Autoplay from "embla-carousel-autoplay";
-import { useFormState, useFormStatus } from 'react-dom';
+import { useActionState } from "react";
+import { useFormStatus } from "react-dom";
 import {
   Carousel,
   CarouselContent,
@@ -35,7 +36,7 @@ export function Hero() {
     Autoplay({ delay: 3000, stopOnInteraction: false })
   );
 
-  const [state, formAction] = useFormState(searchProducts, { products: [], error: null });
+  const [state, formAction] = useActionState(searchProducts, { products: [], error: null });
   const [favorites, setFavorites] = React.useState<any[]>([]);
 
   React.useEffect(() => {
