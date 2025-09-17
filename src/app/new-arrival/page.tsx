@@ -51,6 +51,13 @@ export default function NewArrivalPage() {
   useEffect(() => {
     const storedFavorites = JSON.parse(localStorage.getItem('favorites') || '[]');
     setFavorites(storedFavorites);
+
+     const handleStorageChange = () => {
+        const updatedFavorites = JSON.parse(localStorage.getItem('favorites') || '[]');
+        setFavorites(updatedFavorites);
+    };
+    window.addEventListener('storage', handleStorageChange);
+    return () => window.removeEventListener('storage', handleStorageChange);
   }, []);
 
   const handleBrandFilterChange = (brand: string, checked: boolean) => {
