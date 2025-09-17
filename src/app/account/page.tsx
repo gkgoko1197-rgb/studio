@@ -44,6 +44,10 @@ export default function AccountPage() {
 
                 <form className="space-y-4" onSubmit={(e) => { e.preventDefault(); handleSignIn(); }}>
                     <div className="space-y-2">
+                        <label htmlFor="name" className="text-sm font-medium">Full Name</label>
+                        <Input id="name" type="text" placeholder="Enter your full name" />
+                    </div>
+                    <div className="space-y-2">
                         <label htmlFor="email" className="text-sm font-medium">Email</label>
                         <Input id="email" type="email" placeholder="Enter your email" />
                     </div>
