@@ -35,6 +35,7 @@ const brandData = [
   { name: 'Skechers', logo: 'https://images.unsplash.com/photo-1594951934994-e74f8f413a40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxza2VjaGVycyUyMGxvZ298ZW58MHx8fHwxNzU4MzM5NDUwfDA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹2,500 - ₹8,000+', rating: 3.8, url: 'https://www.skechers.com' },
   { name: 'Woodland', logo: 'https://images.unsplash.com/photo-1619363539878-b11d2e1c9e88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b29kbGFuZCUyMGxvZ298ZW58MHx8fHwxNzU4MzM5NDUwfDA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹3,000 - ₹8,000+', rating: 4.0, url: 'https://www.woodlandworldwide.com' },
   { name: 'Asics', logo: 'https://images.unsplash.com/photo-1750816204148-5d02aff367cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxBc2ljcyUyMGxvZ298ZW58MHx8fHwxNzU4MDE5NTc4fDA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹3,500 - ₹15,000+', rating: 4.2, url: 'https://www.asics.com' },
+  { name: 'Under Armour', logo: 'https://images.unsplash.com/photo-1599643478518-a78c86512a8a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx1bmRlciUyMGFybW91ciUyMGxvZ298ZW58MHx8fHwxNzU4MzQwOTE1fDA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹3,000 - ₹12,000+', rating: 4.5, url: 'https://www.underarmour.com' },
 ];
 
 
