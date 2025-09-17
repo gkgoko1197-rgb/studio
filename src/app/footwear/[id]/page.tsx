@@ -4,15 +4,17 @@
 
 import { useState, useEffect } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Label } from '@/components/ui/label';
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
-import { Star } from 'lucide-react';
+import { ArrowLeft, Star } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useToast } from "@/hooks/use-toast"
-import { allProducts } from '@/lib/products';
+import { allProducts, Product } from '@/lib/products';
+import { ProductCard } from '@/components/product-card';
 
 export default function ProductDetailPage({ params }: { params: { id: string } }) {
   const { toast } = useToast();
@@ -20,14 +22,33 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
   const [selectedColor, setSelectedColor] = useState(product?.availableColors[0]);
   const [selectedSize, setSelectedSize] = useState<string | null>(null);
   const [isAdded, setIsAdded] = useState(false);
+  const [favorites, setFavorites] = useState<Product[]>([]);
 
+  const otherProducts = allProducts.filter(p => p.id !== params.id);
 
   useEffect(() => {
-    if (!product || !selectedSize) return;
+    if (!product) return;
 
+    // Check cart status
     const cart = JSON.parse(localStorage.getItem('cart') || '[]');
-    const itemInCart = cart.some((item: any) => item.id === product.id && item.size === selectedSize);
-    setIsAdded(itemInCart);
+    if (selectedSize) {
+      const itemInCart = cart.some((item: any) => item.id === product.id && item.size === selectedSize);
+      setIsAdded(itemInCart);
+    } else {
+      setIsAdded(false);
+    }
+
+    // Load favorites
+    const storedFavorites = JSON.parse(localStorage.getItem('favorites') || '[]');
+    setFavorites(storedFavorites);
+
+     const handleStorageChange = () => {
+        const updatedFavorites = JSON.parse(localStorage.getItem('favorites') || '[]');
+        setFavorites(updatedFavorites);
+    };
+    window.addEventListener('storage', handleStorageChange);
+    return () => window.removeEventListener('storage', handleStorageChange);
+
   }, [product, selectedSize]);
 
   if (!product) {
@@ -41,6 +62,21 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
       </div>
     );
   }
+
+  const handleToggleFavorite = (productToToggle: Product) => {
+    const isCurrentlyFavorite = favorites.some(fav => fav.id === productToToggle.id);
+    let updatedFavorites;
+
+    if (isCurrentlyFavorite) {
+      updatedFavorites = favorites.filter(fav => fav.id !== productToToggle.id);
+    } else {
+      updatedFavorites = [...favorites, productToToggle];
+    }
+    
+    setFavorites(updatedFavorites);
+    localStorage.setItem('favorites', JSON.stringify(updatedFavorites));
+    window.dispatchEvent(new Event('storage'));
+  };
 
   const handleAddToCart = () => {
     if (!selectedSize) {
@@ -80,6 +116,14 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
     <div className="flex flex-col min-h-screen bg-background text-foreground">
       <Header />
       <main className="flex-grow container mx-auto px-4 py-8">
+        <div className="mb-8">
+            <Button asChild variant="outline">
+                <Link href="/footwear">
+                    <ArrowLeft className="mr-2 h-4 w-4" />
+                    Back to Products
+                </Link>
+            </Button>
+        </div>
         <div className="grid md:grid-cols-2 gap-12">
           <div className="flex justify-center items-start">
             <div className="aspect-square w-full max-w-md bg-muted rounded-lg flex items-center justify-center p-4">
@@ -153,6 +197,19 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
               {isAdded ? 'Added' : 'Add to Cart'}
             </Button>
           </div>
+        </div>
+        <div className="mt-24">
+            <h2 className="text-3xl font-bold mb-8">You Might Also Like</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                {otherProducts.map((p) => (
+                    <ProductCard 
+                        key={p.id}
+                        product={p}
+                        isFavorite={favorites.some(fav => fav.id === p.id)}
+                        onToggleFavorite={handleToggleFavorite}
+                    />
+                ))}
+            </div>
         </div>
       </main>
       <Footer />
