@@ -27,7 +27,7 @@ export default function AccountPage() {
           <div className="my-16 flex justify-center">
             <SuperkicksLogo />
           </div>
-          <p className="text-sm font-bold uppercase">
+          <p className="text-sm font-bold uppercase text-center">
             Shoes are the first step to making an impression.
           </p>
         </div>
@@ -79,4 +79,3 @@ export default function AccountPage() {
     </>
   );
 }
-
