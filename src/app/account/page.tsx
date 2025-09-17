@@ -10,6 +10,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { Header } from '@/components/header';
 import { useRouter } from 'next/navigation';
 import { ForgotPasswordModal } from '@/components/forgot-password-modal';
+import { Footer } from '@/components/footer';
 
 
 const DiamondIcon = (props: React.SVGProps<SVGSVGElement>) => (
@@ -70,7 +71,7 @@ export default function AccountPage() {
         </div>
         <div className="hidden md:block relative">
             <Image 
-                src="https://picsum.photos/seed/style/1600/2400"
+                src="https://picsum.photos/seed/fashion/1200/1800"
                 alt="Fashionable person"
                 fill
                 className="object-cover"
@@ -81,6 +82,7 @@ export default function AccountPage() {
         </div>
     </div>
     <ForgotPasswordModal isOpen={isModalOpen} onOpenChange={setIsModalOpen} />
+    <Footer />
     </>
   );
 }
