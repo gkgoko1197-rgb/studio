@@ -14,32 +14,32 @@ import { Footer } from './footer';
 const storeLocations = [
   {
     name: 'Hyderabad',
-    imageUrl: 'https://images.unsplash.com/photo-1556912173-35feb39c5663?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=60',
+    imageUrl: 'https://images.unsplash.com/photo-1619536094309-ad21bdc924a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdG9yZSUyMGludGVyaW9yfGVufDB8fHx8MTc1ODAxNjIxNHww&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'store interior',
   },
   {
     name: 'Mumbai',
-    imageUrl: 'https://images.unsplash.com/photo-1579338559194-a162d19bf842?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=60',
+    imageUrl: 'https://images.unsplash.com/photo-1634578197578-dd387521fea3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2Rlcm4lMjBzdG9yZXxlbnwwfHx8fDE3NTgxMTc4MDB8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'modern store',
   },
   {
     name: 'Bangalore',
-    imageUrl: 'https://images.unsplash.com/photo-1562183241-b937e95585b6?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=60',
+    imageUrl: 'https://images.unsplash.com/photo-1616289615595-0a122e807940?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdG9yZSUyMGdyYWZmaXRpfGVufDB8fHx8MTc1ODExNzgwMHww&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'store graffiti',
   },
   {
     name: 'Tamil Nadu',
-    imageUrl: 'https://images.unsplash.com/photo-1595950653106-60904f39b8f2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=60',
+    imageUrl: 'https://images.unsplash.com/photo-1630861460368-5620bd06adfd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzaG9lJTIwc3RvcmV8ZW58MHx8fHwxNzU4MTE3ODAwfDA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'shoe store',
   },
   {
     name: 'Kerala',
-    imageUrl: 'https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=60',
+    imageUrl: 'https://images.unsplash.com/photo-1568072954488-bff1c4db0956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx1cmJhbiUyMHN0b3JlZnJvbnR8ZW58MHx8fHwxNzU4MTE3ODAwfDA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'urban storefront',
   },
   {
     name: 'Pune',
-    imageUrl: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=60',
+    imageUrl: 'https://images.unsplash.com/photo-1707833890316-9c7f15e89d18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzbmVha2VyJTIwc2hvcHxlbnwwfHx8fDE3NTgwMTYyMTN8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'sneaker shop',
   },
 ];
