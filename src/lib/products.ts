@@ -465,7 +465,7 @@ export const allProducts: Product[] = [
     color: 'Black with White midsole',
     price: 69999,
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1612974836117-17a42fe5b957?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsZW1iYSUyMHNob2V8ZW58MHx8fHwxNzU4MTEwMDYzfDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1560769629-975ec94e6a86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzaG9lc3xlbnwwfHx8fDE3NTgwMjI0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'prada sneaker',
     description: 'Bold futuristic sneaker with chunky sole and technical design.',
     availableColors: ['#000000', '#FFFFFF'],
@@ -478,7 +478,7 @@ export const allProducts: Product[] = [
     color: 'White with Silver detailing',
     price: 55999,
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1612974836117-17a42fe5b957?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsZW1iYSUyMHNob2V8ZW58MHx8fHwxNzU4MTEwMDYzfDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1560769629-975ec94e6a86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzaG9lc3xlbnwwfHx8fDE3NTgwMjI0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'prada sneaker',
     description: 'Iconic luxury sneaker originally designed for sailing, now a streetwear classic.',
     availableColors: ['#FFFFFF', '#C0C0C0'],
@@ -504,7 +504,7 @@ export const allProducts: Product[] = [
     color: 'White with Red Prada logo stripe',
     price: 62499,
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1612974836117-17a42fe5b957?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsZW1iYSUyMHNob2V8ZW58MHx8fHwxNzU4MTEwMDYzfDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1560769629-975ec94e6a86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzaG9lc3xlbnwwfHx8fDE3NTgwMjI0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'prada sneaker',
     description: 'Sleek low-top sneaker combining luxury and casual everyday style.',
     availableColors: ['#FFFFFF', '#FF0000'],
@@ -590,5 +590,6 @@ export const allProducts: Product[] = [
 
 
     
+
 
 
