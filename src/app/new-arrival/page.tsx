@@ -1,4 +1,5 @@
 
+
 'use client';
 
 import { useState, useEffect } from 'react';
@@ -14,11 +15,12 @@ import {
 } from "@/components/ui/dropdown-menu"
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
-import { allProducts, Product } from '@/lib/products';
+import { newArrivals } from '@/lib/new-arrivals';
+import type { Product } from '@/lib/products';
 import { ProductCard } from '@/components/product-card';
 
 
-const brands = [...new Set(allProducts.map(p => p.brand))];
+const brands = [...new Set(newArrivals.map(p => p.brand))];
 
 const FilterDropdown = ({ title, items, selected, onFilterChange }: { title: string; items: string[]; selected: Record<string, boolean>; onFilterChange: (item: string, checked: boolean) => void }) => {
   return (
@@ -81,7 +83,7 @@ export default function NewArrivalPage() {
 
   const activeBrands = Object.keys(selectedBrands).filter(b => selectedBrands[b]);
 
-  const filteredProducts = allProducts.filter(product => {
+  const filteredProducts = newArrivals.filter(product => {
     if (activeBrands.length === 0) return true;
     return activeBrands.includes(product.brand);
   });
@@ -120,3 +122,4 @@ export default function NewArrivalPage() {
     </div>
   );
 }
+

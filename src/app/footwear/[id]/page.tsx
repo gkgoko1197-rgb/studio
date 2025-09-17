@@ -15,10 +15,13 @@ import { cn } from '@/lib/utils';
 import { useToast } from "@/hooks/use-toast"
 import { allProducts, Product } from '@/lib/products';
 import { ProductCard } from '@/components/product-card';
+import { newArrivals } from '@/lib/new-arrivals';
+
+const allSiteProducts = [...allProducts, ...newArrivals];
 
 export default function ProductDetailPage({ params }: { params: { id: string } }) {
   const { toast } = useToast();
-  const product = allProducts.find(p => p.id === params.id);
+  const product = allSiteProducts.find(p => p.id === params.id);
   const [selectedColor, setSelectedColor] = useState(product?.availableColors[0]);
   const [selectedSize, setSelectedSize] = useState<string | null>(null);
   const [isAdded, setIsAdded] = useState(false);
@@ -220,3 +223,4 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
     </div>
   );
 }
+

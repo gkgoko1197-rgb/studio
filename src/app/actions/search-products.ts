@@ -3,6 +3,7 @@
 
 import { z } from 'zod';
 import { allProducts, Product } from '@/lib/products';
+import { newArrivals } from '@/lib/new-arrivals';
 
 const searchSchema = z.object({
   query: z.string(),
@@ -12,6 +13,8 @@ export type SearchState = {
   products: Product[];
   error: string | null;
 };
+
+const allSiteProducts = [...allProducts, ...newArrivals];
 
 export async function searchProducts(
   prevState: SearchState,
@@ -40,7 +43,7 @@ export async function searchProducts(
 
     const lowerCaseQuery = query.toLowerCase();
 
-    const filteredProducts = allProducts.filter(product => 
+    const filteredProducts = allSiteProducts.filter(product => 
         product.name.toLowerCase().includes(lowerCaseQuery) ||
         product.brand.toLowerCase().includes(lowerCaseQuery) ||
         product.color.toLowerCase().includes(lowerCaseQuery)
