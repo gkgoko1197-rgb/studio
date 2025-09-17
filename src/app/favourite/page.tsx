@@ -89,7 +89,7 @@ export default function FavouritePage() {
     <div className="flex flex-col min-h-screen bg-background text-foreground">
       <Header />
       <main className="flex-grow container mx-auto px-4 py-8">
-        <h1 className="text-4xl font-bold mb-8">Favourites</h1>
+        <h1 className="text-4xl font-bold mb-8 uppercase">Favourites</h1>
         {favoriteItems.length === 0 ? (
             <div className="flex flex-col items-center justify-center text-center py-20">
                 <p className="text-lg mb-8">You have no favourite items yet.</p>
