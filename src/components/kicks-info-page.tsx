@@ -14,32 +14,32 @@ import { Footer } from './footer';
 const storeLocations = [
   {
     name: 'Hyderabad',
-    imageUrl: '/images/store-hyderabad.jpg',
+    imageUrl: 'https://images.unsplash.com/photo-1556912173-35feb39c5663?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=60',
     imageHint: 'store interior',
   },
   {
     name: 'Mumbai',
-    imageUrl: '/images/store-mumbai.jpg',
+    imageUrl: 'https://images.unsplash.com/photo-1579338559194-a162d19bf842?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=60',
     imageHint: 'modern store',
   },
   {
     name: 'Bangalore',
-    imageUrl: '/images/store-bangalore.jpg',
+    imageUrl: 'https://images.unsplash.com/photo-1562183241-b937e95585b6?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=60',
     imageHint: 'store graffiti',
   },
   {
     name: 'Tamil Nadu',
-    imageUrl: '/images/store-tamil-nadu.jpg',
+    imageUrl: 'https://images.unsplash.com/photo-1595950653106-60904f39b8f2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=60',
     imageHint: 'shoe store',
   },
   {
     name: 'Kerala',
-    imageUrl: '/images/store-kerala.jpg',
+    imageUrl: 'https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=60',
     imageHint: 'urban storefront',
   },
   {
     name: 'Pune',
-    imageUrl: '/images/store-pune.jpg',
+    imageUrl: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=60',
     imageHint: 'sneaker shop',
   },
 ];
@@ -56,7 +56,7 @@ export default function KicksInfoPage() {
         <div className="grid md:grid-cols-2 gap-4 max-w-7xl mx-auto">
           <div className="grid grid-cols-2 grid-rows-2 gap-4">
             <div className="relative col-span-1 row-span-1 flex items-center justify-center p-4 bg-white rounded-md">
-               <Image src="/images/info-red-shoe.jpg" alt="Red snake pattern shoe" width={600} height={400} className="object-contain max-h-full rounded-md" data-ai-hint="red shoe" />
+               <Image src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&q=80" alt="Red snake pattern shoe" width={600} height={400} className="object-contain max-h-full rounded-md" data-ai-hint="red shoe" />
             </div>
             <div className="relative col-span-1 row-span-1 flex flex-col items-center justify-center p-8 bg-white text-black text-center rounded-md">
               <h3 className="text-lg font-bold">NIKE AIR FORCE 1 LOW CANVAS</h3>
@@ -67,11 +67,11 @@ export default function KicksInfoPage() {
               <p className="text-sm">The Year of the Snake catches the eye every time.</p>
             </div>
              <div className="relative col-span-1 row-span-1 flex items-center justify-center p-4 bg-white rounded-md">
-              <Image src="/images/info-tan-shoe.jpg" alt="Tan suede shoe" width={600} height={400} className="object-contain max-h-full rounded-md" data-ai-hint="tan shoe" />
+              <Image src="https://images.unsplash.com/photo-1595950653106-60904f39b8f2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&q=80" alt="Tan suede shoe" width={600} height={400} className="object-contain max-h-full rounded-md" data-ai-hint="tan shoe" />
             </div>
           </div>
           <div className="relative min-h-[400px] md:min-h-0 rounded-md overflow-hidden">
-            <Image src="/images/info-stylish-shoes.jpg" alt="Model wearing standout shoes" fill className="object-cover rounded-md" data-ai-hint="stylish shoes fashion" />
+            <Image src="https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Model wearing standout shoes" fill className="object-cover rounded-md" data-ai-hint="stylish shoes fashion" />
             <div className="absolute inset-0 bg-black/30 flex flex-col justify-center items-start p-12 text-white">
               <h2 className="text-5xl font-bold">BEYOND BASICS</h2>
               <p className="text-lg mt-2">UNCOMMON MATERIALS AND STANDOUT TEXTURES</p>
@@ -84,7 +84,7 @@ export default function KicksInfoPage() {
       <section className="py-12 px-4 md:px-6">
         <div className="grid md:grid-cols-2 gap-4 max-w-7xl mx-auto">
           <div className="relative min-h-[400px] md:min-h-0 rounded-md overflow-hidden">
-            <Image src="/images/info-classic-sneakers.jpg" alt="Timeless classic sneakers" fill className="object-cover rounded-md" data-ai-hint="classic sneakers" />
+            <Image src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Timeless classic sneakers" fill className="object-cover rounded-md" data-ai-hint="classic sneakers" />
             <div className="absolute inset-0 bg-black/40 flex flex-col justify-center items-start p-12 text-white">
               <h2 className="text-5xl font-bold">TIMELESS CLASSICS</h2>
               <p className="text-lg mt-2">SNEAKERS THAT ARE NEVER OUT OF STYLE</p>
@@ -93,7 +93,7 @@ export default function KicksInfoPage() {
           </div>
           <div className="grid grid-cols-2 grid-rows-2 gap-4">
             <div className="relative col-span-1 row-span-1 flex items-center justify-center p-4 bg-white rounded-md">
-               <Image src="/images/info-white-sneaker.jpg" alt="Nike Air Force 1 '07" width={600} height={400} className="object-contain max-h-full rounded-md" data-ai-hint="white sneaker" />
+               <Image src="https://images.unsplash.com/photo-1600269452121-4f2616e53c64?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&q=80" alt="Nike Air Force 1 '07" width={600} height={400} className="object-contain max-h-full rounded-md" data-ai-hint="white sneaker" />
             </div>
             <div className="relative col-span-1 row-span-1 flex flex-col items-center justify-center p-8 bg-white text-black text-center rounded-md">
               <h3 className="text-lg font-bold uppercase">ADIDAS ORIGINALS SAMBA OG</h3>
@@ -104,7 +104,7 @@ export default function KicksInfoPage() {
               <p className="text-sm">Every rotation needs one.</p>
             </div>
              <div className="relative col-span-1 row-span-1 flex items-center justify-center p-4 bg-white rounded-md">
-              <Image src="/images/info-classic-adidas.jpg" alt="adidas Originals SUPERSTAR II" width={600} height={400} className="object-contain max-h-full rounded-md" data-ai-hint="classic adidas" />
+              <Image src="https://images.unsplash.com/photo-1608231387042-89d0ac72c723?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&q=80" alt="adidas Originals SUPERSTAR II" width={600} height={400} className="object-contain max-h-full rounded-md" data-ai-hint="classic adidas" />
             </div>
           </div>
         </div>
@@ -151,3 +151,5 @@ export default function KicksInfoPage() {
     </div>
   );
 }
+
+    
