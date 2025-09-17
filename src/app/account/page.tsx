@@ -71,7 +71,7 @@ export default function AccountPage() {
         </div>
         <div className="hidden md:block relative">
             <Image 
-                src="https://picsum.photos/seed/fashion/1200/1800"
+                src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1200&q=80"
                 alt="Fashionable person"
                 fill
                 className="object-cover"

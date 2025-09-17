@@ -589,5 +589,3 @@ export const allProducts: Product[] = [
     availableSizes: ['7', '8', '9', '10'],
   }
 ];
-
-    

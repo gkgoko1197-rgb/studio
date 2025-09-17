@@ -140,13 +140,13 @@ export default function NewArrivalPage() {
               </div>
               <div className="grid grid-cols-2 gap-4">
                 <div className="relative aspect-[3/4] overflow-hidden rounded-lg">
-                  <Image src="https://images.unsplash.com/photo-1636228886328-361b1472358f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFsZSUyMG1vZGVsJTIwZmFzaGlvbnxlbnwwfHx8fDE3NTgwMjM2MDR8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Men's Fashion" fill className="object-cover rounded-md" data-ai-hint="male model fashion" />
+                  <Image src="https://images.unsplash.com/photo-1552642986-ccb41e7059e7?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=60" alt="Men's Fashion" fill className="object-cover rounded-md" data-ai-hint="male model fashion" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end justify-center p-4">
                     <h3 className="text-white font-bold text-2xl">MEN</h3>
                   </div>
                 </div>
                 <div className="relative aspect-[3/4] overflow-hidden rounded-lg">
-                  <Image src="https://images.unsplash.com/photo-1639676758076-4b2438fb65f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmZW1hbGUlMjBtb2RlbCUyMGZhc2hpb258ZW58MHx8fHwxNzU4MDIzNjA0fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Women's Fashion" fill className="object-cover rounded-md" data-ai-hint="female model fashion" />
+                  <Image src="https://images.unsplash.com/photo-1534653299134-96a171b915c1?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=60" alt="Women's Fashion" fill className="object-cover rounded-md" data-ai-hint="female model fashion" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end justify-center p-4">
                     <h3 className="text-white font-bold text-2xl">WOMEN</h3>
                   </div>
