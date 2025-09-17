@@ -5,7 +5,6 @@ import { Input } from "@/components/ui/input";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Rocket } from 'lucide-react';
 import { Header } from '@/components/header';
-import { Footer } from '@/components/footer';
 
 const SpacerLogo = () => (
   <div className="flex flex-col items-center gap-2">
@@ -24,7 +23,7 @@ export default function AccountPage() {
     <div className="min-h-screen grid grid-cols-1 md:grid-cols-5 bg-background text-foreground">
       {/* Left Column */}
       <div className="hidden md:flex md:col-span-2 bg-blue-600 text-white p-12 flex-col justify-between relative">
-        <div className="absolute top-0 right-[-48px] h-full w-24 bg-no-repeat bg-center bg-contain" style={{backgroundImage: 'url("data:image/svg+xml,%3Csvg width=\'96\' height=\'100%\' viewBox=\'0 0 96 1024\' fill=\'none\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cpath d=\'M96 0C74.6667 69.3333 16 181.8 16 261C16 352 80 411.5 80 512.5C80 613.5 10.5 683 0 782C-10.5 881 33.5 1024 33.5 1024H96V0Z\' fill=\'white\'/%3E%3C/svg%3E")'}}></div>
+        <div className="absolute top-0 right-[-48px] h-full w-24 bg-no-repeat bg-center bg-cover" style={{backgroundImage: 'url("data:image/svg+xml,%3Csvg viewBox=\'0 0 96 1024\' fill=\'none\' xmlns=\'http://www.w3.org/2000/svg\' preserveAspectRatio=\'none\'%3E%3Cpath d=\'M0 0H33.5C33.5 0 -10.5 143 0 242C10.5 341 80 410.5 80 511.5C80 612.5 16 672 16 763C16 842.2 74.6667 954.667 96 1024H0V0Z\' fill=\'%23000000\'/%3E%3C/svg%3E")'}}></div>
         <div>
           <h1 className="text-2xl font-semibold">Welcome to</h1>
           <div className="my-16 flex justify-center">
