@@ -82,7 +82,7 @@ export default function KicksInfoPage() {
       </section>
 
       <section className="py-12 px-4 md:px-6">
-        <div className="grid md:grid-cols-2 gap-4 max-w-7xl mx-auto">
+        <div className="grid md:grid-cols-2 gap-2 max-w-7xl mx-auto">
           <div className="relative min-h-[400px] md:min-h-0 rounded-md overflow-hidden">
             <Image src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80" alt="Timeless classic sneakers" fill className="object-cover rounded-md" data-ai-hint="classic sneakers" />
             <div className="absolute inset-0 bg-black/40 flex flex-col justify-center items-start p-12 text-white">
