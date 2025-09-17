@@ -335,7 +335,7 @@ export const allProducts: Product[] = [
     color: 'White with Multicolor overlays (Blue, Red, Yellow accents)',
     price: 8499,
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1560769629-975ec94e6a86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzaG9lc3xlbnwwfHx8fDE3NTgwMjI0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1562273138-59564551d98a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwdW1hJTIwcnN4fGVufDB8fHx8MTc1ODExMDYyN3ww&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'puma rsx',
     description: 'Chunky retro-inspired sneaker with bold design and extra comfort.',
     availableColors: ['#FFFFFF', '#0000FF', '#FF0000', '#FFFF00'],
@@ -478,7 +478,7 @@ export const allProducts: Product[] = [
     color: 'White with Silver detailing',
     price: 55999,
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1560769629-975ec94e6a86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzaG9lc3xlbnwwfHx8fDE3NTgwMjI0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1612974836117-17a42fe5b957?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsZW1iYSUyMHNob2V8ZW58MHx8fHwxNzU4MTEwMDYzfDA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'prada sneaker',
     description: 'Iconic luxury sneaker originally designed for sailing, now a streetwear classic.',
     availableColors: ['#FFFFFF', '#C0C0C0'],
@@ -504,7 +504,7 @@ export const allProducts: Product[] = [
     color: 'White with Red Prada logo stripe',
     price: 62499,
     rating: 4,
-    imageUrl: 'https://images.unsplash.com/photo-1560769629-975ec94e6a86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzaG9lc3xlbnwwfHx8fDE3NTgwMjI0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1726200334449-5381bf713721?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNHx8YWx0JTIwc2hvZXN8ZW58MHx8fHwxNzU4MTA5NjMxfDA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'prada sneaker',
     description: 'Sleek low-top sneaker combining luxury and casual everyday style.',
     availableColors: ['#FFFFFF', '#FF0000'],
@@ -556,7 +556,7 @@ export const allProducts: Product[] = [
     color: 'White with Grey detailing',
     price: 70499,
     rating: 5,
-    imageUrl: 'https://images.unsplash.com/photo-1574565083763-40de4ea4cd9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNXx8bG92YSUyMHNob2V8ZW58MHx8fHwxNzU4MTEwMDQzfDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageUrl: 'https://images.unsplash.com/photo-1584590069631-1c180f90a54c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhbGwlMjBzaG9lc3xlbnwwfHx8fDE3NTgxMDk2Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080',
     imageHint: 'female shoes',
     description: 'Futuristic sneaker with flexible knit upper and thick rubber sole.',
     availableColors: ['#FFFFFF', '#808080'],
@@ -590,6 +590,7 @@ export const allProducts: Product[] = [
 
 
     
+
 
 
 
