@@ -66,9 +66,8 @@ export default function BrandsPage() {
                     <Image
                         src={brand.logo}
                         alt={`${brand.name} logo`}
-                        width={96}
-                        height={96}
-                        className="object-contain rounded-md"
+                        fill
+                        className="object-contain rounded-md p-2"
                         data-ai-hint={`${brand.name} logo`}
                     />
                     </div>
