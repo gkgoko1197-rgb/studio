@@ -57,7 +57,7 @@ export function ForgotPasswordModal({ isOpen, onOpenChange }: ForgotPasswordModa
       await new Promise(resolve => setTimeout(resolve, 1000));
 
       toast({
-        title: 'Password reset successfully',
+        title: '✅ Password reset successfully!',
         variant: 'default',
         className: 'bg-green-600 text-white border-green-600',
       });
@@ -73,7 +73,7 @@ export function ForgotPasswordModal({ isOpen, onOpenChange }: ForgotPasswordModa
     <Dialog open={isOpen} onOpenChange={onOpenChange}>
       <DialogContent className="sm:max-w-[425px]">
         <DialogHeader>
-          <DialogTitle>Reset Password</DialogTitle>
+          <DialogTitle>Reset Your Password</DialogTitle>
         </DialogHeader>
         <Form {...form}>
           <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
@@ -84,7 +84,7 @@ export function ForgotPasswordModal({ isOpen, onOpenChange }: ForgotPasswordModa
                 <FormItem>
                   <FormLabel>New Password</FormLabel>
                   <FormControl>
-                    <Input type="password" placeholder="********" {...field} />
+                    <Input type="password" placeholder="Enter new password" {...field} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -97,7 +97,7 @@ export function ForgotPasswordModal({ isOpen, onOpenChange }: ForgotPasswordModa
                 <FormItem>
                   <FormLabel>Confirm Password</FormLabel>
                   <FormControl>
-                    <Input type="password" placeholder="********" {...field} />
+                    <Input type="password" placeholder="Re-enter new password" {...field} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -106,7 +106,7 @@ export function ForgotPasswordModal({ isOpen, onOpenChange }: ForgotPasswordModa
             {error && <p className="text-sm font-medium text-destructive">{error}</p>}
             <DialogFooter>
               <Button type="submit" className="bg-green-600 hover:bg-green-700 text-white">
-                Change
+                Reset Password
               </Button>
             </DialogFooter>
           </form>

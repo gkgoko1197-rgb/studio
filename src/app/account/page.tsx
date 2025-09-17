@@ -15,6 +15,7 @@ import { useToast } from '@/hooks/use-toast';
 import { useRouter } from 'next/navigation';
 import { User, Lock } from 'lucide-react';
 import Link from 'next/link';
+import { ForgotPasswordModal } from '@/components/forgot-password-modal';
 
 const loginSchema = z.object({
   username: z.string().min(1, 'Username is required.'),
@@ -28,6 +29,7 @@ export default function AccountPage() {
   const { toast } = useToast();
   const router = useRouter();
   const [showPassword, setShowPassword] = useState(false);
+  const [isForgotPasswordModalOpen, setIsForgotPasswordModalOpen] = useState(false);
 
   const form = useForm<LoginFormValues>({
     resolver: zodResolver(loginSchema),
@@ -49,6 +51,7 @@ export default function AccountPage() {
   }
 
   return (
+    <>
     <div className="flex flex-col min-h-screen bg-background text-foreground">
       <Header />
       <main className="flex-grow flex items-center justify-center p-4">
@@ -132,7 +135,9 @@ export default function AccountPage() {
                             </FormItem>
                         )}
                     />
-                    <Link href="#" className="text-sm text-primary hover:underline">Forgot Password?</Link>
+                    <Button variant="link" onClick={() => setIsForgotPasswordModalOpen(true)} className="text-sm text-primary hover:underline p-0">
+                      Forgot Password?
+                    </Button>
                 </div>
 
                 <Button type="submit" size="lg" className="w-full bg-blue-700 hover:bg-blue-800 text-lg font-bold">
@@ -163,5 +168,10 @@ export default function AccountPage() {
       </main>
       <Footer />
     </div>
+    <ForgotPasswordModal
+        isOpen={isForgotPasswordModalOpen}
+        onOpenChange={setIsForgotPasswordModalOpen}
+      />
+    </>
   );
 }
