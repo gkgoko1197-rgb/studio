@@ -138,18 +138,18 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
             </div>
           </div>
           <div>
-            <h1 className="text-3xl font-bold">{product.name}</h1>
-            <p className="text-muted-foreground text-lg mb-2">{product.brand}</p>
+            <h1 className="text-2xl font-bold">{product.name}</h1>
+            <p className="text-muted-foreground text-base mb-2">{product.brand}</p>
             <div className="flex items-center mb-4">
                 {[...Array(5)].map((_, i) => (
                     <Star key={i} className={cn("h-5 w-5", i < product.rating ? "text-yellow-400 fill-current" : "text-muted-foreground")} />
                 ))}
             </div>
-            <p className="text-2xl font-bold mb-4">₹{product.price.toLocaleString()}</p>
-            <p className="mb-6">{product.description}</p>
+            <p className="text-xl font-bold mb-4">₹{product.price.toLocaleString()}</p>
+            <p className="mb-6 text-sm">{product.description}</p>
 
             <div className="mb-6">
-              <h3 className="font-semibold mb-2">Color</h3>
+              <h3 className="font-semibold mb-2 text-sm">Color</h3>
               <div className="flex gap-2">
                 {product.availableColors.map(color => (
                   <button
@@ -167,7 +167,7 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
             </div>
 
             <div className="mb-8">
-              <h3 className="font-semibold mb-2">Size (UK)</h3>
+              <h3 className="font-semibold mb-2 text-sm">Size (UK)</h3>
               <RadioGroup value={selectedSize || ''} onValueChange={setSelectedSize} className="flex flex-wrap gap-2">
                 {product.availableSizes.map(size => (
                   <div key={size}>
@@ -175,7 +175,7 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
                     <Label
                       htmlFor={`size-${size}`}
                       className={cn(
-                        "flex items-center justify-center rounded-md border-2 w-12 h-12 cursor-pointer transition-colors",
+                        "flex items-center justify-center rounded-md border-2 w-12 h-12 cursor-pointer transition-colors text-sm",
                         selectedSize === size
                           ? "bg-primary text-primary-foreground border-primary"
                           : "bg-background hover:bg-accent"
