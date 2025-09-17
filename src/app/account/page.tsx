@@ -61,7 +61,7 @@ export default function AccountPage() {
             <div className="absolute -bottom-20 -left-20 w-48 h-48 bg-blue-500 rounded-full opacity-50"></div>
             <div className="absolute -top-10 -right-20 w-64 h-64 bg-blue-500 rounded-full opacity-50"></div>
             <h1 className="text-4xl font-bold mb-4">WELCOME</h1>
-            <h2 className="text-xl mb-4">YOUR HEADLINE NAME</h2>
+            <h2 className="text-xl mb-4">Good shoes take you to good places</h2>
             <p className="text-blue-100">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.
             </p>
