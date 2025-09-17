@@ -23,10 +23,33 @@ export default function AccountPage() {
     <div className="min-h-screen grid grid-cols-1 md:grid-cols-5 bg-background text-foreground">
       {/* Left Column */}
       <div className="hidden md:flex md:col-span-2 bg-blue-600 text-white p-12 flex-col justify-between relative overflow-hidden">
+        
+        <svg
+          className="absolute top-0 right-0 h-full w-[150px] "
+          viewBox="0 0 150 1024"
+          preserveAspectRatio="none"
+        >
+          <defs>
+            <clipPath id="cloud-edge-path">
+                <path d="M 150 0 C 100 50, 100 100, 150 150 C 100 200, 100 250, 150 300 C 100 350, 100 400, 150 450 C 100 500, 100 550, 150 600 C 100 650, 100 700, 150 750 C 100 800, 100 850, 150 900 C 100 950, 100 1000, 150 1024 L 150 0 Z" />
+            </clipPath>
+          </defs>
+        </svg>
+
         <div 
-          className="absolute top-0 right-0 h-full w-1/2 bg-background"
-          style={{ clipPath: 'polygon(100% 0, 0 0, 100% 100%)' }}
+          className="absolute top-0 right-0 h-full w-[150px] bg-background"
+          style={{ clipPath: 'url(#cloud-edge-path)' }}
         ></div>
+        <div 
+          className="absolute top-0 right-[20px] h-full w-[150px] bg-background opacity-50"
+          style={{ clipPath: 'url(#cloud-edge-path)' }}
+        ></div>
+         <div 
+          className="absolute top-0 right-[40px] h-full w-[150px] bg-background opacity-25"
+          style={{ clipPath: 'url(#cloud-edge-path)' }}
+        ></div>
+
+
         <div className="relative z-10">
           <h1 className="text-2xl font-semibold">Welcome to</h1>
           <div className="my-16 flex justify-center">
