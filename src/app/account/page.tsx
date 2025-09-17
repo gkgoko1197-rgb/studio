@@ -41,8 +41,7 @@ export default function AccountPage() {
   function onSubmit(data: LoginFormValues) {
     console.log(data);
     toast({
-      title: "Login Successful",
-      description: `Welcome back, ${data.username}!`,
+      title: "SUCCESSFULLY SIGNED IN",
       variant: 'default',
       className: 'bg-green-600 text-white border-green-600'
     });
