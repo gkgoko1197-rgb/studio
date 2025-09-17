@@ -4,6 +4,8 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Rocket } from 'lucide-react';
+import { Header } from '@/components/header';
+import { Footer } from '@/components/footer';
 
 const SpacerLogo = () => (
   <div className="flex flex-col items-center gap-2">
@@ -17,6 +19,8 @@ const SpacerLogo = () => (
 
 export default function AccountPage() {
   return (
+    <>
+    <Header />
     <div className="min-h-screen grid grid-cols-1 md:grid-cols-5 bg-background text-foreground">
       {/* Left Column */}
       <div className="hidden md:flex md:col-span-2 bg-blue-600 text-white p-12 flex-col justify-between relative">
@@ -74,5 +78,6 @@ export default function AccountPage() {
         </div>
       </div>
     </div>
+    </>
   );
 }
