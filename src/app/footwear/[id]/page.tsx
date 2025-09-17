@@ -124,8 +124,8 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
                 </Link>
             </Button>
         </div>
-        <div className="grid md:grid-cols-2 gap-12">
-          <div className="flex justify-center items-start">
+        <div className="grid md:grid-cols-2 gap-12 items-start">
+          <div className="flex justify-center items-start sticky top-8">
             <div className="aspect-square w-full max-w-md bg-muted rounded-lg flex items-center justify-center p-4">
               <Image
                 src={product.imageUrl}
@@ -138,15 +138,15 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
             </div>
           </div>
           <div>
-            <h1 className="text-2xl font-bold">{product.name}</h1>
-            <p className="text-muted-foreground text-base mb-2">{product.brand}</p>
+            <h1 className="text-3xl font-bold">{product.name}</h1>
+            <p className="text-muted-foreground text-lg mb-2">{product.brand}</p>
             <div className="flex items-center mb-4">
                 {[...Array(5)].map((_, i) => (
                     <Star key={i} className={cn("h-5 w-5", i < product.rating ? "text-yellow-400 fill-current" : "text-muted-foreground")} />
                 ))}
             </div>
-            <p className="text-xl font-bold mb-4">₹{product.price.toLocaleString()}</p>
-            <p className="mb-6 text-sm">{product.description}</p>
+            <p className="text-2xl font-bold mb-4">₹{product.price.toLocaleString()}</p>
+            <p className="mb-6 text-base">{product.description}</p>
 
             <div className="mb-6">
               <h3 className="font-semibold mb-2 text-sm">Color</h3>
