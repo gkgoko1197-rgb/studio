@@ -131,7 +131,7 @@ export default function NewArrivalPage() {
                   <TableRow key={brand.name}>
                     <TableCell className="font-medium text-center flex justify-center items-center">
                         <div className="relative w-16 h-16 bg-muted rounded-full flex items-center justify-center p-2 overflow-hidden">
-                            <Image src={brand.logo} alt={`${brand.name} logo`} fill className="object-contain" data-ai-hint={`${brand.name} logo`} />
+                            <Image src={brand.logo} alt={`${brand.name} logo`} fill className="object-cover" data-ai-hint={`${brand.name} logo`} />
                         </div>
                     </TableCell>
                     <TableCell className="text-center">{brand.priceRange}</TableCell>
