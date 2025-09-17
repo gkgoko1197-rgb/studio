@@ -37,7 +37,7 @@ export default function AccountPage() {
                 </div>
 
                 <h2 className="text-4xl font-serif mb-2">Welcome back.</h2>
-                <p className="text-muted-foreground mb-8">The faster you fill up, the faster you get a ticket.</p>
+                <p className="text-muted-foreground mb-8 uppercase">Shoes are the first step to making an impression.</p>
 
                 <form className="space-y-4" onSubmit={(e) => { e.preventDefault(); handleSignIn(); }}>
                     <div className="space-y-2">
