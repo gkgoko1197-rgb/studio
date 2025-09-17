@@ -79,7 +79,7 @@ const CartSheet = () => {
             </SheetTrigger>
             <SheetContent className="w-[400px] sm:w-[540px] flex flex-col">
                 <SheetHeader>
-                    <SheetTitle>Shopping Cart</SheetTitle>
+                    <SheetTitle className="uppercase">Shopping Cart</SheetTitle>
                 </SheetHeader>
                 {cartItems.length === 0 ? (
                     <div className="flex-1 flex flex-col items-center justify-center text-center">
