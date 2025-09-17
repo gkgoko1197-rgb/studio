@@ -22,9 +22,12 @@ export default function AccountPage() {
     <Header />
     <div className="min-h-screen grid grid-cols-1 md:grid-cols-5 bg-background text-foreground">
       {/* Left Column */}
-      <div className="hidden md:flex md:col-span-2 bg-blue-600 text-white p-12 flex-col justify-between relative">
-        <div className="absolute top-0 right-[-48px] h-full w-24 bg-no-repeat bg-center bg-cover" style={{backgroundImage: 'url("data:image/svg+xml,%3Csvg viewBox=\'0 0 96 1024\' fill=\'none\' xmlns=\'http://www.w3.org/2000/svg\' preserveAspectRatio=\'none\'%3E%3Cpath d=\'M0 0H33.5C33.5 0 -10.5 143 0 242C10.5 341 80 410.5 80 511.5C80 612.5 16 672 16 763C16 842.2 74.6667 954.667 96 1024H0V0Z\' fill=\'%23000000\'/%3E%3C/svg%3E")'}}></div>
-        <div>
+      <div className="hidden md:flex md:col-span-2 bg-blue-600 text-white p-12 flex-col justify-between relative overflow-hidden">
+        <div 
+          className="absolute top-0 right-0 h-full w-1/2 bg-background"
+          style={{ clipPath: 'polygon(100% 0, 0 0, 100% 100%)' }}
+        ></div>
+        <div className="relative z-10">
           <h1 className="text-2xl font-semibold">Welcome to</h1>
           <div className="my-16 flex justify-center">
             <SpacerLogo />
@@ -33,7 +36,7 @@ export default function AccountPage() {
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
           </p>
         </div>
-        <div className="text-xs text-blue-200 flex justify-center gap-4">
+        <div className="text-xs text-blue-200 flex justify-center gap-4 relative z-10">
           <Link href="#" className="hover:text-white">CREATOR HERE</Link>
           <span>|</span>
           <Link href="#" className="hover:text-white">DESIGNER HERE</Link>
