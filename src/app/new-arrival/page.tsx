@@ -1,5 +1,4 @@
 
-
 'use client';
 
 import { useState, useEffect } from 'react';
@@ -26,16 +25,16 @@ import { StarRating } from '@/components/star-rating';
 const brands = [...new Set(newArrivals.map(p => p.brand))];
 
 const brandData = [
-  { name: 'Nike', logo: 'https://img.logoipsum.com/289.svg', priceRange: '₹3,000 - ₹15,000+', rating: 5.0 },
-  { name: 'Adidas', logo: 'https://img.logoipsum.com/297.svg', priceRange: '₹2,500 - ₹12,000+', rating: 4.0 },
-  { name: 'Puma', logo: 'https://img.logoipsum.com/295.svg', priceRange: '₹2,000 - ₹10,000+', rating: 2.0 },
-  { name: 'Gucci', logo: 'https://img.logoipsum.com/296.svg', priceRange: '₹35,000 - ₹1,00,000+', rating: 3.0 },
-  { name: 'Reebok', logo: 'https://img.logoipsum.com/291.svg', priceRange: '₹2,000 - ₹8,000+', rating: 3.5 },
-  { name: 'New Balance', logo: 'https://img.logoipsum.com/290.svg', priceRange: '₹3,000 - ₹15,000+', rating: 4.8 },
-  { name: 'Vans', logo: 'https://img.logoipsum.com/292.svg', priceRange: '₹2,000 - ₹7,000+', rating: 4.3 },
-  { name: 'Skechers', logo: 'https://img.logoipsum.com/293.svg', priceRange: '₹2,500 - ₹8,000+', rating: 3.8 },
-  { name: 'Woodland', logo: 'https://img.logoipsum.com/294.svg', priceRange: '₹3,000 - ₹8,000+', rating: 4.0 },
-  { name: 'Asics', logo: 'https://img.logoipsum.com/284.svg', priceRange: '₹3,500 - ₹15,000+', rating: 4.2 },
+  { name: 'Nike', logo: 'https://images.unsplash.com/photo-1549298916-b41d501d3772?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzaG9lc3xlbnwwfHx8fDE3NTgwMjI0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹3,000 - ₹15,000+', rating: 5.0 },
+  { name: 'Adidas', logo: 'https://images.unsplash.com/photo-1512374382149-233c42b6a83b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzaG9lc3xlbnwwfHx8fDE3NTgwMjI0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹2,500 - ₹12,000+', rating: 4.0 },
+  { name: 'Puma', logo: 'https://images.unsplash.com/photo-1511556532299-8f662fc26c06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNXx8c2hvZXN8ZW58MHx8fHwxNzU4MDIyNDM0fDA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹2,000 - ₹10,000+', rating: 2.0 },
+  { name: 'Gucci', logo: 'https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzaG9lc3xlbnwwfHx8fDE3NTgwMjI0MzR8MA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹35,000 - ₹1,00,000+', rating: 3.0 },
+  { name: 'Reebok', logo: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyZWVib2slMjBzaG9lfGVufDB8fHx8MTc1ODEwODQ1NHww&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹2,000 - ₹8,000+', rating: 3.5 },
+  { name: 'New Balance', logo: 'https://images.unsplash.com/photo-1600269452121-4f2616e53c64?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuZXclMjBiYWxhbmNlJTIwc2hvZXxlbnwwfHx8fDE3NTgxMDg3MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹3,000 - ₹15,000+', rating: 4.8 },
+  { name: 'Vans', logo: 'https://images.unsplash.com/photo-1608231387042-66d1773070a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx2YW5zJTIwc2hvZXxlbnwwfHx8fDE3NTgxMDg3MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹2,000 - ₹7,000+', rating: 4.3 },
+  { name: 'Skechers', logo: 'https://images.unsplash.com/photo-1603808033192-082d6919d3e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxza2VjaGVycyUyMHNob2V8ZW58MHx8fHwxNzU4MTA4NzMyfDA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹2,500 - ₹8,000+', rating: 3.8 },
+  { name: 'Woodland', logo: 'https://images.unsplash.com/photo-1608231387042-89d0ac72c723?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b29kbGFuZCUyMHNob2V8ZW58MHx8fHwxNzU4MTA4NzMyfDA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹3,000 - ₹8,000+', rating: 4.0 },
+  { name: 'Asics', logo: 'https://images.unsplash.com/photo-1595950653106-60904f39b8f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhc2ljcyUyMHNob2V8ZW58MHx8fHwxNzU4MTA4NzMyfDA&ixlib=rb-4.1.0&q=80&w=1080', priceRange: '₹3,500 - ₹15,000+', rating: 4.2 },
 ];
 
 const FilterDropdown = ({ title, items, selected, onFilterChange }: { title: string; items: string[]; selected: Record<string, boolean>; onFilterChange: (item: string, checked: boolean) => void }) => {
@@ -117,7 +116,7 @@ export default function NewArrivalPage() {
         <h1 className="text-3xl font-bold tracking-wider mb-8">NEW ARRIVALS</h1>
 
         <div className="mb-12">
-            <h2 className="text-2xl font-bold text-center mb-6">Best Shoes Brand</h2>
+            <h2 className="text-2xl font-bold text-center mb-6 bg-yellow-500 text-black p-4 rounded-lg">Best Shoes Brand</h2>
             <Table>
               <TableHeader>
                 <TableRow>
