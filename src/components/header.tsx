@@ -160,6 +160,9 @@ export function Header() {
                     <Link href="/favourite" className="hover:opacity-75 transition-opacity" aria-label="Favorites">
                         <Heart className="h-6 w-6" />
                     </Link>
+                    <Link href="/account" className="hover:opacity-75 transition-opacity" aria-label="Account">
+                        <User className="h-6 w-6" />
+                    </Link>
                     <CartSheet />
                 </div>
             </div>
