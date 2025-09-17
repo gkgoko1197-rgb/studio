@@ -161,9 +161,6 @@ export function Header() {
                         <Heart className="h-6 w-6" />
                     </Link>
                     <CartSheet />
-                    <Link href="/account" className="hover:opacity-75 transition-opacity" aria-label="User profile">
-                        <User className="h-6 w-6" />
-                    </Link>
                 </div>
             </div>
             <nav className="flex justify-center items-center gap-6">
