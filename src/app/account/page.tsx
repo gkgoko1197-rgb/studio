@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Header } from '@/components/header';
+import { useRouter } from 'next/navigation';
 
 
 const DiamondIcon = (props: React.SVGProps<SVGSVGElement>) => (
@@ -18,6 +19,11 @@ const DiamondIcon = (props: React.SVGProps<SVGSVGElement>) => (
 
 
 export default function AccountPage() {
+    const router = useRouter();
+
+    const handleSignIn = () => {
+        router.push('/');
+    };
 
   return (
     <>
@@ -33,7 +39,7 @@ export default function AccountPage() {
                 <h2 className="text-4xl font-serif mb-2">Welcome back.</h2>
                 <p className="text-muted-foreground mb-8">The faster you fill up, the faster you get a ticket.</p>
 
-                <form className="space-y-4">
+                <form className="space-y-4" onSubmit={(e) => { e.preventDefault(); handleSignIn(); }}>
                     <div className="space-y-2">
                         <label htmlFor="email" className="text-sm font-medium">Email</label>
                         <Input id="email" type="email" placeholder="Enter your email" />
@@ -51,7 +57,7 @@ export default function AccountPage() {
                     </div>
 
                     <div className="space-y-4 pt-4">
-                        <Button className="w-full bg-black hover:bg-gray-800 text-white font-bold">Sign In</Button>
+                        <Button type="submit" className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold">Sign In</Button>
                     </div>
                 </form>
             </div>
