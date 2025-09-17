@@ -94,9 +94,8 @@ export default function AccountPage() {
                 By Signing Up I Agree with <Link href="#" className="underline hover:text-blue-600">Terms & Conditions</Link>
               </label>
             </div>
-            <div className="flex items-center gap-4 pt-4">
-              <Button className="w-full bg-black hover:bg-gray-800 text-white rounded-full">Sign Up</Button>
-              <Button variant="outline" className="w-full rounded-full">Sign In</Button>
+            <div className="pt-4">
+              <Button className="w-full bg-blue-600 hover:bg-blue-700 text-white">Sign Up</Button>
             </div>
           </form>
         </div>
