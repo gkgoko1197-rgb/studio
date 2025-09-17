@@ -130,7 +130,7 @@ export default function NewArrivalPage() {
                 {brandData.map((brand) => (
                   <TableRow key={brand.name}>
                     <TableCell className="font-medium text-center flex justify-center items-center">
-                        <div className="relative w-16 h-16 bg-muted rounded-full flex items-center justify-center p-2">
+                        <div className="relative w-16 h-16 bg-muted rounded-full flex items-center justify-center p-2 overflow-hidden">
                             <Image src={brand.logo} alt={`${brand.name} logo`} fill className="object-contain" data-ai-hint={`${brand.name} logo`} />
                         </div>
                     </TableCell>
