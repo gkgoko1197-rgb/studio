@@ -154,7 +154,7 @@ export default function AccountPage() {
 
                 <p className="text-center text-sm text-muted-foreground mt-8">
                     Don't have an account?{' '}
-                    <Link href="#" className="font-semibold text-primary hover:underline">
+                    <Link href="/" className="font-semibold text-primary hover:underline">
                         Sign Up
                     </Link>
                 </p>
