@@ -4,16 +4,7 @@
 
 import { useState, useEffect } from 'react';
 import Image from 'next/image';
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from '@/components/ui/select';
 import { Button } from '@/components/ui/button';
-import { Card, CardContent } from '@/components/ui/card';
-import { Heart, Star } from 'lucide-react';
 import Link from 'next/link';
 import {
   DropdownMenu,
@@ -25,7 +16,6 @@ import {
 } from "@/components/ui/dropdown-menu"
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
-import { cn } from '@/lib/utils';
 import { allProducts, Product } from '@/lib/products';
 import { ProductCard } from '@/components/product-card';
 
