@@ -67,7 +67,7 @@ export default function BrandsPage() {
                         src={brand.logo}
                         alt={`${brand.name} logo`}
                         fill
-                        className="object-contain rounded-md p-2"
+                        className="object-contain rounded-md"
                         data-ai-hint={`${brand.name} logo`}
                     />
                     </div>
