@@ -89,7 +89,7 @@ export default function AccountPage() {
         {/* Superkicks Panel (The sliding panel) */}
         <div className={cn(
             "absolute top-0 left-0 h-full w-full bg-black text-white transition-transform duration-700 ease-in-out z-20",
-            isFormVisible ? 'translate-x-[60%]' : 'translate-x-0'
+            isFormVisible ? 'translate-x-[calc(60%-10px)]' : 'translate-x-0'
         )}>
             <div className="flex flex-col justify-center items-center h-full text-center p-12">
                  <div className="mb-16">
