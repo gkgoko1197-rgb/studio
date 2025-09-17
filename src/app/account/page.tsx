@@ -18,9 +18,12 @@ const SneakerIcon = ({ className }: { className?: string }) => (
         strokeLinejoin="round" 
         className={className}
     >
-        <path d="M21.76 14.24a2 2 0 0 0-1.76-3.24h-4.4a2 2 0 0 1-2-2V7a2 2 0 0 0-2-2h-1a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2a2 2 0 0 1 2 2v2a2 2 0 0 0 2 2h4.4a2 2 0 0 0 1.76-3.24z"/>
-        <path d="M4.24 16.76a2 2 0 0 0 1.76 3.24h12.8a2 2 0 0 0 2-2V12"/>
-        <path d="M7 17v-5"/>
+        <path d="M7 17V7" />
+        <path d="M11 17L17 17" />
+        <path d="M12.4 12.37a2.5 2.5 0 0 1 0-4.74" />
+        <path d="M15.41 12.12a5 5 0 0 1 2.39-3.3" />
+        <path d="M6.16 6.16a12.19 12.19 0 0 1 12.55 3.32" />
+        <path d="M3 20.87a2 2 0 0 0 1.88.13L10.5 18" />
     </svg>
 );
 
