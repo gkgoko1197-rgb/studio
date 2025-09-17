@@ -50,7 +50,7 @@ export default function AccountPage() {
     <div className="min-h-screen bg-background text-foreground overflow-hidden relative">
         {/* Sign-up Form Panel (Initially hidden on the left) */}
         <div className={cn(
-            "absolute top-0 left-0 h-full w-full md:w-3/5 bg-background transition-transform duration-700 ease-in-out z-10",
+            "absolute top-0 left-0 h-full w-full md:w-[60%] bg-background transition-transform duration-700 ease-in-out z-10",
             isFormVisible ? 'translate-x-0' : '-translate-x-full'
         )}>
             <div className="flex flex-col justify-center h-full p-8 md:p-16">
@@ -89,7 +89,7 @@ export default function AccountPage() {
         {/* Superkicks Panel (The sliding panel) */}
         <div className={cn(
             "absolute top-0 left-0 h-full w-full bg-black text-white transition-transform duration-700 ease-in-out z-20",
-            isFormVisible ? 'translate-x-[calc(60%-10px)]' : 'translate-x-0'
+            isFormVisible ? 'translate-x-[calc(60%+10px)] md:translate-x-[60%]' : 'translate-x-0'
         )}>
             <div className="flex flex-col justify-center items-center h-full text-center p-12">
                  <div className="mb-16">
