@@ -28,7 +28,7 @@ export default function AccountPage() {
             <SuperkicksLogo />
           </div>
           <p className="text-sm font-bold uppercase">
-            Shoes are the first step to making an impression. Shoes are the first step to making an impression. Shoes are the first step to making an impression. Shoes are the first step to making an impression. Shoes are the first step to making an impression.
+            Shoes are the first step to making an impression.
           </p>
         </div>
         <div></div>
