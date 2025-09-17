@@ -71,7 +71,7 @@ export default function BrandsPage() {
                         data-ai-hint={`${brand.name} logo`}
                     />
                     </div>
-                    <p className="text-center font-semibold uppercase mb-2 text-black">{brand.name}</p>
+                    <p className="text-center font-semibold uppercase mb-2 text-white">{brand.name}</p>
                     <StarRating rating={brand.rating} />
                 </div>
                 </Link>
