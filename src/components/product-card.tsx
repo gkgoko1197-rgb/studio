@@ -25,7 +25,7 @@ export const ProductCard = ({ product, isFavorite, onToggleFavorite }: { product
     };
 
     return (
-        <Card className="bg-card border-border overflow-hidden group h-full">
+        <Card className="bg-card border-border overflow-hidden group h-full rounded-md">
             <Link href={`/footwear/${product.id}`} passHref legacyBehavior>
                 <a className="flex flex-col h-full">
                     <CardContent className="p-0 relative">
@@ -35,7 +35,7 @@ export const ProductCard = ({ product, isFavorite, onToggleFavorite }: { product
                         alt={product.name}
                         width={400}
                         height={400}
-                        className="object-cover w-full h-full"
+                        className="object-cover w-full h-full rounded-md"
                         data-ai-hint={product.imageHint}
                         />
                     </div>

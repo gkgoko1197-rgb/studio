@@ -67,7 +67,7 @@ export default function BrandsPage() {
                         alt={`${brand.name} logo`}
                         width={128}
                         height={96}
-                        className="object-contain max-w-full max-h-full"
+                        className="object-contain max-w-full max-h-full rounded-md"
                         data-ai-hint={`${brand.name} logo`}
                     />
                     </div>

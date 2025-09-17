@@ -29,7 +29,7 @@ const ProductCard = ({ product, onRemoveFavorite }: { product: Product; onRemove
     };
 
     return (
-        <Card className="bg-card border-border overflow-hidden group relative">
+        <Card className="bg-card border-border overflow-hidden group relative rounded-md">
              <Button variant="ghost" size="icon" onClick={handleRemove} className="absolute top-2 right-2 h-8 w-8 shrink-0 z-10 bg-background/50 hover:bg-background/80">
                 <X className="h-5 w-5 text-foreground" />
             </Button>
@@ -41,7 +41,7 @@ const ProductCard = ({ product, onRemoveFavorite }: { product: Product; onRemove
                         alt={product.name}
                         width={400}
                         height={400}
-                        className="object-cover w-full h-full"
+                        className="object-cover w-full h-full rounded-md"
                         data-ai-hint={product.imageHint}
                         />
                     </div>

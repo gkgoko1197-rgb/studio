@@ -132,7 +132,7 @@ export default function ProductDetailPage({ params }: { params: { id: string } }
                 alt={product.name}
                 width={500}
                 height={500}
-                className="object-contain"
+                className="object-contain rounded-md"
                 data-ai-hint={product.imageHint}
               />
             </div>

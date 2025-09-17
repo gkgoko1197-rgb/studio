@@ -76,7 +76,7 @@ export function Hero() {
                   src={placeholder.imageUrl}
                   alt={placeholder.description}
                   fill
-                  className="object-cover"
+                  className="object-cover rounded-md"
                   data-ai-hint={placeholder.imageHint}
                 />
                 <div className="absolute inset-0 bg-black/40" />

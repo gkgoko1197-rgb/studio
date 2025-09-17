@@ -88,7 +88,7 @@ export default function CartPage() {
                                             alt={item.name} 
                                             width={100} 
                                             height={100} 
-                                            className="object-contain w-full h-full" 
+                                            className="object-contain w-full h-full rounded-md" 
                                             data-ai-hint={item.imageHint}
                                         />
                                     </div>
